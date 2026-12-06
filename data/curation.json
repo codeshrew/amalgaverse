@@ -1919,7 +1919,7 @@
       "canon": null
     },
     "2122012000146386955": {
-      "auto": true,
+      "auto": false,
       "kind": "briefing",
       "mission": "The Delivery",
       "missionNumber": 2,

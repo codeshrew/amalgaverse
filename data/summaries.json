@@ -355,5 +355,113 @@
     "leader": "D",
     "method": "jev",
     "by": "claude-routine"
+  },
+  "2129622145370038444": {
+    "headline": "Fleet favors patience: wait for Thor and McKay over a rushed dash.",
+    "reasons": {
+      "mccoy": "Backers want Sheppard's team rescued immediately, fearing the fractal and the storm won't wait.",
+      "odo": "Backers trust Thor and McKay's expertise to find a safe way back before risking a blind rescue."
+    },
+    "wildcards": "A handful propose beaming tachyon particles or reversing the fracture's polarity, and one looping alliterative chant about big-brained buddies is making the rounds purely for the laugh.",
+    "counted": 219,
+    "final": false,
+    "leader": "odo",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2129259756913332659": {
+    "headline": "Fleet kept life support running and chose to move fast, not feed the rift.",
+    "reasons": {
+      "a": "Backers wanted the failing containment field reinforced first, trusting it over an unknown fix.",
+      "b": "Backers hoped feeding the fracture energy would stabilize it, though they admitted the idea was a gamble.",
+      "c": "Backers didn't trust either power play and preferred keeping air and heat while the team worked fast."
+    },
+    "wildcards": "A few crew riffed on the fracture's resemblance to the Eye of Sauron, and more than one joked about plugging a phaser straight into the grid.",
+    "counted": 237,
+    "final": true,
+    "leader": "c",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2128897369328464259": {
+    "headline": "Fleet entered the repeating door code instead of risking Carter's bypass or Odo alone.",
+    "reasons": {
+      "a": "A smaller group wanted Carter to force the panel rather than trust an unexplained number sequence.",
+      "b": "Backers worried about sending Odo through alone again after the last team's disappearance.",
+      "c": "Most reasoned the looping ten-five-five-four broadcast was too deliberate to ignore and tried it first."
+    },
+    "wildcards": "Numerous fans traded guesses on digit order and backup codes, and several couldn't resist a joke about the sequence spelling out a word on the keypad.",
+    "counted": 257,
+    "final": true,
+    "leader": "c",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2128534981530063042": {
+    "headline": "Fleet chose one last stop at the infirmary before heading toward the rift.",
+    "reasons": {
+      "a": "Most wanted every possible clue gathered before risking the unknown beyond the sub-level door.",
+      "b": "A smaller group argued time leaking everywhere made any delay too costly."
+    },
+    "wildcards": "Several riffed on horror-movie pacing, and more than one fan kept asking after Teal'c's whereabouts.",
+    "counted": 275,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2128172593429565692": {
+    "headline": "Fleet chose the crew quarters tablet over the infirmary or the sub-level door.",
+    "reasons": {
+      "a": "Most wanted the tablet message followed up first, calling it the clearest new lead.",
+      "b": "A minority preferred the medical log, hoping it would explain what happened to the crew.",
+      "c": "Others wanted to skip straight to the sub-level door, arguing the answers lay there and nowhere else."
+    },
+    "wildcards": "A few pushed for splitting the team to hit two locations at once, and the looping door code kept coming up as a side theory.",
+    "counted": 258,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2127810205484535948": {
+    "headline": "Fleet sent Carter's science team through the door, not Kirk's or O'Neill's.",
+    "reasons": {
+      "a": "Some wanted Kirk leading in person, backed by science and medical support.",
+      "b": "Most argued the mission needed Carter's expertise and a dedicated medic, and that the captain belonged on the ship.",
+      "c": "A smaller group liked O'Neill's unconventional crew, though they flagged Maybourne's loyalty and the lack of a medic as risks."
+    },
+    "wildcards": "Plenty debated whether Odo's shapeshifting or Rommie's systems access mattered more, and the captain's safety came up again and again.",
+    "counted": 294,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2127447817732149634": {
+    "headline": "Fleet chose to map further with exocomps instead of sending a second team in.",
+    "reasons": {
+      "mccoy": "A minority wanted people sent down immediately, worried the missing team couldn't wait.",
+      "carter": "Most preferred more data first, trusting the drones to map the danger without risking further crew."
+    },
+    "wildcards": "Several fans begged the fleet not to send a certain accident-prone exocomp by name, and more than one joked the station could use a steady supply of replacement drones.",
+    "counted": 261,
+    "final": true,
+    "leader": "carter",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2127085429606211750": {
+    "headline": "Fleet sent the exocomp to scout first instead of risking a second team.",
+    "reasons": {
+      "mckay": "Most wanted eyes inside before risking more people, trusting the drone over blind action.",
+      "mccoy": "A vocal minority wanted a rescue team sent immediately, unwilling to wait on a machine."
+    },
+    "wildcards": "Fans traded jokes about a certain troublesome exocomp and placed hopeful side bets on sending it along as backup.",
+    "counted": 286,
+    "final": true,
+    "leader": "mckay",
+    "method": "jev",
+    "by": "claude-routine"
   }
 }
