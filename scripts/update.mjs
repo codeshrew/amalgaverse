@@ -31,6 +31,9 @@ const P = {
   cache: root + '.cache/',
 };
 const ALL = process.argv.includes('--all');
+// --catalog-only: discover and catalogue beats (curation.json) without fetching replies,
+// counting votes or mirroring videos. Used for local backfills with the claude CLI.
+const CATALOG_ONLY = process.argv.includes('--catalog-only');
 const readJson = (f, d) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : d);
 const writeJson = (f, v) => writeFileSync(f, JSON.stringify(v, null, 2) + '\n');
 mkdirSync(P.cache + 'replies', { recursive: true });
@@ -60,17 +63,24 @@ log(`  ${timeline.length} recent posts`);
 for (const t of timeline) tweetCache[t.id] = { ...t, fetchedAt: Date.now() };
 
 const beatIds = new Set(Object.keys(curation.beats));
+// Each mission is its own quote chain (a new mission's first post quotes nothing), so a
+// missed mission start is recovered from seeds: any known post of that mission.
+for (const id of curation.seeds || []) beatIds.add(id);
 
 // A new beat is a full #Amalgaverse installment by the author that quotes a known
 // beat. Side chatter ("the vote is close…") can quote a beat too, so require the
 // installment shape: a long post with a visual. Walk forward so missed days link up.
 const looksLikeInstallment = (t) => t.media?.length > 0 && t.text.length > 300;
+const isAuthorPost = (t) => t.author?.toLowerCase() === AUTHOR.toLowerCase() && !t.replyingTo;
+// A new mission's first post ("Choose your third #Amalgaverse mission!", "Third Mission: …")
+// quotes nothing, so it can't be found by following quotes — recognise it by shape.
+const startsMission = (t) => /choose your \w+ #?amalgaverse mission|^\s*\w+ mission:/im.test(t.text) || (/choose!/i.test(t.text) && /#amalgaverse/i.test(t.text));
 let grew = true;
 while (grew) {
   grew = false;
   for (const t of timeline) {
     if (beatIds.has(t.id) || t.replyingTo || t.author?.toLowerCase() !== AUTHOR.toLowerCase()) continue;
-    if (t.quoteId && beatIds.has(t.quoteId) && /#amalgaverse/i.test(t.text) && looksLikeInstallment(t)) {
+    if (isAuthorPost(t) && /#amalgaverse/i.test(t.text) && looksLikeInstallment(t) && ((t.quoteId && beatIds.has(t.quoteId)) || startsMission(t))) {
       beatIds.add(t.id);
       grew = true;
       log('New beat discovered:', t.id, t.text.split('\n')[0]);
@@ -102,8 +112,13 @@ while (queue.length) {
   const recent = tweetCache[id] && Date.now() - new Date(tweetCache[id].createdAt) < 4 * 24 * HOUR;
   const t = await getTweet(id, recent || !tweetCache[id] ? 20 * 60_000 : 7 * 24 * HOUR);
   if (!t) continue;
+  // Anything reached only by following quotes must itself look like an installment.
+  if (!curation.beats[id] && !(curation.seeds || []).includes(id) && !(isAuthorPost(t) && (t.media?.length > 0 || /amalgaverse/i.test(t.text)) && t.text.length > 300)) {
+    beatIds.delete(id);
+    continue;
+  }
   beatsRaw[id] = t;
-  if (t.quoteId && !beatIds.has(t.quoteId) && /#amalgaverse|amalgaverse/i.test(tweetCache[t.quoteId]?.text || t.text)) {
+  if (t.quoteId && !beatIds.has(t.quoteId)) {
     // quoted post is part of the chain (every beat quotes its predecessor)
     beatIds.add(t.quoteId);
     queue.push(t.quoteId);
@@ -135,16 +150,29 @@ dispatches.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
 
 // ------------------------------------------------------------ curation (AI)
 const ORD = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, eleventh: 11, twelfth: 12 };
-function parseHeader(text) {
-  const first = text.split('\n')[0].replace(/#\w+/g, '').trim();
-  const m = first.match(/^(\w+)\s+Mission:\s*(.+?)(?:\s*\((?:Part|Act)\s*(\d+)\))?\s*$/i);
-  if (m) return { mission: m[2].trim(), missionNumber: ORD[m[1].toLowerCase()] ?? null, part: m[3] ? +m[3] : null, headline: first };
-  return { mission: null, missionNumber: null, part: null, headline: first };
+// Header lines seen so far:
+//   First Mission: The Ghost Ship (Part 1) #Amalgaverse
+//   First Mission: The Ghost Ship (Part 4) - "Countdown"
+//   Third Mission: The Fracture (Part 3.1 - Radio Silence) #Amalgaverse
+//   Choose your third #Amalgaverse mission!
+// Many later posts open with a recap instead; those inherit the previous beat's mission.
+export function parseHeader(text) {
+  const first = text.split('\n')[0].replace(/#\w+/g, '').replace(/\s+/g, ' ').trim();
+  const m = first.match(/^(\w+)\s+Mission:\s*(.+?)(?:\s*\((?:Part|Act)\s*([\d.]+)(?:\s*[-–—:]\s*([^)]+))?\))?(?:\s*[-–—:]\s*["“]?([^"”]+)["”]?)?\s*$/i);
+  if (m) {
+    const subtitle = (m[4] || m[5] || '').trim() || null;
+    return { mission: m[2].trim(), missionNumber: ORD[m[1].toLowerCase()] ?? null, part: m[3] || null, subtitle, headline: first };
+  }
+  const choose = first.match(/^choose your (\w+) mission/i) || text.replace(/#/g, '').match(/choose your (\w+) amalgaverse mission/i);
+  if (choose) return { mission: 'Interlude', missionNumber: null, part: null, subtitle: `Choose the ${choose[1]} mission`, headline: first, choosesMission: ORD[choose[1].toLowerCase()] ?? null };
+  return { mission: null, missionNumber: null, part: null, subtitle: null, headline: first };
 }
 
 async function autoCurate(t, prevBeat) {
   const h = parseHeader(t.text);
-  const base = { auto: true, kind: 'decision', mission: h.mission || prevBeat?.mission || 'Unknown', missionNumber: h.missionNumber ?? prevBeat?.missionNumber ?? null, part: h.part ?? prevBeat?.part ?? null, title: h.headline, question: null, options: [], canon: null };
+  const inherit = h.mission ? null : prevBeat?.mission === 'Interlude' ? null : prevBeat;
+  const base = { auto: true, kind: 'decision', mission: h.mission || inherit?.mission || 'Unknown', missionNumber: h.missionNumber ?? inherit?.missionNumber ?? null, part: h.part ?? null, title: h.subtitle || h.headline, question: null, options: [], canon: null };
+  if (/mission debrief/i.test(h.headline)) return { base: { ...base, kind: 'briefing', title: h.headline }, previousCanon: null };
   if (!llmAvailable()) {
     const h2 = heuristicCatalog(t.text);
     return { base: { ...base, heuristic: true, question: h2.question, options: h2.options }, previousCanon: null };
@@ -221,7 +249,9 @@ for (const t of ordered) {
   const cur = curation.beats[t.id] || {};
   const next = successor[t.id] || null;
   const isDecision = cur.kind !== 'briefing';
-  const status = !isDecision ? 'briefing' : next ? 'closed' : 'open';
+  // Missions are separate quote chains, so a mission's last decision has no successor:
+  // only the newest beat (or one still inside its 24h window) counts as open.
+  const status = !isDecision ? 'briefing' : next || (t !== newest && Date.now() - new Date(t.createdAt) > 26 * HOUR) ? 'closed' : 'open';
   const mkey = cur.mission || 'Unknown';
   missionBeatCounter[mkey] = (missionBeatCounter[mkey] || 0) + 1;
 
@@ -252,7 +282,7 @@ for (const t of ordered) {
   };
   if (!beat.recap.length) beat.recap = prevStory.beats?.find((b) => b.id === t.id)?.recap || [];
 
-  if (isDecision && cur.options?.length) {
+  if (isDecision && cur.options?.length && !CATALOG_ONLY) {
     const replyFile = `${P.cache}replies/${t.id}.json`;
     const voteFile = `${P.cache}votes/${t.id}.json`;
     const stored = readJson(replyFile, { fetchedAt: 0, replies: [] });
@@ -326,7 +356,7 @@ async function mirrorVideo(m) {
   m.local = rel;
 }
 for (const item of [...beats, ...beats.flatMap((b) => b.recap), ...dispatches]) {
-  for (const m of item.media || []) await mirrorVideo(m);
+  if (!CATALOG_ONLY) for (const m of item.media || []) await mirrorVideo(m);
 }
 
 // ------------------------------------------------------------------ output

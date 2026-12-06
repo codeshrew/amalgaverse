@@ -100,7 +100,16 @@ async function prepare() {
     });
   }
 
-  writeJson(DIR + 'tasks.json', { generatedAt: new Date().toISOString(), tasks });
+  // Keep each routine session small: newest work first, a bounded batch per packet.
+  // Anything left over is picked up by the next run.
+  const MAX = { catalog: 8, summary: 8 };
+  const byType = (type) => tasks.filter((t) => t.type === type).sort((a, b) => (BigInt(b.id) > BigInt(a.id) ? 1 : -1)).slice(0, MAX[type]);
+  const batch = [...byType('catalog'), ...byType('summary')];
+  const deferred = tasks.length - batch.length;
+  writeJson(DIR + 'tasks.json', { generatedAt: new Date().toISOString(), tasks: batch, deferred });
+  if (deferred) console.log(`(${deferred} more task(s) deferred to later runs)`);
+  tasks.length = 0;
+  tasks.push(...batch);
   console.log(`${tasks.length} task(s): ${tasks.map((t) => `${t.type}:${t.id}`).join(', ') || 'nothing to do'}`);
 }
 

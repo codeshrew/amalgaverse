@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2111487652910211200",
+  "head": "2129622145370038444",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -1107,9 +1107,9 @@
     "2108226161465590106": {
       "auto": true,
       "kind": "decision",
-      "mission": "The Ghost Ship (Part 4) - \"Countdown\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "4",
       "title": "Abandon the Waldorf Astoria",
       "question": "What does McKay do?",
       "options": [
@@ -1161,9 +1161,9 @@
     "2108588549012644146": {
       "auto": true,
       "kind": "decision",
-      "mission": "The Ghost Ship (Part 4) - \"The Survivor\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "4",
       "title": "Don't Trust the Android",
       "question": "After a wounded survivor warns them not to trust the ship's android, do Jack and Daniel beam her to safety, force a confrontation, or keep her hidden while the team regroups?",
       "options": [
@@ -1225,9 +1225,9 @@
     "2108950936555049454": {
       "auto": true,
       "kind": "decision",
-      "mission": "The Ghost Ship (Part 4) - \"Unexpected Company\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "4",
       "heuristic": false,
       "catalogedBy": "claude-routine",
       "title": "The Scavenger's Shuttle",
@@ -1291,9 +1291,9 @@
     "2109313324588667208": {
       "auto": true,
       "kind": "decision",
-      "mission": "The Ghost Ship (Part 4) - \"The Advance Team\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "4",
       "title": "The Advance Team",
       "question": "What do Jack and Daniel do?",
       "options": [
@@ -1360,9 +1360,9 @@
     "2109675713590927614": {
       "auto": true,
       "kind": "decision",
-      "mission": "The Ghost Ship (Part 5) - \"Skitters\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "5",
       "title": "Maia's Last Duty",
       "question": "Do Jack and Daniel convince Maia to come with them, or take her offer and abandon ship without her?",
       "options": [
@@ -1413,9 +1413,9 @@
     "2110038100374409553": {
       "auto": true,
       "kind": "decision",
-      "mission": "The Ghost Ship (Part 5) - \"The Escape\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "5",
       "canon": null,
       "heuristic": false,
       "catalogedBy": "claude-routine",
@@ -1482,9 +1482,9 @@
     "2110400488437112839": {
       "auto": true,
       "kind": "decision",
-      "mission": "The Ghost Ship (Part 5) - \"The Last of the Waldorf Astoria\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "5",
       "canon": "A",
       "heuristic": false,
       "catalogedBy": "claude-routine",
@@ -1544,9 +1544,9 @@
     "2110762876583420263": {
       "auto": true,
       "kind": "decision",
-      "mission": "The Ghost Ship (Part 5) - \"Homecoming\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "5",
       "heuristic": false,
       "catalogedBy": "claude-routine",
       "title": "Maia's Invitation",
@@ -1592,9 +1592,9 @@
     "2111125263874695499": {
       "auto": true,
       "kind": "decision",
-      "mission": "The Ghost Ship (Part 5) - \"Homecoming\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "5",
       "heuristic": false,
       "catalogedBy": "claude-routine",
       "title": "Shore Leave",
@@ -1671,13 +1671,3260 @@
     "2111487652910211200": {
       "auto": false,
       "kind": "briefing",
-      "mission": "The Ghost Ship (Part 5) - \"Homecoming\"",
+      "mission": "The Ghost Ship",
       "missionNumber": 1,
-      "part": 4,
+      "part": "5",
       "title": "The Ghost Ship - Mission Debrief",
       "question": null,
       "options": [],
       "canon": null
+    },
+    "2120924835992011126": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "5.2",
+      "title": "Curtain Call",
+      "question": "One of your four guests is the mole, so who do you arrest?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Arrest Fake Zax",
+          "summary": "Take in the impostor who tried to flee with the agents, though his obvious role as their accomplice may not make him the mole.",
+          "keywords": [
+            "fake zax",
+            "impostor",
+            "imposter",
+            "big man",
+            "fraud",
+            "arrest zax",
+            "decoy",
+            "actor"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Arrest Robespierre",
+          "summary": "Accuse Robespierre, who asked for the passcode and was pulled to safety, at the risk of arresting someone who was only doing their job.",
+          "keywords": [
+            "robespierre",
+            "passcode",
+            "robes",
+            "dhd",
+            "maximilien",
+            "arrest robespierre"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Arrest Lucinda",
+          "summary": "Accuse Lucinda despite her dropping an agent who went for Milo, risking the loss of a capable protector.",
+          "keywords": [
+            "lucinda",
+            "lucy",
+            "bodyguard",
+            "single blow",
+            "arrest lucinda",
+            "her"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "d",
+          "label": "Arrest Milo, the real Zax",
+          "summary": "Accuse Milo, revealed as the real Harven Zax and the agents' intended target, who may be the victim rather than the mole.",
+          "keywords": [
+            "milo",
+            "real zax",
+            "harven",
+            "harven zax",
+            "real harven",
+            "arrest milo",
+            "him"
+          ],
+          "letter": "D"
+        }
+      ],
+      "canon": "a",
+      "awayTeam": [
+        "Kirk",
+        "Data",
+        "Daniel",
+        "Teal'c"
+      ]
+    },
+    "2121287223903404532": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "5.3",
+      "title": "Exit, Stage Left",
+      "question": "What do you do with Algernon and Mira, the mercs who came aboard as prisoners but fought alongside your crew?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Starfleet — hand them over for punishment",
+          "summary": "Turning them over is by-the-book and keeps your record clean, but it repays poorly those who saved you.",
+          "keywords": [
+            "a",
+            "hand them over",
+            "starfleet",
+            "punishment",
+            "by the book",
+            "arrest",
+            "turn them in",
+            "justice",
+            "prison",
+            "clean record"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Neutral port — drop them off free",
+          "summary": "Releasing them leaves two mercs owing Kirk a favor, though they could also come back to haunt you.",
+          "keywords": [
+            "b",
+            "neutral port",
+            "drop them off",
+            "let them go",
+            "release",
+            "set them free",
+            "favor",
+            "owe us",
+            "drop off",
+            "part ways"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Join the crew — invite them aboard",
+          "summary": "Recruiting them adds two proven fighters who have lost their ship, but brings their \"colorful\" pasts along.",
+          "keywords": [
+            "c",
+            "join the crew",
+            "invite them",
+            "recruit",
+            "keep them",
+            "hire",
+            "welcome aboard",
+            "second chance",
+            "enlist",
+            "new crew"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b"
+    },
+    "2121649611437920485": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "5.4",
+      "title": "The Wind-Down",
+      "question": "With your second mission under your belt, how would you like to unwind?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Holodeck — solve a Victorian mystery",
+          "summary": "Join Data, Odo, Garak, and Carter for a Victorian England whodunit, trading rest for puzzle-solving with a holodeck's usual potential to go wrong.",
+          "keywords": [
+            "holodeck",
+            "victorian",
+            "england",
+            "mystery",
+            "data",
+            "odo",
+            "garak",
+            "carter",
+            "sherlock",
+            "detective"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Ten Forward — drinks with Kirk",
+          "summary": "Have drinks and enjoy the view with Kirk, McCoy, Scotty, and Sheppard, an easygoing night that risks a rough morning after.",
+          "keywords": [
+            "ten forward",
+            "drinks",
+            "bar",
+            "view",
+            "kirk",
+            "mccoy",
+            "bones",
+            "scotty",
+            "sheppard"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Arboretum — tea and quiet company",
+          "summary": "Relax over a pot of tea with Teal’c, Daniel, G’Kar, and Rommie, a calm and reflective choice that skips the livelier entertainment.",
+          "keywords": [
+            "arboretum",
+            "tea",
+            "garden",
+            "relax",
+            "teal'c",
+            "daniel",
+            "g'kar",
+            "rommie"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "d",
+          "label": "Poker night with O’Neill",
+          "summary": "Play cards with O’Neill, Maybourne, McKay, Aeryn, and Fraiser, a lively game where you could lose your stakes, especially with Maybourne at the table.",
+          "keywords": [
+            "poker",
+            "cards",
+            "game",
+            "o'neill",
+            "jack",
+            "maybourne",
+            "mckay",
+            "aeryn",
+            "fraiser"
+          ],
+          "letter": "D"
+        },
+        {
+          "key": "e",
+          "label": "Bridge — watch the stars",
+          "summary": "Stargaze from the bridge with Pilot, Thor, Maia, and Dunsel, a peaceful vigil that keeps you close to duty if something comes up.",
+          "keywords": [
+            "bridge",
+            "stars",
+            "stargaze",
+            "watch",
+            "pilot",
+            "thor",
+            "maia",
+            "dunsel"
+          ],
+          "letter": "E"
+        }
+      ],
+      "canon": null
+    },
+    "2122012000146386955": {
+      "auto": true,
+      "kind": "briefing",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": null,
+      "title": "The Delivery - Mission Debrief",
+      "question": null,
+      "options": [],
+      "canon": null
+    },
+    "2122374387445727624": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "Interlude",
+      "missionNumber": null,
+      "part": null,
+      "title": "Three Crises, One Ship",
+      "question": "Where should the Enterprise-D set course for its third mission?",
+      "options": [
+        {
+          "key": "heist",
+          "label": "The Heist — pursue the shadow auction",
+          "summary": "Go after Artifact Omicron-8 at a Ferengi shadow auction, risking entanglement in illicit dealings over what may be a weapon outlawed under the Khitomer Accords.",
+          "keywords": [
+            "heist",
+            "contact one",
+            "auction",
+            "ferengi",
+            "artifact",
+            "omicron-8",
+            "weapon",
+            "shadow auction",
+            "subspace weapon",
+            "khitomer"
+          ]
+        },
+        {
+          "key": "fracture",
+          "label": "The Fracture — investigate silent Gamma-3",
+          "summary": "Find out why Kirin Outpost Gamma-3 and its crew of twenty-three have gone silent for four days, risking whatever unknown threat caused it.",
+          "keywords": [
+            "fracture",
+            "contact two",
+            "outpost",
+            "gamma-3",
+            "kirin",
+            "silence",
+            "research station",
+            "crew",
+            "rescue",
+            "investigate"
+          ]
+        },
+        {
+          "key": "ceasefire",
+          "label": "The Ceasefire — arbitrate the peace talks",
+          "summary": "Mediate between the League of Olliscai and the Zann Hegemony at Asar Reach, risking the delegations' lives and a six-generation war if neutrality or talks fail.",
+          "keywords": [
+            "ceasefire",
+            "contact three",
+            "diplomacy",
+            "peace",
+            "negotiate",
+            "arbitrate",
+            "olliscai",
+            "zann",
+            "asar reach",
+            "delegations"
+          ]
+        }
+      ],
+      "canon": "fracture"
+    },
+    "2122736775131168776": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": "1.1",
+      "title": "Mixed Signals",
+      "question": "How does the away team get down to Kirin Outpost Gamma-3: Scotty's transporter or Jack's puddle jumper?",
+      "options": [
+        {
+          "key": "scotty",
+          "label": "Scotty — beam straight into the facility",
+          "summary": "The fastest way in, but interference means an emergency beam-out would be delayed by several dangerous seconds while Scotty finds a lock.",
+          "keywords": [
+            "a",
+            "scotty",
+            "beam",
+            "beam down",
+            "beam us down",
+            "transporter",
+            "energize",
+            "beam me down",
+            "trust scotty"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "jack",
+          "label": "Jack — fly the puddle jumper down",
+          "summary": "Avoids relying on the transporter, but the team must suit up and walk to the airlock through rising dust storms.",
+          "keywords": [
+            "b",
+            "jack",
+            "jumper",
+            "puddle jumper",
+            "shuttle",
+            "fly",
+            "airlock",
+            "suit up",
+            "catch a lift",
+            "walk"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": "jack"
+    },
+    "2123099163051073879": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": "1.2",
+      "title": "The Landing Party",
+      "question": "Which team do you send down in the puddle jumper to investigate the eerily quiet Kirin Outpost Gamma-3?",
+      "options": [
+        {
+          "key": "a",
+          "label": "O’Neill's veterans — with McCoy and Maybourne",
+          "summary": "O’Neill, G’Kar, McCoy, and Maybourne bring experience and a doctor, but bad blood with Maybourne could complicate things.",
+          "keywords": [
+            "a",
+            "team a",
+            "option a",
+            "o'neill",
+            "jack",
+            "g'kar",
+            "mccoy",
+            "bones",
+            "maybourne",
+            "experience"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Sheppard's combat team — muscle, no medic",
+          "summary": "Sheppard, Aeryn Sun, Data, and Teal’c have the combat strength, but anyone who gets hurt must manage without a medic.",
+          "keywords": [
+            "b",
+            "team b",
+            "option b",
+            "sheppard",
+            "aeryn",
+            "aeryn sun",
+            "data",
+            "teal'c",
+            "muscle",
+            "combat"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "McKay's brain trust — sharp minds, medic",
+          "summary": "McKay, Odo, Gara, and Dr. Fraiser offer brains and medical care, but little muscle and questionable piloting from McKay.",
+          "keywords": [
+            "c",
+            "team c",
+            "option c",
+            "mckay",
+            "rodney",
+            "odo",
+            "gara",
+            "fraiser",
+            "dr. fraiser",
+            "brains"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b"
+    },
+    "2123461551508037948": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Warm Cup",
+      "question": "Where does the away team go first inside the abandoned outpost?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Comms center — check for distress calls",
+          "summary": "Search for a record of any call for help, at the cost of delaying a look at the crew's health, personal logs, or the labs.",
+          "keywords": [
+            "comms",
+            "comms center",
+            "communications",
+            "distress call",
+            "call for help",
+            "transmission",
+            "record",
+            "messages",
+            "signal"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Infirmary — check the medical logs",
+          "summary": "Find out whether the crew were sick or injured, though the team has no medic and could be exposing itself to whatever affected them.",
+          "keywords": [
+            "infirmary",
+            "medbay",
+            "med bay",
+            "medical",
+            "med logs",
+            "sick",
+            "injured",
+            "illness",
+            "doctor",
+            "infection"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Crew quarters — read personal logs",
+          "summary": "Look through personal logs for clues about the crew's final days, which may be slower and less direct than other leads.",
+          "keywords": [
+            "crew quarters",
+            "quarters",
+            "personal logs",
+            "diaries",
+            "journals",
+            "bunks",
+            "rooms",
+            "final days"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "d",
+          "label": "Labs — head straight down the corridor",
+          "summary": "Go directly to the research labs at the far end, possibly walking into the source of the trouble without first gathering information.",
+          "keywords": [
+            "labs",
+            "lab",
+            "laboratory",
+            "research",
+            "end of the corridor",
+            "straight ahead",
+            "experiments",
+            "head straight"
+          ],
+          "letter": "D"
+        }
+      ],
+      "canon": "a",
+      "awayTeam": [
+        "Sheppard",
+        "Data",
+        "Aeryn",
+        "Teal'c"
+      ]
+    },
+    "2123823939205865737": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Dead Air",
+      "question": "Where does the away team go next after the eerie transmissions in the comms center?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Infirmary — check the medical logs",
+          "summary": "Visit the nearby infirmary to learn whether the crew were sick or injured, at the risk of exposure to whatever affected them while delaying other leads.",
+          "keywords": [
+            "infirmary",
+            "medical",
+            "med bay",
+            "sickbay",
+            "medical logs",
+            "sick",
+            "injured",
+            "doctors",
+            "option a"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Crew quarters — search the personal logs",
+          "summary": "Cross the hall to look for clues about the crew's final days in their personal logs, which may be a slower and less direct lead.",
+          "keywords": [
+            "crew quarters",
+            "quarters",
+            "personal logs",
+            "diaries",
+            "journals",
+            "final days",
+            "across the hall",
+            "option b"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Labs — head to corridor's end",
+          "summary": "Go straight to the research labs, possibly walking into the source of the trouble without gathering more information first.",
+          "keywords": [
+            "labs",
+            "lab",
+            "laboratory",
+            "research",
+            "end of the corridor",
+            "straight ahead",
+            "source",
+            "experiments",
+            "option c"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "c",
+      "awayTeam": [
+        "Sheppard",
+        "Data",
+        "Teal'c",
+        "Aeryn"
+      ]
+    },
+    "2124186326337790378": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Footsteps in the Dark",
+      "question": "Who takes point as the team advances down the dark corridor toward the unseen footsteps?",
+      "options": [
+        {
+          "key": "sheppard",
+          "label": "Sheppard — his team, he leads",
+          "summary": "Sheppard asserts command and leads from the front, putting the team's leader first in line for whatever is making the footsteps.",
+          "keywords": [
+            "sheppard",
+            "john",
+            "colonel",
+            "his team",
+            "his call",
+            "leader leads",
+            "shep",
+            "atlantis"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "aeryn",
+          "label": "Aeryn Sun — Peacekeeper takes point",
+          "summary": "Aeryn leads with her Peacekeeper combat training, though it may undercut Sheppard's command and her readiness to shoot could escalate things.",
+          "keywords": [
+            "aeryn",
+            "aeryn sun",
+            "sun",
+            "peacekeeper",
+            "officer sun",
+            "farscape",
+            "she leads",
+            "trained for this"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "tealc",
+          "label": "Teal'c — the veteran goes first",
+          "summary": "Teal'c takes the lead on the strength of having faced far worse, sidestepping the command dispute but still walking blind into the shadows.",
+          "keywords": [
+            "teal'c",
+            "tealc",
+            "teal’c",
+            "jaffa",
+            "indeed",
+            "walked into worse",
+            "stargate",
+            "sg-1"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "data",
+          "label": "Data — lead with android sensors",
+          "summary": "Data takes point to use his superior sensors for early detection, risking the team's most capable analyst if something ambushes them.",
+          "keywords": [
+            "data",
+            "android",
+            "sensors",
+            "commander data",
+            "tricorder",
+            "star trek",
+            "scan",
+            "positronic"
+          ],
+          "letter": "D"
+        }
+      ],
+      "canon": "aeryn",
+      "awayTeam": [
+        "Sheppard",
+        "Data",
+        "Teal'c",
+        "Aeryn Sun"
+      ]
+    },
+    "2124548714899652834": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Vanishing Point",
+      "question": "After Aeryn Sun vanishes without a sound in the dark corridor, what does the team do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Press ahead — find out what happened",
+          "summary": "The team pushes forward to learn Aeryn's fate, risking the same disappearance that just took her.",
+          "keywords": [
+            "press ahead",
+            "go after her",
+            "find aeryn",
+            "follow her",
+            "charge in",
+            "push forward",
+            "rescue",
+            "never leave anyone behind"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Inch forward — test the space first",
+          "summary": "The team eases up to the vanishing point with weapons out and probes it before anyone steps in, balancing rescue against caution while staying close to the threat.",
+          "keywords": [
+            "inch forward",
+            "test the space",
+            "ease up",
+            "carefully",
+            "proceed with caution",
+            "throw something",
+            "probe",
+            "weapons out"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Pull back — find another way around",
+          "summary": "The team seeks a side passage to avoid the danger zone, which may cost time and leave Aeryn's fate unresolved.",
+          "keywords": [
+            "pull back",
+            "another way",
+            "way around",
+            "side passage",
+            "go around",
+            "alternate route",
+            "avoid the area",
+            "flank"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "d",
+          "label": "Fall back to jumper — update Kirk",
+          "summary": "The team retreats to report and let Kirk decide, gaining oversight but abandoning the search for now and delaying any help for Aeryn.",
+          "keywords": [
+            "fall back",
+            "jumper",
+            "update kirk",
+            "call kirk",
+            "report in",
+            "retreat",
+            "let kirk decide",
+            "regroup"
+          ],
+          "letter": "D"
+        }
+      ],
+      "canon": "b",
+      "awayTeam": [
+        "Sheppard",
+        "Data",
+        "Teal'c",
+        "Aeryn Sun"
+      ]
+    },
+    "2124911102257733693": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Invisible Threshold",
+      "question": "Faced with an invisible threshold where Aeryn vanished, what does Sheppard's team do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Team — go through together",
+          "summary": "Everyone crosses at once to reach Aeryn, staying united but risking the whole team on an unknown other side.",
+          "keywords": [
+            "go through",
+            "together",
+            "all go",
+            "stay together",
+            "get aeryn",
+            "cross over",
+            "step through",
+            "jump in",
+            "option a"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Data — peek across the threshold",
+          "summary": "Data leans just far enough to see and record the other side before pulling back, gaining information at some risk to Data.",
+          "keywords": [
+            "data",
+            "take a look",
+            "peek",
+            "lean across",
+            "scan",
+            "sensors",
+            "recon",
+            "look first",
+            "probe",
+            "option b"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Team — find another way to labs",
+          "summary": "The team avoids this section and heads to the labs for answers, which may delay helping Aeryn.",
+          "keywords": [
+            "another way",
+            "go around",
+            "labs",
+            "side passage",
+            "avoid",
+            "find answers",
+            "research lab",
+            "detour",
+            "option c"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "d",
+          "label": "Team — fall back to jumper",
+          "summary": "The team retreats to contact the Enterprise and update Kirk, gaining oversight but leaving Aeryn behind for now.",
+          "keywords": [
+            "jumper",
+            "fall back",
+            "kirk",
+            "enterprise",
+            "report in",
+            "retreat",
+            "call it in",
+            "regroup",
+            "option d"
+          ],
+          "letter": "D"
+        }
+      ],
+      "canon": "b",
+      "awayTeam": [
+        "Sheppard",
+        "Teal'c",
+        "Data",
+        "Aeryn"
+      ]
+    },
+    "2125273490282713587": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Thirty Seconds",
+      "question": "With Data now vanished and the thirty seconds up, what do Sheppard and Teal'c do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Sheppard and Teal'c — go through together",
+          "summary": "They cross the threshold to retrieve Aeryn and Data, risking the rest of the team on an unknown other side with no one left to report back.",
+          "keywords": [
+            "go through",
+            "go together",
+            "cross",
+            "step through",
+            "go get them",
+            "rescue",
+            "follow data",
+            "leave no one behind",
+            "jump in",
+            "through the threshold"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Team — find another way around",
+          "summary": "They back up and take a side passage to the labs in search of another route or answers, which may delay reaching Aeryn and Data.",
+          "keywords": [
+            "another way",
+            "way around",
+            "side passage",
+            "labs",
+            "go around",
+            "alternate route",
+            "back up",
+            "investigate",
+            "find answers",
+            "research lab"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Team — fall back to the jumper",
+          "summary": "They follow Data's advice and return to update Kirk and the Enterprise, gaining support but leaving Aeryn and Data behind for now.",
+          "keywords": [
+            "fall back",
+            "jumper",
+            "retreat",
+            "contact enterprise",
+            "call kirk",
+            "update kirk",
+            "report back",
+            "regroup",
+            "follow data's advice",
+            "get help"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "c",
+      "awayTeam": [
+        "Sheppard",
+        "Teal'c",
+        "Data",
+        "Aeryn"
+      ]
+    },
+    "2125635878152233220": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Rusted Door",
+      "question": "With the door dead and rusted shut and the corridor aging around them, how do Sheppard and Teal'c get out?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Teal'c — force the door open",
+          "summary": "Teal'c puts his shoulder to the rusted door, a direct approach that is slow and loud.",
+          "keywords": [
+            "force",
+            "force it",
+            "shoulder",
+            "teal'c",
+            "break it down",
+            "push",
+            "brute force",
+            "open the door",
+            "indeed"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Sheppard — restore power with bypass",
+          "summary": "Sheppard pries off the dead panel to rig a bypass, which may be harder than they claim in a station that seems to have aged years.",
+          "keywords": [
+            "restore power",
+            "power",
+            "bypass",
+            "panel",
+            "rewire",
+            "hotwire",
+            "sheppard",
+            "how hard can it be"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Team — crawl through maintenance hatch",
+          "summary": "They find another way through the tight, dark crawlspaces, with no idea where they come out.",
+          "keywords": [
+            "another way",
+            "hatch",
+            "maintenance",
+            "crawlspace",
+            "crawl",
+            "vents",
+            "tunnels",
+            "side wall"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "a",
+      "awayTeam": [
+        "Sheppard",
+        "Teal'c"
+      ]
+    },
+    "2125998266328416634": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Tally Wall",
+      "question": "With the air thinning and an abandoned camp covered in hundreds of tally marks before them, do Sheppard and Teal'c search it, head for the jumper, or split up?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Team — search the abandoned camp",
+          "summary": "They look for clues to who lived here and what happened, at the risk of losing precious air and time.",
+          "keywords": [
+            "search",
+            "search the camp",
+            "camp",
+            "clues",
+            "investigate",
+            "tally marks",
+            "bedroll",
+            "who lived here",
+            "look around"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Team — get to the jumper",
+          "summary": "They leave immediately before the air and time run out, possibly abandoning vital clues about what happened.",
+          "keywords": [
+            "jumper",
+            "get to the jumper",
+            "leave",
+            "go now",
+            "air",
+            "no time",
+            "keep moving",
+            "get out",
+            "stick together"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Split up — search and reach jumper",
+          "summary": "Teal'c searches the camp while Sheppard heads for the jumper, saving time but leaving each of them alone in a station where people vanish.",
+          "keywords": [
+            "split up",
+            "split",
+            "divide",
+            "separate",
+            "both",
+            "teal'c searches",
+            "sheppard goes",
+            "multitask"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "a",
+      "awayTeam": [
+        "Sheppard",
+        "Teal'c",
+        "Aeryn",
+        "Data"
+      ]
+    },
+    "2126360653841518890": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Squatter",
+      "question": "With an old woman in a ragged Starfleet uniform hiding in a tight crawlspace, does Sheppard go in after her, or do they fall back to the jumper and return with reinforcements?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Sheppard — crawl in after her",
+          "summary": "Sheppard, the only one who can fit, pursues her into the dark, risking being alone and cornered in a station where people vanish.",
+          "keywords": [
+            "a",
+            "sheppard",
+            "go in",
+            "after her",
+            "crawl",
+            "crawlspace",
+            "follow her",
+            "chase",
+            "pursue",
+            "talk to her"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Team — fall back to the jumper",
+          "summary": "They contact the Enterprise and return with reinforcements, at the risk of losing the woman or running out of time.",
+          "keywords": [
+            "b",
+            "jumper",
+            "fall back",
+            "enterprise",
+            "reinforcements",
+            "get help",
+            "call it in",
+            "retreat",
+            "come back",
+            "report"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": "a",
+      "awayTeam": [
+        "Sheppard",
+        "Teal'c",
+        "Aeryn Sun",
+        "Data"
+      ]
+    },
+    "2126723041640247514": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Lost in the Dark",
+      "question": "With Sheppard lost in the crawlspace and the jumper buried and unresponsive to him, does Teal'c go back for Sheppard or dig out the station's transport shuttle to go for help?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Teal'c — go back for Sheppard",
+          "summary": "He returns to find the only person who can use the jumper's systems or fly it, at the risk of becoming lost or vanishing in the station too.",
+          "keywords": [
+            "go back",
+            "sheppard",
+            "rescue",
+            "find him",
+            "crawlspace",
+            "ata gene",
+            "jumper",
+            "leave no one behind",
+            "orbital scan",
+            "tablet"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Teal'c — dig out station shuttle",
+          "summary": "He tries to revive the possibly warp-capable Federation shuttle and go for help, at the risk that it won't run and that Sheppard is left alone.",
+          "keywords": [
+            "shuttle",
+            "dig it out",
+            "transport",
+            "go for help",
+            "warp",
+            "federation",
+            "get help",
+            "reinforcements",
+            "fly out",
+            "enterprise"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": null,
+      "awayTeam": [
+        "Sheppard",
+        "Teal'c",
+        "Aeryn",
+        "Data"
+      ]
+    },
+    "2127085429606211750": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": "3.1",
+      "title": "Radio Silence",
+      "question": "With the landing party silent for forty-eight hours, should Kirk send an exocomp to scout the station first or send a second team down immediately?",
+      "options": [
+        {
+          "key": "mckay",
+          "label": "McKay — send the exocomp first",
+          "summary": "Beam a self-guided repair drone down to get eyes inside before risking anyone else, at the cost of time the missing team may not have.",
+          "keywords": [
+            "exocomp",
+            "drone",
+            "mckay",
+            "scout",
+            "eyes inside",
+            "look first",
+            "recon",
+            "probe",
+            "send the exocomp",
+            "caution"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "mccoy",
+          "label": "McCoy — send a second team now",
+          "summary": "Send more people down immediately to bring the missing home, at the risk of losing them to whatever took the first four.",
+          "keywords": [
+            "second team",
+            "mccoy",
+            "bones",
+            "rescue",
+            "now",
+            "every hour counts",
+            "send a team",
+            "bring them home",
+            "no time",
+            "beam down"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": "mckay",
+      "awayTeam": [
+        "Sheppard",
+        "Teal'c",
+        "Data"
+      ]
+    },
+    "2127447817732149634": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Burned Line",
+      "question": "After the exocomp's feed cuts out past a phaser-burned line, showing a final frame of rainforest, do you send a second team now or send down two more exocomps?",
+      "options": [
+        {
+          "key": "mccoy",
+          "label": "McCoy — send the second team now",
+          "summary": "Beam a team down immediately to bring the missing people home, risking losing them to whatever lies beyond the burned line.",
+          "keywords": [
+            "a",
+            "second team",
+            "send the team",
+            "mccoy",
+            "bones",
+            "rescue",
+            "bring them home",
+            "beam down",
+            "go now",
+            "no more waiting"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "carter",
+          "label": "Carter — send two more exocomps",
+          "summary": "Have the remaining exocomps map the station while the footage is analyzed, at the cost of more time for the missing team.",
+          "keywords": [
+            "b",
+            "exocomps",
+            "two more exocomps",
+            "more drones",
+            "carter",
+            "map the station",
+            "analyze the footage",
+            "scout",
+            "wait",
+            "gather data"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": "carter"
+    },
+    "2127810205484535948": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Sealed Sub-Level",
+      "question": "Which landing party should beam down to the station and go through the locked door to the sub-level?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Kirk's team — Kirk, McKay, Fraiser, Garak",
+          "summary": "Kirk leads in person with McKay's science, Fraiser's medicine and Garak's cunning, putting the captain at risk from the unexplained forces below.",
+          "keywords": [
+            "a",
+            "option a",
+            "team a",
+            "kirk",
+            "mckay",
+            "fraiser",
+            "garak",
+            "captain goes",
+            "kirk's team"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Carter's team — Carter, Odo, McCoy, Daniel",
+          "summary": "A blend of science, security, medicine and scholarship goes in, risking some of the ship's key experts to the strange energy and chronal activity.",
+          "keywords": [
+            "b",
+            "option b",
+            "team b",
+            "carter",
+            "odo",
+            "mccoy",
+            "daniel",
+            "bones",
+            "sam"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "O'Neill's team — O'Neill, Rommie, Maybourne, G'Kar",
+          "summary": "A bold, unconventional group takes on the lockdown, with Maybourne's questionable loyalties and no dedicated medic adding risk.",
+          "keywords": [
+            "c",
+            "option c",
+            "team c",
+            "o'neill",
+            "oneill",
+            "jack",
+            "rommie",
+            "maybourne",
+            "g'kar",
+            "gkar"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b"
+    },
+    "2128172593429565692": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Echoes on a Loop",
+      "question": "Where should the landing party investigate next?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Crew quarters — investigate the tablet message",
+          "summary": "The team follows up on the message left on a tablet in the crew quarters, which may reveal what the station's people knew, while delaying a search of the other areas.",
+          "keywords": [
+            "a",
+            "crew quarters",
+            "quarters",
+            "tablet",
+            "message",
+            "read the message",
+            "bunks",
+            "personal log"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Infirmary — check the updated medical log",
+          "summary": "The team examines the recently updated medical log for clues about what happened to people here, with the chance that whoever or whatever updated it is still around.",
+          "keywords": [
+            "b",
+            "infirmary",
+            "medical log",
+            "medical",
+            "sickbay",
+            "mccoy",
+            "bones",
+            "doctor",
+            "check the log"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Sub-level door — seek answers beyond it",
+          "summary": "The team heads straight through the sub-level door where the answers may lie, risking exposure to whatever caused the disappearances before learning more.",
+          "keywords": [
+            "c",
+            "sub-level",
+            "sublevel",
+            "door",
+            "downstairs",
+            "go below",
+            "basement",
+            "locked door",
+            "answers"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "a",
+      "awayTeam": [
+        "Carter",
+        "Odo",
+        "McCoy",
+        "Daniel"
+      ]
+    },
+    "2128534981530063042": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Leaking Time",
+      "question": "Where should Carter's team go next: the infirmary for one last round of clues, or straight through the sub-level door?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Infirmary — one final search for clues",
+          "summary": "The team makes a last stop at the infirmary to learn more before heading down, delaying their approach to the rift while time keeps leaking.",
+          "keywords": [
+            "infirmary",
+            "medical",
+            "medical log",
+            "sickbay",
+            "clues",
+            "mccoy",
+            "bones",
+            "one more stop",
+            "learn more"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Sub-level door — head toward the rift",
+          "summary": "The team goes through the sub-level door to where the rift likely lies, risking exposure to the temporal bleed without further information.",
+          "keywords": [
+            "sub-level",
+            "sublevel",
+            "door",
+            "rift",
+            "head down",
+            "go down",
+            "downstairs",
+            "bleed",
+            "source"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": "a",
+      "awayTeam": [
+        "Carter",
+        "McCoy",
+        "Jackson",
+        "Odo"
+      ]
+    },
+    "2128897369328464259": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Sealed Door",
+      "question": "How should the team get past the sealed sub-level door under emergency lockdown?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Carter — bypass the lockdown panel",
+          "summary": "Carter opens the panel and tries to override the lockdown, which takes time and could trip further safeguards while Sheppard's team keeps aging.",
+          "keywords": [
+            "a",
+            "carter",
+            "sam",
+            "bypass",
+            "panel",
+            "rewire",
+            "hack",
+            "override",
+            "lockdown"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Odo — slip through the seal",
+          "summary": "Odo seeps through a gap to open the door from the other side, risking exposure alone to whatever temporal bleed lies beyond.",
+          "keywords": [
+            "b",
+            "odo",
+            "gap",
+            "slip through",
+            "shapeshift",
+            "liquid",
+            "seal",
+            "squeeze",
+            "other side"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Team — enter a door code",
+          "summary": "The team punches in a code suggested by fans, with the risk that a wrong entry fails or triggers the lockdown's defenses.",
+          "keywords": [
+            "c",
+            "code",
+            "keypad",
+            "password",
+            "enter",
+            "type",
+            "number",
+            "passcode",
+            "combination"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "c",
+      "awayTeam": [
+        "Carter",
+        "McCoy",
+        "Daniel",
+        "Odo"
+      ]
+    },
+    "2129259756913332659": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Failing Containment Field",
+      "question": "With the containment field failing and the fracture growing unstable, what should the team do with the station's life support power?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Team — divert life support to containment",
+          "summary": "Shoring up the field holds the fracture in and buys time, but the station loses air and heat, putting the team against the clock.",
+          "keywords": [
+            "a",
+            "option a",
+            "containment field",
+            "shore up the field",
+            "reinforce containment",
+            "hold it in",
+            "power the field",
+            "buy time",
+            "contain the fracture"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Team — feed power into the fracture",
+          "summary": "Feeding energy into the fracture might steady its structural integrity, but it is uncertain and the station still loses air and heat.",
+          "keywords": [
+            "b",
+            "option b",
+            "into the fracture",
+            "feed the fracture",
+            "feed it energy",
+            "stabilize the fracture",
+            "power the rift",
+            "structural integrity",
+            "steady the crack"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Team — keep life support, move quickly",
+          "summary": "The team keeps air and heat and works fast, gambling that the failing field holds long enough.",
+          "keywords": [
+            "c",
+            "option c",
+            "keep life support",
+            "leave the power",
+            "maintain life support",
+            "move quickly",
+            "work fast",
+            "keep the air on",
+            "trust the field"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "c",
+      "awayTeam": [
+        "Carter",
+        "Daniel",
+        "McCoy",
+        "Odo"
+      ]
+    },
+    "2129622145370038444": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "The Drifting Fractal",
+      "question": "Should the team go after the fractal now with an improvised plan, or wait for Thor and McKay to help plan a safe return while the fractal drifts toward the outer wall and the storm worsens?",
+      "options": [
+        {
+          "key": "mccoy",
+          "label": "McCoy — go after the fractal now",
+          "summary": "The team enters while the fractal is still inside the station, using whatever plan they can form on the way, with no guarantee of getting back.",
+          "keywords": [
+            "act now",
+            "go now",
+            "mccoy",
+            "bones",
+            "go after them",
+            "before the storm",
+            "inside the station",
+            "no time",
+            "rescue now",
+            "jump in"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "odo",
+          "label": "Odo — wait for Thor and McKay",
+          "summary": "Waiting yields a better plan and a way back, but the fractal keeps drifting toward the outer wall and the sandstorm keeps worsening.",
+          "keywords": [
+            "wait",
+            "odo",
+            "thor",
+            "mckay",
+            "better plan",
+            "way back",
+            "come back",
+            "be careful",
+            "patience",
+            "weigh in"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": null,
+      "awayTeam": [
+        "Carter",
+        "Daniel",
+        "McCoy",
+        "Odo"
+      ]
+    },
+    "2112212427849031888": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "Interlude",
+      "missionNumber": null,
+      "part": null,
+      "title": "Three Crises, One Ship",
+      "question": "Which of the three outstanding contacts should the Enterprise-D set course for next: the Ferengi shadow auction, the extraction of Harven Zax, or the silent Kirin Outpost Gamma-3?",
+      "options": [
+        {
+          "key": "heist",
+          "label": "The Heist — pursue Artifact Omicron-8",
+          "summary": "Go after a Ferengi shadow auction for an artifact that may be a subspace weapon outlawed under the Khitomer Accords, which means dealing in an illicit and potentially dangerous underworld.",
+          "keywords": [
+            "heist",
+            "contact one",
+            "auction",
+            "ferengi",
+            "artifact",
+            "omicron-8",
+            "weapon",
+            "khitomer",
+            "first contact",
+            "option 1"
+          ]
+        },
+        {
+          "key": "delivery",
+          "label": "The Delivery — extract broker Harven Zax",
+          "summary": "Follow Starfleet's priority order to extract Zax and deliver him within sixty hours, while the Romulans, the Orion Syndicate and a Klingon Great House all want him.",
+          "keywords": [
+            "delivery",
+            "contact two",
+            "zax",
+            "harven",
+            "broker",
+            "extract",
+            "vespian",
+            "starfleet orders",
+            "rendezvous",
+            "option 2"
+          ]
+        },
+        {
+          "key": "fracture",
+          "label": "The Fracture — investigate silent Gamma-3",
+          "summary": "Find out what happened to the twenty-three crew of a research outpost that has gone unexplainedly silent for seventy-five hours, with the nature of the threat completely unknown.",
+          "keywords": [
+            "fracture",
+            "contact three",
+            "gamma-3",
+            "kirin",
+            "outpost",
+            "silence",
+            "rescue",
+            "research station",
+            "twenty-three",
+            "option 3"
+          ]
+        }
+      ],
+      "canon": "delivery"
+    },
+    "2112574816066613449": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "1.1",
+      "title": "The Rescue at the Horizon",
+      "question": "Whose advice do you follow to get Harven Zax off his shrouded cruiser before it falls into the black hole?",
+      "options": [
+        {
+          "key": "sheppard",
+          "label": "Sheppard — fly the jumper and board",
+          "summary": "Send the jumper with an away team to disable the shroud by hand or carry everyone back, risking that a fully loaded jumper can't climb out of the gravity well.",
+          "keywords": [
+            "a",
+            "sheppard",
+            "jumper",
+            "puddle jumper",
+            "away team",
+            "board the cruiser",
+            "fly over",
+            "by hand",
+            "risk the jumper"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "data",
+          "label": "Data — tractor beam and crack shroud",
+          "summary": "Move the Enterprise into tractor range to slow the cruiser while Data, Carter and McKay try to bring down the shroud, risking the ship near the event horizon with a margin of four minutes and twelve seconds.",
+          "keywords": [
+            "b",
+            "data",
+            "tractor beam",
+            "tractor",
+            "enterprise",
+            "scotty",
+            "carter",
+            "mckay",
+            "shroud",
+            "risk the enterprise"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": "sheppard"
+    },
+    "2112937203009777910": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "1.2",
+      "title": "Sending the Puddle Jumper",
+      "question": "Who are you sending in the puddle jumper to pilot it and shut down the cruiser's anti-abduction shroud?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Sheppard and McKay — fly and hack",
+          "summary": "Sheppard pilots while McKay bypasses the shroud, relying on McKay to crack unfamiliar systems under pressure as the cruiser nears the black hole.",
+          "keywords": [
+            "sheppard and mckay",
+            "shep and mckay",
+            "mckay",
+            "rodney",
+            "atlantis team",
+            "mcshep",
+            "option a"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "O'Neill and Carter — SG-1 duo",
+          "summary": "O'Neill pilots while Carter takes down the shroud, betting on SG-1 teamwork while putting two key people at risk near the black hole.",
+          "keywords": [
+            "o'neill and carter",
+            "oneill and carter",
+            "jack and sam",
+            "carter",
+            "sam",
+            "sg-1",
+            "sg1",
+            "option b"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Sheppard and Thor — pilot and Asgard",
+          "summary": "Sheppard flies while Thor uses Asgard expertise on the shroud, at the risk of putting the Asgard commander in harm's way.",
+          "keywords": [
+            "sheppard and thor",
+            "shep and thor",
+            "thor",
+            "asgard",
+            "supreme commander",
+            "little grey guy",
+            "option c"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "d",
+          "label": "O'Neill and Data — pilot and android",
+          "summary": "O'Neill pilots while Data bypasses the shroud, gaining speed and precision but risking the Enterprise's android officer on the cruiser.",
+          "keywords": [
+            "o'neill and data",
+            "oneill and data",
+            "jack and data",
+            "data",
+            "android",
+            "commander data",
+            "option d"
+          ],
+          "letter": "D"
+        }
+      ],
+      "canon": "d"
+    },
+    "2113299591487455450": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "1.3",
+      "title": "The Debris Field",
+      "question": "How should the jumper get past the fourteen fragments of thruster debris on an intercept course?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Punch through — ride the shields",
+          "summary": "Take the hits on the shields to save time, at the risk of damaging the jumper.",
+          "keywords": [
+            "punch through",
+            "punch",
+            "shields",
+            "ride the shields",
+            "take the hits",
+            "straight through",
+            "save time",
+            "ram",
+            "full speed"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Thread it slow — go around",
+          "summary": "Plot a careful course around the debris while the cruiser drifts ever closer to the event horizon.",
+          "keywords": [
+            "thread it",
+            "thread",
+            "slow",
+            "go around",
+            "plot a course",
+            "avoid",
+            "dodge",
+            "careful",
+            "maneuver",
+            "weave"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Clear a path — launch drones",
+          "summary": "Blast the wreckage with drones, leaving fewer in reserve for later.",
+          "keywords": [
+            "clear a path",
+            "drones",
+            "launch drones",
+            "blast",
+            "shoot",
+            "fire",
+            "destroy debris",
+            "wreckage",
+            "clear the way"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b",
+      "awayTeam": [
+        "O'Neill",
+        "Data"
+      ]
+    },
+    "2113661979235856825": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "1.4",
+      "title": "Dramatis Personae",
+      "question": "How do you get the four passengers off the falling cruiser: tractor it to buy time, or pack everyone into the jumper?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Buy time — tractor beam, then transport",
+          "summary": "The Enterprise tractors the cruiser while Data works to drop the shroud so the passengers can be beamed out, but the clock is ticking and the Enterprise is dragged closer to the black hole.",
+          "keywords": [
+            "a",
+            "buy time",
+            "tractor",
+            "tractor beam",
+            "beam them",
+            "transport",
+            "drop the shroud",
+            "data",
+            "option a",
+            "slow its fall"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Pack the jumper — fly everyone out",
+          "summary": "Load all passengers into the jumper and fly straight back, which is quick but risks a fully loaded craft failing against the black hole's gravity.",
+          "keywords": [
+            "b",
+            "pack the jumper",
+            "jumper",
+            "load everyone",
+            "fly back",
+            "all aboard",
+            "option b",
+            "fly out",
+            "quick",
+            "punch it"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": "b",
+      "awayTeam": [
+        "Jack"
+      ]
+    },
+    "2114024366740848725": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "1.5",
+      "title": "Room for Dunsel",
+      "question": "Do you leave the battered utility robot Dunsel behind or bring him aboard the puddle jumper as you abandon ship?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Leave Dunsel behind — save the weight",
+          "summary": "Follow the cold equations and abandon the robot, sparing the jumper roughly 60 extra kilograms that would make the flight back harder and more dangerous.",
+          "keywords": [
+            "a",
+            "leave him",
+            "leave dunsel",
+            "leave him behind",
+            "cold equations",
+            "too heavy",
+            "extra weight",
+            "robespierre",
+            "rust bucket",
+            "unacceptable risk"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "All aboard — give Dunsel a lift",
+          "summary": "Save the little droid from going down with the ship, at the risk that his extra weight makes the escape flight more difficult and dangerous.",
+          "keywords": [
+            "b",
+            "all aboard",
+            "bring him",
+            "take dunsel",
+            "save dunsel",
+            "give him a lift",
+            "no droid left behind",
+            "milo",
+            "data",
+            "little guy"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": "b",
+      "awayTeam": [
+        "Jack",
+        "Data"
+      ]
+    },
+    "2114386755524727128": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "1.6",
+      "title": "At the Event Horizon",
+      "question": "Do you beam the two mercenaries aboard the Enterprise before their shuttle crosses the event horizon, or let them fall?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Garak — Beam the mercenaries aboard",
+          "summary": "Rescue the two hired guns to find out who hired them, at the risk of bringing armed hostiles onto the ship.",
+          "keywords": [
+            "a",
+            "beam them aboard",
+            "beam them up",
+            "save them",
+            "rescue",
+            "transport",
+            "garak",
+            "who hired them",
+            "interrogate",
+            "brig",
+            "dead men tell no tales"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "G'Kar and Zax — Let them fall",
+          "summary": "Leave the mercenaries to the black hole to keep the Enterprise free of hostile strangers, losing whatever they know.",
+          "keywords": [
+            "b",
+            "let them fall",
+            "leave them",
+            "let them die",
+            "black hole",
+            "g'kar",
+            "zax",
+            "harven",
+            "too risky",
+            "no mercy",
+            "their choice"
+          ],
+          "letter": "B"
+        }
+      ],
+      "canon": "a",
+      "awayTeam": [
+        "Jack",
+        "Data",
+        "Robespierre",
+        "Dunsel"
+      ]
+    },
+    "2114749143541293498": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "1.7",
+      "title": "Escape Velocity",
+      "question": "Which plan do you use to escape the black hole before it's too late: Carter's warp bubble, McKay's slingshot, or Thor's counter-field?",
+      "options": [
+        {
+          "key": "carter",
+          "label": "Carter — Warp bubble, climb on impulse",
+          "summary": "A low-level warp field cuts the ship's effective mass so impulse can pull clear, but if the calibration fails and the field destabilizes, the ship is lost.",
+          "keywords": [
+            "carter",
+            "warp bubble",
+            "bubble",
+            "low-level warp field",
+            "reduce mass",
+            "impulse",
+            "slow and steady",
+            "calibration",
+            "sam",
+            "plan a"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "mckay",
+          "label": "McKay — Slingshot around the black hole",
+          "summary": "Dive towards the ergosphere and use the black hole's spin to be flung out faster, which is catastrophic if McKay's math is even slightly off.",
+          "keywords": [
+            "mckay",
+            "rodney",
+            "slingshot",
+            "ergosphere",
+            "dive",
+            "spin",
+            "fling",
+            "math",
+            "penrose",
+            "plan b"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "thor",
+          "label": "Thor — Deflector counter-field, jump to warp",
+          "summary": "A modified deflector array flattens space ahead so the ship can go straight to warp, at the cost of considerable strain on its systems.",
+          "keywords": [
+            "thor",
+            "asgard",
+            "counter-field",
+            "counterfield",
+            "deflector",
+            "corridor",
+            "flat space",
+            "straight to warp",
+            "strain",
+            "plan c"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "thor"
+    },
+    "2115111530765414663": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "2.1",
+      "title": "Three Roads to Rendezvous",
+      "question": "Which route should the Enterprise take to deliver Zax before Starfleet's deadline: the Klingon corridor, the frontier, or the expanse?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Klingon corridor — fastest straight warp run",
+          "summary": "It arrives with hours to spare but crosses the border territory of a Klingon Great House that purportedly wants Zax dead.",
+          "keywords": [
+            "klingon",
+            "klingons",
+            "corridor",
+            "klingon corridor",
+            "great house",
+            "fastest",
+            "straight run",
+            "fight",
+            "option a"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Frontier — long detour around Klingon space",
+          "summary": "It avoids the Klingons but eats deep into the time margin and crosses Orion Syndicate space full of bounty hunters after Zax.",
+          "keywords": [
+            "frontier",
+            "detour",
+            "long way",
+            "go around",
+            "orion",
+            "syndicate",
+            "bounty hunters",
+            "pirates",
+            "option b"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Expanse — cross unpatrolled space at sublight",
+          "summary": "It avoids both the Klingons and the Syndicate but arrives with almost no time to spare and has no backup if anything goes wrong.",
+          "keywords": [
+            "expanse",
+            "the expanse",
+            "sublight",
+            "impulse",
+            "shortest",
+            "gravity shear",
+            "unpatrolled",
+            "no patrols",
+            "option c"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "c"
+    },
+    "2115473918857273473": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "2.2",
+      "title": "Close Quarters",
+      "question": "Where do you start in finding out why Harven Zax is worth so much trouble and who might come for him?",
+      "options": [
+        {
+          "key": "zax",
+          "label": "Zax — question him directly",
+          "summary": "Go straight to the source and ask why he's worth all this trouble, though his boastful tales don't add up.",
+          "keywords": [
+            "a",
+            "zax",
+            "harven",
+            "question zax",
+            "ask zax",
+            "source",
+            "the man himself",
+            "ten forward"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "lucinda",
+          "label": "Lucinda — ask the bodyguard",
+          "summary": "His bodyguard must know who has been after him and why, but she is not someone you want to cross.",
+          "keywords": [
+            "b",
+            "lucinda",
+            "shockley",
+            "bodyguard",
+            "ask lucinda",
+            "ask her",
+            "guard"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "milo",
+          "label": "Milo — talk to the protégé",
+          "summary": "The shy but friendly protégé hears everything and may say more than his employer would.",
+          "keywords": [
+            "c",
+            "milo",
+            "protégé",
+            "protege",
+            "talk to milo",
+            "nerd",
+            "young man",
+            "kid"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "robespierre",
+          "label": "Robespierre — press the Federation's man",
+          "summary": "He likely knows what Starfleet is holding back, but he is irritable and guards a sealed diplomatic pouch.",
+          "keywords": [
+            "d",
+            "robespierre",
+            "oswin",
+            "press robespierre",
+            "diplomat",
+            "pouch",
+            "federation's man",
+            "starfleet"
+          ],
+          "letter": "D"
+        },
+        {
+          "key": "dunsel",
+          "label": "Dunsel — help Data repair him",
+          "summary": "Repairing the glitching robot's memory core could cost him what's left of his memory or shut him down for good.",
+          "keywords": [
+            "e",
+            "dunsel",
+            "robot",
+            "fix dunsel",
+            "repair",
+            "data",
+            "memory core",
+            "droid"
+          ],
+          "letter": "E"
+        }
+      ],
+      "canon": "dunsel"
+    },
+    "2115836306236600484": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "2.3",
+      "title": "The Mercs' Bargain",
+      "question": "The captured mercs offer information in exchange for their freedom: what do you do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Make the deal — trade freedom for answers",
+          "summary": "Release the mercs at the next port in return for answers now, trusting that the information is worth it.",
+          "keywords": [
+            "make the deal",
+            "deal",
+            "accept",
+            "let them go",
+            "free them",
+            "quid pro quo",
+            "bargain",
+            "trade",
+            "next port",
+            "liberty"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Refuse — send them to the brig",
+          "summary": "Reject the bargain and hand the mercs to the authorities at the rendezvous if they still won't cooperate, at the risk of never getting their information.",
+          "keywords": [
+            "refuse",
+            "no deal",
+            "brig",
+            "lock them up",
+            "authorities",
+            "hand them over",
+            "make them wait",
+            "reject",
+            "let them think",
+            "turn them in"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Garak — have a quiet word",
+          "summary": "Garak may get the truth without a bargain, but his methods are unpredictable and could cost you with Kirk.",
+          "keywords": [
+            "garak",
+            "send in garak",
+            "quiet word",
+            "interrogate",
+            "interrogation",
+            "tailor",
+            "plain simple garak",
+            "get the truth",
+            "persuade"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "c"
+    },
+    "2116198695305654492": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "2.4",
+      "title": "The Green Infestation",
+      "question": "How do you deal with the warp-field-feeding subspace organisms overrunning the Enterprise?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Starve them — drop out of warp",
+          "summary": "Let the nacelles go cold to deprive the organisms of food, costing hours the Enterprise can't spare with no idea how long they can survive without feeding.",
+          "keywords": [
+            "starve",
+            "drop out of warp",
+            "cold nacelles",
+            "power down",
+            "shut down warp",
+            "go cold",
+            "wait them out",
+            "impulse",
+            "option a"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Burn them off — baryon sweep",
+          "summary": "Rig the ship to hit her own nacelles with a baryon sweep that could strip them clean but might damage the warp coils needed to deliver Zax on time.",
+          "keywords": [
+            "burn",
+            "burn them off",
+            "baryon",
+            "baryon sweep",
+            "sweep",
+            "fry them",
+            "scorch",
+            "strip them",
+            "option b"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Flush them off — vent warp plasma",
+          "summary": "Vent warp plasma through the nacelles to blast the organisms loose, losing plasma needed for speed and leaving a trail that leads Zax's hunters to the ship.",
+          "keywords": [
+            "flush",
+            "flush them",
+            "vent",
+            "vent plasma",
+            "warp plasma",
+            "plasma",
+            "blast them loose",
+            "purge",
+            "option c"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b"
+    },
+    "2116561082571759844": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "2.5",
+      "title": "The Mole Aboard",
+      "question": "With a saboteur from the cruiser now aboard the Enterprise, what do you do first to find them?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Search — go through the guest quarters",
+          "summary": "A fast, direct search that a careful mole may have prepared for, which tips your hand and breaches diplomatic privilege, so Robespierre will report it to Starfleet.",
+          "keywords": [
+            "search",
+            "search the quarters",
+            "guest quarters",
+            "rooms",
+            "toss their rooms",
+            "fast and direct",
+            "find evidence",
+            "option a"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Starfleet — request passenger background checks",
+          "summary": "Starfleet Command would be thorough but slow, and the answers may not arrive before the delivery.",
+          "keywords": [
+            "background checks",
+            "background",
+            "starfleet",
+            "starfleet command",
+            "records",
+            "vet them",
+            "dossiers",
+            "option b"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Question — quietly check their whereabouts",
+          "summary": "Subtly ask each passenger where they were in the hour of the sabotage, while taking care not to reveal your suspicions.",
+          "keywords": [
+            "question",
+            "whereabouts",
+            "alibi",
+            "alibis",
+            "surreptitiously",
+            "subtle",
+            "quietly",
+            "interview",
+            "don't tip your hand",
+            "option c"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "d",
+          "label": "Confront — accuse all four passengers together",
+          "summary": "Announcing a saboteur to all four and watching their reactions might shake something loose or drive the mole to ground.",
+          "keywords": [
+            "confront",
+            "confront them",
+            "gather",
+            "all four",
+            "accuse",
+            "announce",
+            "watch reactions",
+            "shake loose",
+            "option d"
+          ],
+          "letter": "D"
+        },
+        {
+          "key": "e",
+          "label": "Bait — use Dunsel to lure mole",
+          "summary": "Leaking that Dunsel's memory can be fully restored could catch the mole in the act, but Dunsel may not survive a second attempt.",
+          "keywords": [
+            "bait",
+            "dunsel",
+            "use dunsel",
+            "trap",
+            "lure",
+            "memory restored",
+            "sting",
+            "set a trap",
+            "option e"
+          ],
+          "letter": "E"
+        }
+      ],
+      "canon": "e"
+    },
+    "2116938569453555877": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": null,
+      "title": "The Trap Backfires",
+      "question": "With the warp core offline, a beacon broadcasting your position and a mystery ship minutes away, what do you do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Beacon — find and silence it",
+          "summary": "Search the ship and silence the beacon before the mystery ship can lock on, though the search pulls crew away from defense.",
+          "keywords": [
+            "beacon",
+            "locate",
+            "find the beacon",
+            "silence",
+            "signal",
+            "transmitter",
+            "search",
+            "shut it off",
+            "jam",
+            "go dark"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Defend — prepare to repel boarders",
+          "summary": "Post armed teams at key points and a guard on Zax so the ship is ready for a fight, while the beacon keeps transmitting.",
+          "keywords": [
+            "defend",
+            "repel",
+            "boarders",
+            "armed teams",
+            "guard",
+            "zax",
+            "fortify",
+            "security",
+            "prepare",
+            "hold the ship"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Strike — board the mystery ship first",
+          "summary": "Send a strike team in the puddle jumper to end the threat early, at the risk of leaving the Enterprise badly weakened if boarded.",
+          "keywords": [
+            "strike",
+            "hit them first",
+            "attack",
+            "puddle jumper",
+            "jumper",
+            "strike team",
+            "board their ship",
+            "offense",
+            "preemptive",
+            "ambush"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b"
+    },
+    "2117300957209907235": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "3.2",
+      "title": "Columns of White Light",
+      "question": "With mercs beaming aboard, the beacon guiding their transporters and too few hands to do everything, what do you do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Beacon — hunt it down and kill it",
+          "summary": "Send a team to destroy the beacon, stopping reinforcements and preventing Zax from being beamed away, though it pulls people out of the fight.",
+          "keywords": [
+            "beacon",
+            "hunt the beacon",
+            "kill the beacon",
+            "destroy the beacon",
+            "find it",
+            "stop reinforcements",
+            "transporters",
+            "silence the beacon",
+            "option a"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Guests — fall back and fortify deck",
+          "summary": "Pull every team back to turn the guest deck into a fortress protecting Zax, but this hands the mercs the rest of the ship.",
+          "keywords": [
+            "fall back",
+            "protect the guests",
+            "guest deck",
+            "fortress",
+            "protect zax",
+            "defend zax",
+            "hold the line",
+            "regroup",
+            "option b"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Hunt — pick off squads via crawlways",
+          "summary": "Use Jefferies tubes and crawlways to take out squads one at a time before they regroup, leaving the guests with almost no protection.",
+          "keywords": [
+            "take the fight",
+            "jefferies tubes",
+            "crawlways",
+            "pick them off",
+            "ambush",
+            "guerrilla",
+            "attack",
+            "hunt the squads",
+            "option c"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "a"
+    },
+    "2117663345704870259": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": null,
+      "title": "Help from the Brig",
+      "question": "With the remaining strike squads converging on Carter's outnumbered team on the guest deck, what do you do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Guest deck — send everyone to reinforce",
+          "summary": "Sending everyone to help Carter could turn the tide, but it leaves the bridge with a skeleton crew against enemies who know exactly where to hit.",
+          "keywords": [
+            "reinforce",
+            "guest deck",
+            "help carter",
+            "backup",
+            "protect zax",
+            "defend",
+            "all hands",
+            "send everyone"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Data and Rommie — hijack enemy comms",
+          "summary": "Cracking the squads' helmet chatter lets the crew feed them false orders, but it takes time and the advantage vanishes if the strike teams notice.",
+          "keywords": [
+            "hijack",
+            "comms",
+            "data",
+            "rommie",
+            "false orders",
+            "encryption",
+            "hack",
+            "ambush",
+            "decrypt",
+            "trick them"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Enterprise — open fire on their cruiser",
+          "summary": "Crippling the cruiser would strand the boarders, but it will fire back and Carter's team is on its own until the battle ends.",
+          "keywords": [
+            "fire",
+            "guns",
+            "cruiser",
+            "their ship",
+            "phasers",
+            "torpedoes",
+            "cripple",
+            "no ride home",
+            "attack the ship"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b"
+    },
+    "2118025733129764897": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": null,
+      "title": "The Hunters Become Hunted",
+      "question": "With the boarders defeated and their cruiser abandoning them and breaking away from the Enterprise, what do you do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Tractor beam — hold the cruiser",
+          "summary": "Locking a tractor beam on the cruiser could let its crew be questioned, but it keeps a hostile warship close enough to fight back.",
+          "keywords": [
+            "tractor beam",
+            "tractor",
+            "lock on",
+            "hold it",
+            "hold the cruiser",
+            "capture",
+            "interrogate",
+            "answer questions",
+            "don't let it escape"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Give chase — disable its engines",
+          "summary": "Pursuing and knocking out the engines could stop it before warp, but it means a firefight and possibly leaving the Enterprise exposed while boarders are still being secured.",
+          "keywords": [
+            "give chase",
+            "chase",
+            "pursue",
+            "disable engines",
+            "target engines",
+            "fire",
+            "before warp",
+            "go after them"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Let it go — unmask the prisoners",
+          "summary": "Letting the cruiser leave puts the focus on securing the ship and identifying the soldiers, but whoever is behind the attack gets away.",
+          "keywords": [
+            "let it go",
+            "let them go",
+            "secure the enterprise",
+            "secure the ship",
+            "helmets",
+            "unmask",
+            "who's under",
+            "prisoners",
+            "stay"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "c"
+    },
+    "2118388121083510951": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "3.5",
+      "title": "The Predator Decloaks",
+      "question": "With Captain Kordath demanding that Harven Zax be handed over because the Enterprise is in Klingon space, what do you do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Refuse — Zax stays under Federation protection",
+          "summary": "Kirk follows his orders and denies the demand, but the barely recovered Enterprise may face attack from a Bird-of-Prey that just destroyed a cruiser.",
+          "keywords": [
+            "refuse",
+            "say no",
+            "protect zax",
+            "federation protection",
+            "orders",
+            "stand firm",
+            "don't hand him over",
+            "shields up",
+            "fight"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Stall — Robespierre argues jurisdiction",
+          "summary": "Demanding the warrant and dragging out talks buys Scotty time to restore the ship, but Klingon patience is short and Robespierre may make things worse.",
+          "keywords": [
+            "stall",
+            "warrant",
+            "robespierre",
+            "councilor",
+            "jurisdiction",
+            "negotiate",
+            "buy time",
+            "scotty",
+            "talk",
+            "delay",
+            "diplomacy"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Run — go to warp",
+          "summary": "Fleeing could leave the Klingons behind, but it's a long way out of Klingon space and a Bird-of-Prey is built for the chase.",
+          "keywords": [
+            "run",
+            "warp",
+            "flee",
+            "escape",
+            "get out of there",
+            "punch it",
+            "retreat",
+            "outrun",
+            "leave"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b"
+    },
+    "2118750509163045316": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "4.1",
+      "title": "Four Hours to Unmask",
+      "question": "With four hours before Kordath's deadline, how do you find out which of the four guests sabotaged the cruiser?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Question guests quietly — check their whereabouts",
+          "summary": "Casually learn where each guest was when the cruiser's engines failed without revealing why, though answers may be incomplete and pushing too hard could tip your hand.",
+          "keywords": [
+            "quietly question",
+            "question them quietly",
+            "subtle",
+            "alibi",
+            "where were they",
+            "whereabouts",
+            "discreet",
+            "casual questions",
+            "interview",
+            "don't tip our hand"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Confront all four with the sabotage",
+          "summary": "Gather the guests, reveal the sabotage and question them openly to read their reactions, but the saboteur will be on guard from then on.",
+          "keywords": [
+            "confront",
+            "gather them",
+            "all four",
+            "reveal sabotage",
+            "question openly",
+            "reactions",
+            "accuse",
+            "direct approach",
+            "put them in a room"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Search the guests' quarters",
+          "summary": "Look for evidence while the guests are busy elsewhere, though a careful saboteur may have left nothing and searching a diplomat's quarters risks an incident.",
+          "keywords": [
+            "search",
+            "search quarters",
+            "search their rooms",
+            "look for evidence",
+            "clues",
+            "sneak in",
+            "investigate quarters",
+            "toss the rooms",
+            "while they're busy"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b"
+    },
+    "2119112897209000345": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "4.2",
+      "title": "The Forged Warrant",
+      "question": "Now that you know Kordath's warrant is forged and the House of Kerath is behind it, how do you use that knowledge?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Expose Kerath — broadcast to all ships",
+          "summary": "Publicly accuse the House of Kerath of threatening a Federation starship with a forged warrant, which could shame Kordath into withdrawing or provoke him, and risks a lifelong enemy.",
+          "keywords": [
+            "expose",
+            "expose him",
+            "broadcast",
+            "all ships",
+            "open a channel",
+            "accuse",
+            "public",
+            "shame",
+            "call him out",
+            "tell everyone"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Tell Kordath privately — offer honorable exit",
+          "summary": "Quietly reveal what you know and let Kordath withdraw with honor intact, though he may mistake discretion for weakness.",
+          "keywords": [
+            "privately",
+            "private",
+            "tell him",
+            "honor",
+            "quietly",
+            "way out",
+            "save face",
+            "discreet",
+            "negotiate",
+            "back down"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Report to the High Council",
+          "summary": "Report the House of Kerath's forgery through official channels and let the Council handle it, though it may not act before the deadline.",
+          "keywords": [
+            "high council",
+            "council",
+            "official channels",
+            "report",
+            "proper course",
+            "klingon council",
+            "chancellor",
+            "diplomatic",
+            "by the book",
+            "starfleet channels"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": "b"
+    },
+    "2119475284739051947": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "4.3",
+      "title": "Night Moves",
+      "question": "With recovered footage showing Lucinda lied about her whereabouts on the night of the sabotage, how do you act on it before the handoff?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Lucinda — confront her with the footage",
+          "summary": "Show Lucinda the recording and ask why she was in Milo's quarters, though a professional caught in a lie may clam up.",
+          "keywords": [
+            "a",
+            "confront lucinda",
+            "lucinda",
+            "show her the footage",
+            "ask lucinda",
+            "confront her",
+            "caught in a lie"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Milo — question him about the visit",
+          "summary": "Press the nervous, eager-to-please Milo for the truth, though whatever you ask will likely get back to Lucinda and tip your hand.",
+          "keywords": [
+            "b",
+            "ask milo",
+            "milo",
+            "question milo",
+            "talk to milo",
+            "weak link",
+            "nervous",
+            "eager to please"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Everyone — play footage on big screen",
+          "summary": "Gather all four guests and question Lucinda and Milo openly, catching them off-guard but showing the saboteur your entire hand.",
+          "keywords": [
+            "c",
+            "big screen",
+            "gather everyone",
+            "all four",
+            "play the footage",
+            "question in the open",
+            "off-guard",
+            "group confrontation"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "d",
+          "label": "Watch them — keep the footage secret",
+          "summary": "Discreetly monitor both to keep your advantage, though the question stays open with the handoff less than two hours away.",
+          "keywords": [
+            "d",
+            "watch them",
+            "monitor",
+            "surveillance",
+            "keep it secret",
+            "wait and see",
+            "discreetly",
+            "observe",
+            "tail them"
+          ],
+          "letter": "D"
+        }
+      ],
+      "canon": "d"
+    },
+    "2119837672403280180": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "4.4",
+      "title": "Brandy Before the Handoff",
+      "question": "Which four-person team will beam down to P3X-461 to escort your guests to the Starfleet security team at the stargate: A, B, or C?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Team A — escort guests to stargate",
+          "summary": "Send the four-person lineup in row A to deliver all four guests, trusting its mix to handle any trouble from a still-unexposed saboteur.",
+          "keywords": [
+            "a",
+            "team a",
+            "option a",
+            "row a",
+            "group a",
+            "choose a",
+            "squad a"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Team B — escort guests to stargate",
+          "summary": "Send the four-person lineup in row B to deliver all four guests, trusting its mix to handle any trouble from a still-unexposed saboteur.",
+          "keywords": [
+            "b",
+            "team b",
+            "option b",
+            "row b",
+            "group b",
+            "choose b",
+            "squad b"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Team C — escort guests to stargate",
+          "summary": "Send the four-person lineup in row C to deliver all four guests, trusting its mix to handle any trouble from a still-unexposed saboteur.",
+          "keywords": [
+            "c",
+            "team c",
+            "option c",
+            "row c",
+            "group c",
+            "choose c",
+            "squad c"
+          ],
+          "letter": "C"
+        }
+      ],
+      "canon": null
+    },
+    "2120200060004966405": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": "4.5",
+      "title": "Moment of Truth",
+      "question": "Do you arrest anyone as the mole before the team beams down, and if so, who and why?",
+      "options": [
+        {
+          "key": "zax",
+          "label": "Arrest Zax, the information broker",
+          "summary": "Detain the underworld broker seeking a Starfleet deal, risking the loss of his trove of secrets if he is not the mole.",
+          "keywords": [
+            "zax",
+            "harven",
+            "harven zax",
+            "broker",
+            "information broker",
+            "arrest zax",
+            "impostor",
+            "fake zax",
+            "secrets"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "lucinda",
+          "label": "Arrest Lucinda, Zax's bodyguard",
+          "summary": "Detain the dishonorably discharged soldier with organized crime ties, risking Zax losing his protection while the real mole stays free.",
+          "keywords": [
+            "lucinda",
+            "shockley",
+            "lucinda shockley",
+            "bodyguard",
+            "arrest lucinda",
+            "dishonorably discharged",
+            "terran defense force",
+            "organized crime"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "robespierre",
+          "label": "Arrest Councilor Robespierre",
+          "summary": "Detain the duplicitous politician who has beaten every corruption charge, risking political fallout if the accusation does not hold.",
+          "keywords": [
+            "robespierre",
+            "councilor",
+            "councillor",
+            "politician",
+            "arrest robespierre",
+            "corruption",
+            "duplicity",
+            "never convicted"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "milo",
+          "label": "Arrest Milo, the man without records",
+          "summary": "Detain the guest Starfleet has no record of, risking that his blank file is a red herring and the real mole stays free.",
+          "keywords": [
+            "milo",
+            "arrest milo",
+            "no record",
+            "doesn't exist",
+            "does not exist",
+            "ghost",
+            "art form",
+            "unknown"
+          ],
+          "letter": "D"
+        },
+        {
+          "key": "none",
+          "label": "Arrest no one and beam down",
+          "summary": "Hold off on any arrest and proceed with the delivery, risking that the unexposed mole strikes on the surface.",
+          "keywords": [
+            "no one",
+            "nobody",
+            "none",
+            "no arrest",
+            "wait",
+            "hold off",
+            "not yet",
+            "beam down"
+          ],
+          "letter": "E"
+        }
+      ],
+      "canon": "none",
+      "awayTeam": [
+        "Kirk",
+        "Data",
+        "Daniel",
+        "Teal'c"
+      ]
+    },
+    "2120562447983800504": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Delivery",
+      "missionNumber": 2,
+      "part": null,
+      "title": "The Missing Passcode",
+      "question": "With the receiving team failing to give the identification passcode beside an active Stargate, what do you do?",
+      "options": [
+        {
+          "key": "a",
+          "label": "Take the gate — draw weapons",
+          "summary": "Seize the Stargate by force before anyone goes through, risking a firefight beside an open wormhole with four civilians in the line of fire.",
+          "keywords": [
+            "take the gate",
+            "seize the gate",
+            "draw weapons",
+            "phasers",
+            "stun them",
+            "firefight",
+            "attack",
+            "secure the stargate",
+            "shut it down",
+            "ambush"
+          ],
+          "letter": "A"
+        },
+        {
+          "key": "b",
+          "label": "Give them Milo",
+          "summary": "Hand over Milo, deduced to be the real Zax, which satisfies a genuine Starfleet team but delivers him to the wrong people if they are impostors.",
+          "keywords": [
+            "give them milo",
+            "hand over milo",
+            "send milo",
+            "milo",
+            "real zax",
+            "real harven zax",
+            "trust them",
+            "give up milo"
+          ],
+          "letter": "B"
+        },
+        {
+          "key": "c",
+          "label": "Give them the decoy “Zax”",
+          "summary": "Hand over the flamboyant decoy, which lies to Starfleet if the team is genuine or sends impostors away with the wrong man.",
+          "keywords": [
+            "decoy",
+            "fake zax",
+            "give them zax",
+            "hand over the decoy",
+            "flamboyant",
+            "wrong guy",
+            "bluff",
+            "fopdoodle",
+            "trick them"
+          ],
+          "letter": "C"
+        },
+        {
+          "key": "d",
+          "label": "Demand the passcode",
+          "summary": "Require the team to identify themselves before anyone is handed over, risking that impostors realise you are onto them.",
+          "keywords": [
+            "passcode",
+            "demand the passcode",
+            "password",
+            "code",
+            "identify yourselves",
+            "verify",
+            "authenticate",
+            "ask for id",
+            "challenge them",
+            "prove it"
+          ],
+          "letter": "D"
+        }
+      ],
+      "canon": "d",
+      "awayTeam": [
+        "Kirk",
+        "Daniel",
+        "Data",
+        "Teal’c"
+      ]
     }
-  }
+  },
+  "seeds": [
+    "2121649611437920485",
+    "2122012000146386955",
+    "2112212427849031888"
+  ]
 }

@@ -85,6 +85,10 @@ Manage the routine at https://claude.ai/code/routines. Readouts the routine writ
 
 As a fallback, `scripts/local-sync.sh` does the same job from a Mac using your local `claude` login. `scripts/install-local-sync.sh` installs it as a launchd job. It's not installed by default.
 
+## Missions and seeds
+
+Each mission is its own quote chain: a mission's first post ("Choose your third #Amalgaverse mission!") quotes nothing. The updater picks up new mission starts from the author's timeline by their shape. If one is ever missed, add any post ID from that mission to `seeds` in `data/curation.json`. The updater follows the quotes back from there and recovers the whole mission. `node scripts/update.mjs --catalog-only` catalogues a backfill locally with Claude, without fetching votes.
+
 ## Curation
 
 `data/curation.json` holds each beat's title, question and options. When a new beat appears, the updater catalogues it automatically using Claude. It extracts the options, keywords and away team, and works out which option the previous beat actually followed. Those entries are marked `"auto": true` and you can edit them freely. `data/crew.json` holds the crew manifest and ship assets. Set `"status": "lost"` on anyone the fleet gets killed.

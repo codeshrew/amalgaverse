@@ -48,7 +48,7 @@ const currentBeat = () => [...S.beats].reverse().find((b) => b.status === 'open'
 const optByKey = (b, k) => b.options.find((o) => o.key === k);
 
 function missionLabel(b) {
-  if (b.mission === 'Prologue') return 'Prologue';
+  if (b.mission === 'Prologue' || b.mission === 'Interlude') return b.mission;
   const n = b.missionNumber ? `Mission ${b.missionNumber}` : 'Mission';
   return `${n} · ${b.mission}`;
 }
@@ -329,8 +329,8 @@ function viewLog() {
       return `<section class="mission">
         <div class="mission-head">
           <div>
-            <div class="mission-num">${m.name === 'Prologue' ? 'Prologue' : `Mission ${m.number ?? '?'}`}</div>
-            <h2>${esc(m.name === 'Prologue' ? 'Stranded in the Amalgaverse' : m.name)}</h2>
+            <div class="mission-num">${m.name === 'Prologue' || m.name === 'Interlude' ? m.name : `Mission ${m.number ?? '?'}`}</div>
+            <h2>${esc(m.name === 'Prologue' ? 'Stranded in the Amalgaverse' : m.name === 'Interlude' ? 'Choosing the next mission' : m.name)}</h2>
           </div>
           <div class="mono dim" style="font-size:13px">${fmtDate(first.createdAt)} – ${fmtDate(last.createdAt)} · ${beats.length} beat${beats.length === 1 ? '' : 's'}</div>
         </div>
@@ -392,7 +392,7 @@ function viewMap() {
     let divider = '';
     if (b.mission !== lastMission) {
       lastMission = b.mission;
-      divider = `<div class="mission-divider"><span>${esc(b.mission === 'Prologue' ? 'Prologue' : `Mission ${b.missionNumber ?? ''} · ${b.mission}`)}</span></div>`;
+      divider = `<div class="mission-divider"><span>${esc(b.mission === 'Prologue' || b.mission === 'Interlude' ? b.mission : `Mission ${b.missionNumber ?? ''} · ${b.mission}`)}</span></div>`;
     }
     const branches = b.options.map((o) => {
       const cls = b.canon === o.key ? 'taken' : b.canon ? 'untaken' : b.votes?.leader === o.key ? 'leading' : '';
@@ -421,7 +421,7 @@ function viewChronicle() {
     let card = '';
     if (b.mission !== lastMission) {
       lastMission = b.mission;
-      card = `<div class="mission-title-card"><span class="mission-num">${b.mission === 'Prologue' ? 'Prologue' : `Mission ${b.missionNumber ?? ''}`}</span><h1>${esc(b.mission === 'Prologue' ? 'Stranded in the Amalgaverse' : b.mission)}</h1></div>`;
+      card = `<div class="mission-title-card"><span class="mission-num">${b.mission === 'Prologue' || b.mission === 'Interlude' ? b.mission : `Mission ${b.missionNumber ?? ''}`}</span><h1>${esc(b.mission === 'Prologue' ? 'Stranded in the Amalgaverse' : b.mission === 'Interlude' ? 'Choosing the next mission' : b.mission)}</h1></div>`;
     }
     if (b.kind === 'briefing') {
       return `${card}<details class="chapter panel"><summary class="eyebrow" style="cursor:pointer">◈ Pre-launch briefing — ${esc(b.title)} (${fmtDate(b.createdAt)})</summary><div class="prose" style="margin-top:14px">${renderProse(b.text)}</div></details>`;
