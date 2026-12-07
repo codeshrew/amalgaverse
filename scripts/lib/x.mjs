@@ -67,10 +67,19 @@ export async function fetchTimeline(screenName = AUTHOR, pages = 2) {
   for (let p = 0; p < pages; p++) {
     const url = `${FX}/2/profile/${screenName}/statuses${cursor ? `?cursor=${encodeURIComponent(cursor)}` : ''}`;
     let body;
-    try {
-      body = await getJson(url, { retries: 2 });
-    } catch (e) {
-      console.warn(`  ! timeline page ${p + 1}: ${e.message}`);
+    // FxTwitter's profile endpoint intermittently answers 404 (about a third of CI runs);
+    // a short retry almost always gets through.
+    for (let attempt = 0; attempt < 4; attempt++) {
+      try {
+        body = await getJson(url, { retries: 2 });
+      } catch (e) {
+        body = { code: 0, error: e.message };
+      }
+      if (!body.code || body.code === 200) break;
+      await sleep(5000 * (attempt + 1));
+    }
+    if (body.error) {
+      console.warn(`  ! timeline page ${p + 1}: ${body.error}`);
       break;
     }
     if (body.code && body.code !== 200) {
