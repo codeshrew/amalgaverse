@@ -677,14 +677,14 @@
     "by": "claude-routine"
   },
   "2129984533051425133": {
-    "headline": "Odo leads by a wide margin, with Daniel and McCoy distant behind.",
+    "headline": "Odo pulls away well ahead of Daniel, with McCoy trailing far behind",
     "reasons": {
-      "A": "Supporters want a doctor through first in case the missing team needs immediate medical attention.",
-      "B": "Supporters trust Daniel to communicate with anyone found and point to his own history of recovering lost memories.",
-      "C": "Supporters favor Odo's shapeshifting physiology as most likely to withstand the crossing, paired with his skill as a tracker to find the team fast."
+      "A": "A small contingent wants a doctor on hand in case the missing team needs urgent medical care.",
+      "B": "Backers point to Daniel's gift for talking to strangers and his own history of recovering lost memories.",
+      "C": "The fleet overwhelmingly trusts Odo's shapeshifting physiology to survive the crossing and his skill at tracking the missing team down fastest."
     },
-    "wildcards": "A recurring joke holds that Odo is the most expendable of the three, and several voters keep asking where Teal'c has gotten to.",
-    "counted": 171,
+    "wildcards": "A few crews joke about Odo surviving best precisely because he's liquid, and one voter admits picking him mainly because losing him wouldn't cost any sleep.",
+    "counted": 246,
     "final": false,
     "leader": "C",
     "method": "jev",
@@ -775,6 +775,106 @@
     "counted": 261,
     "final": true,
     "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2118750509163045316": {
+    "headline": "Confrontation won out, ahead of a quarters search, with quiet questioning trailing",
+    "reasons": {
+      "a": "Supporters favored a careful alibi check, worried that hauling everyone in together would tip off the saboteur.",
+      "b": "Most crews wanted a dramatic group confrontation with reactions read in real time, trusting the diplomats and androids aboard to catch any tell.",
+      "c": "A search camp doubted that talk alone would get an answer and wanted hard evidence instead."
+    },
+    "wildcards": "Plenty of fans pushed to run two or three of the methods at once, and the Poirot-and-Columpo comparisons came up again and again.",
+    "counted": 242,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2118388121083510951": {
+    "headline": "Stalling swept the vote, far ahead of refusing or going to warp",
+    "reasons": {
+      "a": "A smaller group wanted Kirk to refuse outright, trusting the Federation's standing and the Enterprise's strength to back it up.",
+      "b": "The fleet overwhelmingly backed stalling, betting that buying Scotty time to restore the ship mattered more than any risk from an irritating diplomat.",
+      "c": "A few argued the Enterprise could simply outrun the Bird-of-Prey rather than talk."
+    },
+    "wildcards": "Jokes about an insufferable diplomat burying the Klingons in paperwork and tall tales were the fleet's favorite running bit.",
+    "counted": 287,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2118025733129764897": {
+    "headline": "Letting the cruiser go edged out holding it and giving chase",
+    "reasons": {
+      "a": "Backers wanted the cruiser held in a tractor beam so its crew could be questioned.",
+      "b": "Some pushed to give chase and cripple its engines before it could escape or return with reinforcements.",
+      "c": "Most crews wanted to let it go, secure the ship and unmask the captured soldiers instead, citing the delivery deadline already slipping."
+    },
+    "wildcards": "The delivery schedule came up constantly as the deciding factor, and more than a few voters wished all three options could happen at once.",
+    "counted": 273,
+    "final": true,
+    "leader": "c",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2117663345704870259": {
+    "headline": "Hijacking enemy comms narrowly edged reinforcing the guest deck, with gunfire trailing",
+    "reasons": {
+      "a": "Many wanted everyone diverted to reinforce Carter immediately, trusting the bridge to hold with a skeleton crew.",
+      "b": "By a hair, most crews favored hijacking the squads' comms to feed them false orders and buy Carter's team breathing room.",
+      "c": "A smaller group wanted the Enterprise to open fire and strand the boarders outright."
+    },
+    "wildcards": "The vote split almost evenly, and a certain robot's soup-ladle heroics were the thread's runaway favorite joke.",
+    "counted": 224,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2117300957209907235": {
+    "headline": "Hunting the beacon ran away with it, far ahead of crawlway strikes and fortifying",
+    "reasons": {
+      "a": "Nearly everyone wanted the beacon hunted down and killed first, arguing nothing else matters while reinforcements keep beaming in.",
+      "b": "Only a handful backed falling back to fortify the guest deck, judging it too costly.",
+      "c": "A smaller group preferred picking off squads through the crawlways before they could regroup."
+    },
+    "wildcards": "Frustration that the beacon wasn't targeted sooner was the loudest recurring complaint, alongside jokes about replicating more rifles for crews stuck with useless phasers.",
+    "counted": 270,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2116938569453555877": {
+    "headline": "Defending edged out striking first, with silencing the beacon close behind",
+    "reasons": {
+      "a": "Some wanted to find and silence the beacon first, reasoning the mystery ship couldn't lock on without it.",
+      "b": "By a narrow margin, most crews chose to brace for boarders, distrusting a strike team while the saboteur was still loose aboard.",
+      "c": "Nearly as many wanted to hit the mystery ship first with a cloaked strike team before it could board."
+    },
+    "wildcards": "The vote split three ways almost evenly, and many fans suspected the beacon itself was tied to the mole still aboard.",
+    "counted": 267,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2116561082571759844": {
+    "headline": "Using Dunsel as bait dominated, far ahead of confronting all four guests",
+    "reasons": {
+      "a": "A few wanted to search the guests' quarters directly for hard evidence.",
+      "b": "Only a single vote favored waiting on slow Starfleet background checks.",
+      "c": "Some preferred quietly checking everyone's whereabouts without tipping anyone off.",
+      "d": "A sizable minority wanted to confront all four at once and read their reactions.",
+      "e": "The fleet overwhelmingly chose to use Dunsel as bait, with many pushing to have Odo secretly stand in to protect him."
+    },
+    "wildcards": "Swapping Odo in to pose as Dunsel for protection was the runaway favorite twist suggested by fans.",
+    "counted": 284,
+    "final": true,
+    "leader": "e",
     "method": "jev",
     "by": "claude-routine"
   }
