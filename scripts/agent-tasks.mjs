@@ -174,7 +174,7 @@ function pack(outFile) {
 }
 
 function unpack() {
-  const raw = execFileSync('git', ['show', 'FETCH_HEAD:packet.json'], { cwd: root, encoding: 'utf8' });
+  const raw = execFileSync('git', ['show', 'FETCH_HEAD:packet.json'], { cwd: root, encoding: 'utf8', maxBuffer: 1024 * 1024 * 64 });
   const p = JSON.parse(raw);
   const d = createDecipheriv('aes-256-gcm', key(), Buffer.from(p.iv, 'base64'));
   d.setAuthTag(Buffer.from(p.tag, 'base64'));
@@ -189,7 +189,7 @@ function unpack() {
 // data/refresh-request.json (a push to data/ starts the pipeline), then waits until
 // the agent-packets branch carries a packet built after the request.
 async function ensureFresh(maxAgeMin = 25, waitMin = 9) {
-  const git = (...a) => execFileSync('git', a, { cwd: root, encoding: 'utf8' }).trim();
+  const git = (...a) => execFileSync('git', a, { cwd: root, encoding: 'utf8', maxBuffer: 1024 * 1024 * 64 }).trim();
   const packetTime = () => {
     git('fetch', '-q', 'origin', 'agent-packets');
     return new Date(JSON.parse(git('show', 'FETCH_HEAD:packet.json')).createdAt);
