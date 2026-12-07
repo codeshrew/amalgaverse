@@ -357,13 +357,13 @@
     "by": "claude-routine"
   },
   "2129622145370038444": {
-    "headline": "Fleet favors patience: wait for Thor and McKay over a rushed dash.",
+    "headline": "Odo's call to wait for Thor and McKay is far ahead of McCoy's push to go now.",
     "reasons": {
-      "mccoy": "Backers want Sheppard's team rescued immediately, fearing the fractal and the storm won't wait.",
-      "odo": "Backers trust Thor and McKay's expertise to find a safe way back before risking a blind rescue."
+      "odo": "They trust Carter, Thor and McKay to work out a real plan and a way back, arguing that rushing in blind turns a rescue into a recovery.",
+      "mccoy": "They worry the fractal is drifting toward the outer wall as the storm worsens, and that waiting burns the only window to reach the team in time."
     },
-    "wildcards": "A handful propose beaming tachyon particles or reversing the fracture's polarity, and one looping alliterative chant about big-brained buddies is making the rounds purely for the laugh.",
-    "counted": 219,
+    "wildcards": "A few fans want both: wait for the experts but also radio Sheppard directly or scrounge portable power for the containment field in the meantime.",
+    "counted": 248,
     "final": false,
     "leader": "odo",
     "method": "jev",
@@ -461,6 +461,103 @@
     "counted": 286,
     "final": true,
     "leader": "mckay",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2126723041640247514": {
+    "headline": "Teal'c went back for Sheppard, narrowly outvoting a run for the station shuttle.",
+    "reasons": {
+      "a": "They invoked a no-one-left-behind ethic and noted Sheppard is the only one who can fly the jumper or work its tech, so he has to be the one retrieved.",
+      "b": "They doubted Teal'c could ever find Sheppard in the maze of crawlspaces and saw reviving the shuttle to call for backup as the more useful move."
+    },
+    "wildcards": "Some questioned whether the shuttle is even warp-capable, and a few joked about the showrunner's branching decision tree catching up with them.",
+    "counted": 274,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2126360653841518890": {
+    "headline": "Sheppard chased the old woman into the crawlspace, winning decisively over falling back.",
+    "reasons": {
+      "a": "They saw her as the only living lead on what's happening and insisted Sheppard had to catch her before she vanished into the walls.",
+      "b": "They worried about splitting the team even further and wanted to regroup at the jumper before anyone else disappeared."
+    },
+    "wildcards": "A few wished for an option to trace where the vent exits instead, and some noted her tattered Starfleet uniform as a clue to who she is.",
+    "counted": 266,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2125998266328416634": {
+    "headline": "Searching the camp won decisively over heading straight for the jumper or splitting up.",
+    "reasons": {
+      "a": "They wanted clues about who was here and what happened, and doubted the jumper would even still be there after so much time had passed.",
+      "b": "They worried thinning air and dwindling time made any delay dangerous and wanted the team moving before both ran out.",
+      "c": "They liked covering the investigation and the jumper at once, trading the team's safety in numbers for speed."
+    },
+    "wildcards": "Several fans explicitly argued against splitting up at all, treating it as the obviously worse horror-movie move.",
+    "counted": 263,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2125635878152233220": {
+    "headline": "Forcing the door open was the clear favorite over rigging a bypass or the maintenance hatch.",
+    "reasons": {
+      "a": "They wanted the fast, simple option and didn't trust power systems that might be temporally affected, or a crawlspace that could lead anywhere.",
+      "b": "They liked the idea of Sheppard rigging a quiet, quick bypass, often with amused doubt about whether he could actually pull it off.",
+      "c": "They worried that forcing the door or touching the wiring was riskier than finding another way through, even in the dark."
+    },
+    "wildcards": "Several joked about Teal'c's brute-force reputation, and some wondered whether Sheppard and Teal'c had aged along with the corridor.",
+    "counted": 267,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2125273490282713587": {
+    "headline": "Falling back to the jumper won decisively over charging through together or detouring to the labs.",
+    "reasons": {
+      "c": "They trusted Data's own parting advice to report to Kirk and wanted Carter or McKay's expertise before anyone else vanished.",
+      "a": "They argued Sheppard wouldn't leave Aeryn and Data behind and wanted the team through the threshold immediately.",
+      "b": "They wanted a detour to the labs for real answers before risking the threshold at all."
+    },
+    "wildcards": "A few fans admitted being torn, drawn to charging through even while arguing for the safer fallback.",
+    "counted": 292,
+    "final": true,
+    "leader": "c",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2124911102257733693": {
+    "headline": "Sending Data to peek across the threshold swept the vote over going through together.",
+    "reasons": {
+      "b": "They leaned on Data's resilience, figuring a brief look costs little and buys real intel on Aeryn and the threshold before anyone else risks it.",
+      "a": "They wanted the team to stay united and cross together rather than split off yet another member.",
+      "c": "They wanted to head for the labs first, arguing there's no plan for retrieving anyone without understanding the threshold."
+    },
+    "wildcards": "Plenty of gallows humor about Data's head surviving centuries before, and several nods to similar scenes in other shows.",
+    "counted": 309,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2124548714899652834": {
+    "headline": "Inching forward with weapons and Data scanning won big over pressing straight ahead.",
+    "reasons": {
+      "b": "They wanted to balance urgency against caution, advancing slowly with Data testing the space so no one repeats whatever took Aeryn.",
+      "a": "They invoked a no-one-left-behind ethic and wanted the team moving toward Aeryn immediately.",
+      "c": "They doubted a few more feet would reveal anything and preferred rerouting around the danger zone entirely.",
+      "d": "They wanted to retreat fully and let Kirk make the call before risking anyone else."
+    },
+    "wildcards": "Heavy references to Sheppard's own hand briefly vanishing earlier, with jokes about MALPs, tricorders on sticks, and prior time-dilation close calls.",
+    "counted": 299,
+    "final": true,
+    "leader": "b",
     "method": "jev",
     "by": "claude-routine"
   }
