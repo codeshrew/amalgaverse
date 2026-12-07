@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2129622145370038444",
+  "head": "2129984533051425133",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -3291,7 +3291,7 @@
           "letter": "B"
         }
       ],
-      "canon": null,
+      "canon": "odo",
       "awayTeam": [
         "Carter",
         "Daniel",
@@ -4920,6 +4920,49 @@
         "Data",
         "Teal’c"
       ]
+    },
+    "2129984533051425133": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Samantha Carter, Daniel Jackson, Leonard “Bones” McCoy, and Odo investigate an abandoned research station where a previous away team disappeared. They discover scattered chronal fractals drifting throughout the facility and beyond.",
+      "question": "Who goes through first?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "McCoy: “Who knows how much time has passed for them",
+          "summary": "McCoy: “Who knows how much time has passed for them? They may need a doctor before they need a rescue.”",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Daniel: “If anyone else is over there, somebody needs to …",
+          "summary": "Daniel: “If anyone else is over there, somebody needs to be able to talk to them.  Besides, I’ve lost my memories before, and they came back.  Mostly.”",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        },
+        {
+          "key": "C",
+          "letter": "C",
+          "label": "Odo: “If they left a trail, I’ll find it",
+          "summary": "Odo: “If they left a trail, I’ll find it.  Finding people is what I do.”",
+          "keywords": [
+            "option c",
+            "c."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
