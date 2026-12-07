@@ -560,5 +560,120 @@
     "leader": "b",
     "method": "jev",
     "by": "claude-routine"
+  },
+  "2124186326337790378": {
+    "headline": "Aeryn Sun took point, well ahead of Sheppard, Data, and Teal'c.",
+    "reasons": {
+      "sheppard": "Fans who backed him argued a leader should lead and make the call himself.",
+      "aeryn": "Most voters felt a commander shouldn't take point and trusted her Peacekeeper training for exactly this.",
+      "tealc": "A few preferred his endurance and durability, happy to let him simply walk past the argument.",
+      "data": "Others wanted his superior sensors scanning ahead for whatever was making the footsteps."
+    },
+    "wildcards": "A few suspected the footsteps were only the team's own echo, twisted by the temporal anomaly.",
+    "counted": 278,
+    "final": true,
+    "leader": "aeryn",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2123823939205865737": {
+    "headline": "The labs won out over the infirmary and crew quarters.",
+    "reasons": {
+      "a": "Backers wanted the closest room checked first, hoping for survivors or useful medical logs.",
+      "b": "Some preferred personal logs for insight into the crew's final days before pressing on.",
+      "c": "Most fans wanted to chase the timey-wimey mystery straight to its likely source."
+    },
+    "wildcards": "A running theme was wanting to split the team to clear multiple rooms at once, though that option wasn't on the table.",
+    "counted": 277,
+    "final": true,
+    "leader": "c",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2123461551508037948": {
+    "headline": "The comms center was the clear choice over labs, quarters, and infirmary.",
+    "reasons": {
+      "a": "Most fans called it the logical starting point, hoping for a log of any distress call.",
+      "b": "A few wanted survivors triaged first, in case anyone there still needed help.",
+      "c": "Some preferred personal logs for a broader sense of the crew's last days.",
+      "d": "Many voters suspected a temporal experiment gone wrong and wanted the labs checked first."
+    },
+    "wildcards": "Several fans fixated on the repeating number sequence in the transmissions, swapping theories inspired by Lost.",
+    "counted": 298,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2123099163051073879": {
+    "headline": "Sheppard's combat team won a close vote over O'Neill's veterans.",
+    "reasons": {
+      "a": "Some wanted the veterans' experience and a dedicated doctor along, despite the friction with Maybourne.",
+      "b": "Most voters wanted firepower for the unknown, trusting Data to cover science and medicine in a pinch.",
+      "c": "A smaller group liked the brains and medic, though they worried about McKay's piloting."
+    },
+    "wildcards": "A recurring wish was simply to see Aeryn finally get into a fight.",
+    "counted": 323,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2122736775131168776": {
+    "headline": "The puddle jumper beat Scotty's transporter as the way down.",
+    "reasons": {
+      "scotty": "Supporters trusted his transporter skill and wanted the fastest way in.",
+      "jack": "Most fans distrusted the transporter given the interference and wanted a guaranteed way back out."
+    },
+    "wildcards": "Several replies joked about transporter mishaps like duplicates or mirror-universe copies.",
+    "counted": 308,
+    "final": true,
+    "leader": "jack",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2122374387445727624": {
+    "headline": "The Fracture was chosen over the Heist and the Ceasefire.",
+    "reasons": {
+      "heist": "Some wanted the Ferengi auction for the fun of it, or hoped the artifact held a way home.",
+      "fracture": "Most voters refused to leave a Starfleet crew silent for days and wanted answers at Gamma-3.",
+      "ceasefire": "A smaller group argued ending a war would save more lives than either of the other missions."
+    },
+    "wildcards": "A few wanted the Heist anyway, just to see the Ferengi shadow auction play out.",
+    "counted": 285,
+    "final": true,
+    "leader": "fracture",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2121649611437920485": {
+    "headline": "The holodeck mystery won out over drinks, poker, stars, and tea.",
+    "reasons": {
+      "a": "Most fans wanted the Victorian holodeck mystery, drawn by the cast and the chance of a malfunction.",
+      "b": "Some preferred drinks and stories with Kirk's crew for an easy, companionable night.",
+      "c": "A few chose quiet tea and conversation with Teal'c and company over livelier options.",
+      "d": "Others wanted the poker game for the banter and the risk of Maybourne cheating.",
+      "e": "A smaller group wanted to stargaze and get to know the newer crewmates, Pilot and Thor."
+    },
+    "wildcards": "Several voters just wanted to know whether the robot Dunsel got to tag along too.",
+    "counted": 281,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2121287223903404532": {
+    "headline": "Dropping the mercs at a neutral port won decisively.",
+    "reasons": {
+      "a": "Only a single voter wanted them handed over to Starfleet for discipline.",
+      "b": "Most fans wanted them freed at a neutral port, banking a favor without adding mercs to the crew.",
+      "c": "A large minority wanted them recruited outright, pointing to their loyalty in the fight despite their shady pasts."
+    },
+    "wildcards": "A few replies kept circling back to confirming the ship's funny little robot got to stay.",
+    "counted": 259,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
   }
 }
