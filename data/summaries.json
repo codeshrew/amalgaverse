@@ -357,14 +357,14 @@
     "by": "claude-routine"
   },
   "2129622145370038444": {
-    "headline": "Odo's call to wait for Thor and McKay is far ahead of McCoy's push to go now.",
+    "headline": "Fans backed waiting for Thor and McKay over rushing in blind.",
     "reasons": {
-      "odo": "They trust Carter, Thor and McKay to work out a real plan and a way back, arguing that rushing in blind turns a rescue into a recovery.",
-      "mccoy": "They worry the fractal is drifting toward the outer wall as the storm worsens, and that waiting burns the only window to reach the team in time."
+      "mccoy": "Supporters feared the fractal drifting into the open and the worsening storm would close the window to reach Sheppard's team if the crew waited too long.",
+      "odo": "Supporters warned that rushing in without a way back is exactly what stranded the first team, and wanted Thor and McKay's expertise before risking anyone else."
     },
-    "wildcards": "A few fans want both: wait for the experts but also radio Sheppard directly or scrounge portable power for the containment field in the meantime.",
-    "counted": 248,
-    "final": false,
+    "wildcards": "Several replies joke about the sandstorm soundtrack playing in their heads, and more than one voter noted this crew has a habit of studying anomalies that never go well.",
+    "counted": 269,
+    "final": true,
     "leader": "odo",
     "method": "jev",
     "by": "claude-routine"
@@ -671,6 +671,108 @@
     },
     "wildcards": "A few replies kept circling back to confirming the ship's funny little robot got to stay.",
     "counted": 259,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2129984533051425133": {
+    "headline": "Odo leads by a wide margin, with Daniel and McCoy distant behind.",
+    "reasons": {
+      "A": "Supporters want a doctor through first in case the missing team needs immediate medical attention.",
+      "B": "Supporters trust Daniel to communicate with anyone found and point to his own history of recovering lost memories.",
+      "C": "Supporters favor Odo's shapeshifting physiology as most likely to withstand the crossing, paired with his skill as a tracker to find the team fast."
+    },
+    "wildcards": "A recurring joke holds that Odo is the most expendable of the three, and several voters keep asking where Teal'c has gotten to.",
+    "counted": 171,
+    "final": false,
+    "leader": "C",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2120924835992011126": {
+    "headline": "Fans overwhelmingly arrested Fake Zax as the mole.",
+    "reasons": {
+      "a": "Voters pointed to his attempted escape through the gate alongside the impostor team as clear proof he was their inside man.",
+      "b": "A few voters still suspected Robespierre's political shadiness despite the new evidence pointing elsewhere.",
+      "c": "A handful stuck with Lucinda, noting she left her principal unguarded when an agent went for Milo.",
+      "d": "Some voters leaned toward arresting the real Zax himself, reasoning the attempted abduction made him the mercenaries' actual target rather than evidence of innocence."
+    },
+    "wildcards": "Plenty of fans braced for a last-minute twist, suspecting the obvious answer was too obvious, and the insults aimed at the decoy's theatrics got creatively elaborate.",
+    "counted": 246,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2120562447983800504": {
+    "headline": "Fans mostly demanded the passcode before any handoff.",
+    "reasons": {
+      "a": "Supporters wanted to seize the gate immediately, arguing the away team held the advantage of surprise and shouldn't wait to lose it.",
+      "b": "The lone vote for handing over Milo argued it satisfies a genuine Starfleet team outright, accepting the risk if the team is not who they claim.",
+      "c": "Supporters liked handing over the decoy as a reversible bluff, buying time to sort out the real threat without starting a fight or giving up Milo.",
+      "d": "Most voters wanted proof of identity first, reasoning genuine Starfleet would comply while impostors would be exposed without necessarily triggering violence."
+    },
+    "wildcards": "Running jokes pushed for Kirk to tear another shirt before this is over, and a push to make a certain insult for the impostors trend kept the mood light.",
+    "counted": 273,
+    "final": true,
+    "leader": "d",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2120200060004966405": {
+    "headline": "Milo led the replies, but no arrest was made, canon ruling the case unproven.",
+    "reasons": {
+      "zax": "Some voters doubted the broker's claimed camera-shyness, calling his showy persona inconsistent with his file.",
+      "lucinda": "A smaller group suspected the bodyguard's broken alibi was covering for more than a late-night visit.",
+      "robespierre": "Many pointed to the councilor's history of ducking corruption charges and his secret coded messages as reason enough to hold him.",
+      "milo": "The largest group wanted Milo detained simply because a Starfleet guest with absolutely no background record felt like the real anomaly."
+    },
+    "wildcards": "A popular theory holds that the showy broker is a decoy and quiet Milo is the real Zax, with Robespierre cast as the actual mole.",
+    "counted": 129,
+    "final": true,
+    "leader": "milo",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2119837672403280180": {
+    "headline": "Fans picked Team C, Kirk's own away team, by a narrow margin.",
+    "reasons": {
+      "a": "Supporters wanted the heaviest combat team ready in case the saboteur made one last move during the handoff.",
+      "b": "Supporters wanted Garak and Maybourne's skill at sniffing out duplicity, trusting the counter-intelligence mix to catch a double-cross.",
+      "c": "Supporters liked Kirk leading personally, pairing Starfleet authority with Stargate expertise on a mission delivered as a direct Starfleet order."
+    },
+    "wildcards": "Several voters admitted their pick came down to character banter, with Maybourne and Garak together drawing the most requests.",
+    "counted": 287,
+    "final": true,
+    "leader": "c",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2119475284739051947": {
+    "headline": "Fans mostly chose to quietly watch Lucinda and Milo.",
+    "reasons": {
+      "a": "A few wanted to confront Lucinda directly, betting she would come clean once pressed.",
+      "b": "Many wanted to lean on Milo, seen as the weak link most likely to talk under quiet pressure.",
+      "c": "Some wanted the footage shown openly to all four guests, forcing reactions even at the cost of showing their hand.",
+      "d": "Most wanted to hold the footage back and keep watching, betting the pair would slip up before the handoff without being tipped off."
+    },
+    "wildcards": "Running jokes guessed the footage shows nothing more than a late-night romance rather than a conspiracy.",
+    "counted": 265,
+    "final": true,
+    "leader": "d",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2119112897209000345": {
+    "headline": "Fans overwhelmingly gave Kordath a private, honorable way out.",
+    "reasons": {
+      "a": "A minority wanted the forgery broadcast immediately, arguing Klingons respect open strength over quiet discretion.",
+      "b": "Most voters wanted to appeal to Klingon honor, letting Kordath withdraw quietly while holding exposure in reserve as leverage.",
+      "c": "A few preferred routing the forgery through the High Council, trusting official channels over a private deal."
+    },
+    "wildcards": "Several replies suggested keeping the other two options as a standing threat, and more than one voter hoped a Klingon owing Kirk a favor becomes a running thread.",
+    "counted": 261,
     "final": true,
     "leader": "b",
     "method": "jev",

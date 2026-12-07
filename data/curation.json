@@ -4927,42 +4927,65 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "title": "Samantha Carter, Daniel Jackson, Leonard “Bones” McCoy, and Odo investigate an abandoned research station where a previous away team disappeared. They discover scattered chronal fractals drifting throughout the facility and beyond.",
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "title": "The Drifting Door",
       "question": "Who goes through first?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "McCoy: “Who knows how much time has passed for them",
-          "summary": "McCoy: “Who knows how much time has passed for them? They may need a doctor before they need a rescue.”",
+          "label": "McCoy — go through to treat the lost team",
+          "summary": "Sends the ship's doctor through first in case the missing team needs urgent medical care, though he lacks tracking skill and may be slower to adapt to the crossing.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "mccoy",
+            "bones",
+            "doctor",
+            "medical",
+            "aid",
+            "injured",
+            "rescue",
+            "triage"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Daniel: “If anyone else is over there, somebody needs to …",
-          "summary": "Daniel: “If anyone else is over there, somebody needs to be able to talk to them.  Besides, I’ve lost my memories before, and they came back.  Mostly.”",
+          "label": "Daniel — go through to talk to anyone found",
+          "summary": "Sends Daniel through for his ability to communicate with anyone on the other side and his own history of recovering lost memories, though it leaves the tracking to someone less suited to it.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "daniel",
+            "jackson",
+            "communicate",
+            "talk",
+            "memory",
+            "language",
+            "voice channel"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
-          "label": "Odo: “If they left a trail, I’ll find it",
-          "summary": "Odo: “If they left a trail, I’ll find it.  Finding people is what I do.”",
+          "label": "Odo — track and find the missing team",
+          "summary": "Sends Odo first on the bet that his shapeshifting physiology withstands the crossing better than a human body and that his tracking skill finds the missing team fastest, though no one knows how the sync will affect him.",
           "keywords": [
-            "option c",
-            "c."
-          ]
+            "odo",
+            "shapeshifter",
+            "changeling",
+            "track",
+            "find",
+            "durable",
+            "physiology"
+          ],
+          "letter": "C"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "awayTeam": [
+        "Carter",
+        "Daniel Jackson",
+        "McCoy",
+        "Odo"
+      ]
     }
   },
   "seeds": [
