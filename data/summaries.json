@@ -975,5 +975,74 @@
     "leader": "b",
     "method": "jev",
     "by": "claude-routine"
+  },
+  "2113661979235856825": {
+    "headline": "Packing the jumper won out over buying time, 206 to 85.",
+    "reasons": {
+      "a": "The minority judged a fully loaded jumper too great a gamble against the black hole's pull, and preferred buying time to drop the shroud first.",
+      "b": "Fleet consensus favored speed and fewer lives risked over the extra ship, with the Enterprise's tractor beam held in reserve if the jumper struggled."
+    },
+    "wildcards": "Recurring confidence that the Enterprise could tractor or transport the jumper's passengers if the climb-out failed, plus no shortage of theories about Oswin Robespierre's name and motives.",
+    "counted": 291,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2113299591487455450": {
+    "headline": "Threading slow narrowly beat clearing a path and punching through.",
+    "reasons": {
+      "a": "A smaller group wanted speed above all, betting the shields would hold rather than lose time threading the field.",
+      "b": "Most fans favored conserving shields and drones for dangers still ahead, trusting Data to plot a careful course while the cruiser drifted closer.",
+      "c": "Others preferred spending disposable drones now rather than risking jumper damage, counting on the Enterprise to cover them if trouble followed."
+    },
+    "wildcards": "Fleet amusement centered on the O'Neill-Data banter and dad jokes, alongside some debate over the debris field's approach vector.",
+    "counted": 338,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2112937203009777910": {
+    "headline": "O'Neill and Data narrowly edged Sheppard and McKay for the away mission.",
+    "reasons": {
+      "a": "Many stuck with the proven Sheppard-McKay chemistry and their track record on exactly this kind of mission.",
+      "b": "The smallest bloc trusted the classic O'Neill-Carter partnership and wanted to see Carter back in the field.",
+      "c": "Fewer fans sent Thor along for his Asgard expertise against the shroud, pairing him with Sheppard for the piloting.",
+      "d": "Fans leaned on Data's speed and precision against the ticking clock, and wanted the novelty of an O'Neill-Data pairing."
+    },
+    "wildcards": "Recurring jokes about naked Thor, voice-to-text mangling the pairing into stranger names, and debate over which duo delivers the best banter.",
+    "counted": 395,
+    "final": true,
+    "leader": "d",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2112574816066613449": {
+    "headline": "Sheppard's jumper plan beat Data's tractor-beam gambit, 156 to 133.",
+    "reasons": {
+      "sheppard": "Most fans wanted the Enterprise kept clear of the black hole, trusting Sheppard's small away team and treating Data's plan as a fallback.",
+      "data": "The rest bet on Data, Carter and McKay cracking the shroud within the four-minute margin, judging that safer than risking an away team."
+    },
+    "wildcards": "Several suggested running both plans at once, tractoring the cruiser while the jumper moved in, and one vote simply left Zax to the black hole.",
+    "counted": 289,
+    "final": true,
+    "leader": "sheppard",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2112212427849031888": {
+    "headline": "The Delivery led The Fracture and The Heist for the next course.",
+    "reasons": {
+      "heist": "The smallest bloc wanted the Ferengi auction's illicit artifact, judging it the most consequential threat long-term despite having the least urgency.",
+      "delivery": "Most fans held that a direct Starfleet priority order on a sixty-hour clock could not be set aside, with some betting Zax holds clues to the other two contacts.",
+      "fracture": "A close second argued twenty-three missing crew outweigh orders or treasure, and pushed to check on Gamma-3 first."
+    },
+    "wildcards": "Running jokes about voting '3, 2, 1' to cover every base, suspicion the priority message might be a trick, and a push to split the crew across all three contacts at once.",
+    "counted": 376,
+    "final": true,
+    "leader": "delivery",
+    "method": "jev",
+    "by": "claude-routine"
   }
 }
