@@ -4993,42 +4993,66 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "title": "Samantha Carter, Daniel Jackson, Dr. Leonard McCoy, and Odo search for an away team lost in time. They prepare to journey through a chronal fractal to mount a rescue.",
-      "question": "The clock is running.  How do you proceed?",
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "title": "The Carved Delta",
+      "question": "The clock is running. How do you proceed?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
           "label": "Search the area as a team",
-          "summary": "Search the area as a team.  They likely would have set up camp near the entry point.",
+          "summary": "Stay together and search near the entry point where the lost team likely camped, trading speed for safety.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "search",
+            "together",
+            "team",
+            "stick together",
+            "camp",
+            "entry point",
+            "safe",
+            "no splitting up"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
           "label": "Split up and search",
-          "summary": "Split up and search.  Riskier, but you’re on the clock.",
+          "summary": "Cover more ground fast by splitting the team, a riskier call given what splitting up already cost Sheppard's team.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "split up",
+            "divide",
+            "cover ground",
+            "risky",
+            "faster",
+            "separate",
+            "pairs"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
           "label": "Fire off three shots from a P90",
-          "summary": "Fire off three shots from a P90.  Let them know you’re here.  But any unfriendlies will hear it too.",
+          "summary": "Signal their position with a distress-call burst, the fastest way to be found but one that could also draw unfriendlies.",
           "keywords": [
-            "option c",
-            "c."
-          ]
+            "p90",
+            "fire shots",
+            "gunshots",
+            "signal",
+            "distress call",
+            "noise",
+            "attract attention",
+            "unfriendlies"
+          ],
+          "letter": "C"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "awayTeam": [
+        "Carter",
+        "Daniel Jackson",
+        "McCoy",
+        "Odo"
+      ]
     }
   },
   "seeds": [

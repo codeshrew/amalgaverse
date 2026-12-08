@@ -677,15 +677,15 @@
     "by": "claude-routine"
   },
   "2129984533051425133": {
-    "headline": "Odo commands a lopsided lead, with Daniel and McCoy well behind.",
+    "headline": "Odo went through first by a landslide, with Daniel and McCoy far behind.",
     "reasons": {
-      "A": "Fans want a doctor on hand in case the missing team comes back needing urgent medical care.",
-      "B": "Fans trust Daniel's talent for communication and his own experience recovering lost memories to make sense of whatever is found.",
-      "C": "Fans overwhelmingly trust Odo's shapeshifting physiology to withstand the crossing and his tracking instincts to find the missing team fast."
+      "A": "A small contingent wanted Bones held in reserve for treating the away team, not for tracking them down.",
+      "B": "Daniel's backers leaned on his talent for making sense of the unknown and his own history of surviving scrambled memories.",
+      "C": "The overwhelming majority trusted Odo's durability and tracking instincts to find the away team fastest and survive the crossing intact."
     },
-    "wildcards": "Recurring jokes imagine Odo morphing into an eagle (or a bucket of water) mid-search, laying a trail of glitter, and answer to \"Odo Baggins.\"",
-    "counted": 268,
-    "final": false,
+    "wildcards": "A vocal few worried Odo might revert to a puddle before he could be useful, and running jokes imagined him shapeshifting into an eagle or riffed on \"Odo Baggins\" for the crossing.",
+    "counted": 281,
+    "final": true,
     "leader": "C",
     "method": "jev",
     "by": "claude-routine"
@@ -1042,6 +1042,20 @@
     "counted": 376,
     "final": true,
     "leader": "delivery",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2130346920736645427": {
+    "headline": "Firing the P90 leads, searching together trails close, splitting up lags far behind.",
+    "reasons": {
+      "A": "Backers want the team to stay together, wary of repeating the split that stranded Sheppard's crew.",
+      "B": "A smaller group argues speed matters most and splitting up covers the jungle faster, risk be damned.",
+      "C": "Most favor the P90 burst as the fastest, lowest-risk way to signal the away team and draw Data in."
+    },
+    "wildcards": "A few propose tapping Morse code on the trigger or simply shouting for Data by name, and jokes about dinosaurs lurking as the unfriendlies keep surfacing.",
+    "counted": 180,
+    "final": false,
+    "leader": "C",
     "method": "jev",
     "by": "claude-routine"
   }
