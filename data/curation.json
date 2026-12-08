@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2129984533051425133",
+  "head": "2130346920736645427",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -4979,13 +4979,56 @@
           "letter": "C"
         }
       ],
-      "canon": null,
+      "canon": "C",
       "awayTeam": [
         "Carter",
         "Daniel Jackson",
         "McCoy",
         "Odo"
       ]
+    },
+    "2130346920736645427": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Samantha Carter, Daniel Jackson, Dr. Leonard McCoy, and Odo search for an away team lost in time. They prepare to journey through a chronal fractal to mount a rescue.",
+      "question": "The clock is running.  How do you proceed?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "Search the area as a team",
+          "summary": "Search the area as a team.  They likely would have set up camp near the entry point.",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Split up and search",
+          "summary": "Split up and search.  Riskier, but you’re on the clock.",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        },
+        {
+          "key": "C",
+          "letter": "C",
+          "label": "Fire off three shots from a P90",
+          "summary": "Fire off three shots from a P90.  Let them know you’re here.  But any unfriendlies will hear it too.",
+          "keywords": [
+            "option c",
+            "c."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
