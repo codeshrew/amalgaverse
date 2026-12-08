@@ -677,14 +677,14 @@
     "by": "claude-routine"
   },
   "2129984533051425133": {
-    "headline": "Odo pulls away well ahead of Daniel, with McCoy trailing far behind",
+    "headline": "Odo commands a lopsided lead, with Daniel and McCoy well behind.",
     "reasons": {
-      "A": "A small contingent wants a doctor on hand in case the missing team needs urgent medical care.",
-      "B": "Backers point to Daniel's gift for talking to strangers and his own history of recovering lost memories.",
-      "C": "The fleet overwhelmingly trusts Odo's shapeshifting physiology to survive the crossing and his skill at tracking the missing team down fastest."
+      "A": "Fans want a doctor on hand in case the missing team comes back needing urgent medical care.",
+      "B": "Fans trust Daniel's talent for communication and his own experience recovering lost memories to make sense of whatever is found.",
+      "C": "Fans overwhelmingly trust Odo's shapeshifting physiology to withstand the crossing and his tracking instincts to find the missing team fast."
     },
-    "wildcards": "A few crews joke about Odo surviving best precisely because he's liquid, and one voter admits picking him mainly because losing him wouldn't cost any sleep.",
-    "counted": 246,
+    "wildcards": "Recurring jokes imagine Odo morphing into an eagle (or a bucket of water) mid-search, laying a trail of glitter, and answer to \"Odo Baggins.\"",
+    "counted": 268,
     "final": false,
     "leader": "C",
     "method": "jev",
@@ -875,6 +875,104 @@
     "counted": 284,
     "final": true,
     "leader": "e",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2116198695305654492": {
+    "headline": "The fleet voted to burn the organisms off, well ahead of venting plasma and starving them.",
+    "reasons": {
+      "a": "Fans who starved them out called it the least risky option, worried that burning or venting would damage the ship or betray its position, even at the cost of hours.",
+      "b": "Fans favored the baryon sweep as the most decisive fix, trusting engineering to patch any coil damage rather than lose time or leave a trail.",
+      "c": "Fans who vented plasma saw it as the middle path, keeping the ship moving without risking the warp coils, even though it burns plasma and could leave a trail."
+    },
+    "wildcards": "The fleet lit up over Garak's \"Tea, Earl Grey, hot\" line as a tribute to the late Patrick Stewart, with widespread praise for how well Garak's voice came through.",
+    "counted": 283,
+    "final": true,
+    "leader": "b",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2115836306236600484": {
+    "headline": "The fleet sent Garak in for a word, leaving the deal and the brig far behind.",
+    "reasons": {
+      "a": "Fans who took the deal argued the mercs weren't proven criminals and that trading freedom for answers built goodwill worth having later.",
+      "b": "A small contingent preferred to make the mercs stew in the brig first, wary of taking their first offer or running afoul of a by-the-book captain.",
+      "c": "The fleet overwhelmingly wanted Garak's interrogation skill at work, trusting his Obsidian Order background to get the truth without having to trust the mercs' word."
+    },
+    "wildcards": "A flood of tailoring puns (measuring the mercs for new suits, \"ripping seams\"), repeated \"Flowers for Algernon\" jokes about the merc's name, and chants of Garak's name.",
+    "counted": 308,
+    "final": true,
+    "leader": "c",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2115473918857273473": {
+    "headline": "Fixing Dunsel won decisively, with Milo a distant second and Robespierre, Zax and Lucinda trailing.",
+    "reasons": {
+      "zax": "Fans who questioned Zax directly liked the straightforward, Kirk-style approach of going right to the source, even expecting him to lie or embellish.",
+      "lucinda": "A few fans wanted to press the bodyguard on who might be hunting her employer, though most doubted her loyalty would let her say much.",
+      "milo": "Fans bet the protégé would talk more freely than his employer, seeing him as the shy outsider who notices and knows more than anyone realizes.",
+      "robespierre": "Fans wanted to press the Federation man for what Starfleet is holding back, suspicious that his irritable, evasive manner was hiding something.",
+      "dunsel": "The fleet overwhelmingly wanted Dunsel repaired, reasoning a droid has no agenda to lie and that his damaged memory was suspicious in the first place."
+    },
+    "wildcards": "Zax drew repeated comparisons to Harry Mudd and Cyrano Jones, Dunsel's wobbly stumble got compared to a Roomba having a moment, and more than one fan quoted \"help us, you're our only hope\" at the little droid.",
+    "counted": 282,
+    "final": true,
+    "leader": "dunsel",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2115111530765414663": {
+    "headline": "The Klingon corridor drew the most votes, but the showrunner sent the ship through the Expanse instead.",
+    "reasons": {
+      "a": "Fans liked the Klingon corridor as the fastest run with time to spare, trusting Kirk's history with the Klingons and a known adversary over unknown dangers.",
+      "b": "Fans who chose the frontier preferred scattered Orion bounty hunters to an organized Klingon fleet, and some liked the chance for Garak or Odo to work their angles.",
+      "c": "Fans who picked the Expanse called it the safest route, buying Scotty time to repair the damaged deflector while avoiding both hostile factions outright."
+    },
+    "wildcards": "The thread filled up with Klingon-language toasts and \"Qapla'!\" cheers, plus running jokes about which era of Klingons the crew might meet and a few Kobayashi Maru references.",
+    "counted": 314,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2114749143541293498": {
+    "headline": "Thor's counter-field won comfortably over McKay's slingshot, with Carter's warp bubble further back.",
+    "reasons": {
+      "carter": "Fans trusted the warp bubble as the steadiest, lowest-risk climb out, even accepting it was the slowest of the three.",
+      "mckay": "Fans backed McKay's math and the thrill of the slingshot, mostly shrugging off the risk of time dilation flinging the ship through time.",
+      "thor": "The fleet overwhelmingly trusted Thor's superior experience and physics, and liked that a failed counter-field meant system strain rather than losing the ship outright."
+    },
+    "wildcards": "Running jokes about the slingshot stranding the crew in the 1960s or 1999, affectionate nicknames for \"the little grey guy,\" and a wave of tributes to the late Walter Koenig.",
+    "counted": 319,
+    "final": true,
+    "leader": "thor",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2114386755524727128": {
+    "headline": "The fleet voted overwhelmingly to beam the mercenaries aboard rather than let them fall.",
+    "reasons": {
+      "a": "Fans wanted the intel on who hired the mercs and why, trusting the transporter to strip their weapons and security to handle two guests, and saw rescuing them as simply the right thing to do.",
+      "b": "A small minority preferred to leave the mercs to the black hole, unwilling to risk bringing armed hostiles aboard for intel that might not be worth the danger."
+    },
+    "wildcards": "Fans leaned hard on Garak's point that a dead source tells no tales, riffed endlessly on \"beam them up, Scotty,\" and noted the transporter's known trick of stripping weapons mid-beam.",
+    "counted": 337,
+    "final": true,
+    "leader": "a",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2114024366740848725": {
+    "headline": "All aboard won in a landslide over leaving Dunsel behind.",
+    "reasons": {
+      "a": "Fans who left Dunsel behind worried the extra weight was an unnecessary risk on an already strained jumper, with a few also distrusting the droid outright.",
+      "b": "The fleet overwhelmingly called 60 kilograms negligible for the jumper, invoked a no-one-left-behind ethos, and figured the little droid might carry useful information."
+    },
+    "wildcards": "Dunsel picked up a string of nicknames (R2-D2, WALL-E, Johnny 5), the \"mass shame\" line became a running joke, and plenty of fans suggested leaving Robespierre behind instead.",
+    "counted": 318,
+    "final": true,
+    "leader": "b",
     "method": "jev",
     "by": "claude-routine"
   }
