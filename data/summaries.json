@@ -1046,14 +1046,14 @@
     "by": "claude-routine"
   },
   "2130346920736645427": {
-    "headline": "Firing the P90 leads, searching together trails close, splitting up lags far behind.",
+    "headline": "Three P90 shots leads by a wide margin, team search trailing well behind",
     "reasons": {
-      "A": "Backers want the team to stay together, wary of repeating the split that stranded Sheppard's crew.",
-      "B": "A smaller group argues speed matters most and splitting up covers the jungle faster, risk be damned.",
-      "C": "Most favor the P90 burst as the fastest, lowest-risk way to signal the away team and draw Data in."
+      "A": "The crew wants to stay together after splitting up already cost Sheppard's team, trusting their combined skills over speed.",
+      "B": "A fast way to cover ground on a ticking clock, though fans flag it as the same risk that burned the last team.",
+      "C": "The fastest, most recognizable way to bring the missing team to them, with little sign of hostiles and firepower in reserve if any show up."
     },
-    "wildcards": "A few propose tapping Morse code on the trigger or simply shouting for Data by name, and jokes about dinosaurs lurking as the unfriendlies keep surfacing.",
-    "counted": 180,
+    "wildcards": "A few crews propose hybrids, like firing first then searching together or vice versa, using the P90 for Morse code, or just yelling for Data, alongside running jokes about dinosaurs and Predator waiting in the jungle.",
+    "counted": 235,
     "final": false,
     "leader": "C",
     "method": "jev",
