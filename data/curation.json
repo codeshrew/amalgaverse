@@ -5060,11 +5060,66 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "title": "Odo, Daniel Jackson, and Dr. Leonard McCoy journey through a chronal fractal to rescue a missing away team.",
-      "question": "Whose plan do you go with?",
-      "options": [],
       "canon": null,
-      "heuristic": true
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "title": "Circling in the Ferns",
+      "question": "Whose plan do you go with?",
+      "options": [
+        {
+          "key": "aeryn",
+          "label": "Aeryn — charge through, guns blazing",
+          "summary": "Shoot straight through the circling pack before it closes in — fastest route to the door, but it puts the whole team in their jaws.",
+          "keywords": [
+            "aeryn",
+            "charge",
+            "shoot through",
+            "straight through",
+            "guns blazing",
+            "fight through",
+            "push past them",
+            "run and shoot"
+          ]
+        },
+        {
+          "key": "odo",
+          "label": "Odo — shapeshift into a decoy",
+          "summary": "He changes shape to lure the creatures off and loop back alone — draws the danger away from the team but leaves him exposed and separated.",
+          "keywords": [
+            "odo",
+            "decoy",
+            "shapeshift",
+            "changeling",
+            "lure them away",
+            "distraction",
+            "circle back",
+            "draw them off"
+          ]
+        },
+        {
+          "key": "data",
+          "label": "Data — the long riverbed route",
+          "summary": "Take the longer path along the river where the creatures have never hunted, by his own observation — safer, but it burns time they may not have.",
+          "keywords": [
+            "data",
+            "riverbed",
+            "river",
+            "long way",
+            "detour",
+            "longer route",
+            "avoid the creatures",
+            "water route",
+            "fourteen months"
+          ]
+        }
+      ],
+      "awayTeam": [
+        "Odo",
+        "Daniel",
+        "McCoy",
+        "Aeryn",
+        "Data"
+      ]
     }
   },
   "seeds": [

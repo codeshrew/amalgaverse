@@ -1046,15 +1046,15 @@
     "by": "claude-routine"
   },
   "2130346920736645427": {
-    "headline": "P90 signal shots lead, team search trails, splitting up lags far behind.",
+    "headline": "Fleet fired the P90 in force; team search trailed, splitting barely registered.",
     "reasons": {
-      "A": "Crews who remember what splitting up cost Sheppard's team want everyone to stick together and sweep near the entry point for safety.",
-      "B": "A smaller faction accepts the extra risk of dividing up to cover more ground before the clock runs out.",
-      "C": "Most voters want the fastest possible signal, betting the P90's distinctive sound reaches the lost team and that the group can handle whatever else it draws."
+      "A": "Most who backed staying together pointed to the earlier splitting of Sheppard's team as a cautionary tale and wanted every skill set kept close.",
+      "B": "The few backing a split argued it covered ground fastest against the ticking clock, provided the team kept in contact.",
+      "C": "The majority treated three shots as a standard distress signal likely to reach the missing team quickly, judging the odds of hostile contact low enough to risk it."
     },
-    "wildcards": "Several crews propose hybrid plays, like firing first and then regrouping to search, or splitting B and C between pairs, while others riff on finally getting to use the P90 and warn that splitting up again is a horror-movie mistake.",
+    "wildcards": "No small number just wanted an excuse to fire the P90, alongside running jokes about jungle dinosaurs and theories about who really carved the marker.",
     "counted": 274,
-    "final": false,
+    "final": true,
     "leader": "C",
     "method": "jev",
     "by": "claude-routine"
