@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2130346920736645427",
+  "head": "2130709308622983396",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5053,6 +5053,18 @@
         "McCoy",
         "Odo"
       ]
+    },
+    "2130709308622983396": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Odo, Daniel Jackson, and Dr. Leonard McCoy journey through a chronal fractal to rescue a missing away team.",
+      "question": "Whose plan do you go with?",
+      "options": [],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
