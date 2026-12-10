@@ -1074,13 +1074,13 @@
     "by": "claude-routine"
   },
   "2131071696732143677": {
-    "headline": "Fleet holds position, trusting Scotty to keep flushing the drift.",
+    "headline": "The fleet holds fast: B leads 202 to 11, no one left behind.",
     "reasons": {
-      "B": "Most want to hold position and keep the sync alive to Carter, trusting Scotty's deflector flush and refusing to leave Sheppard and Teal'c behind.",
-      "A": "A small minority would rather break orbit now, judging the ship's safety more urgent than keeping the sync going."
+      "A": "A minority argue the ship's safety comes first and that the crew on the ground can manage without a sync that may fail anyway.",
+      "B": "Most crew refuse to abandon Sheppard and Teal'c and trust Scotty's chroniton flush to buy them the time to get home."
     },
-    "wildcards": "A few fans worry about more Enterprises stacking up or suggest leaving a shuttle as a relay, while others just want to see how much punishment Scotty's deflector can take.",
-    "counted": 149,
+    "wildcards": "Recurring ideas include leaving a shuttle behind as a relay and hailing the second Enterprise for help, plus a running joke that holding position is what conjured that second ship in the first place.",
+    "counted": 213,
     "final": false,
     "leader": "B",
     "method": "jev",
