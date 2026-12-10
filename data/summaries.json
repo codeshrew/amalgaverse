@@ -1060,14 +1060,14 @@
     "by": "claude-routine"
   },
   "2130709308622983396": {
-    "headline": "Aeryn's charge leads with 117, Data's riverbed trails at 55, Odo's decoy holds third at 47.",
+    "headline": "Aeryn's charge holds a solid lead, with Data's river route a clear second",
     "reasons": {
-      "aeryn": "Fans reason the time-drift is accelerating and the team can't afford to split up or slow down, so punching straight through is the surest way to keep everyone together and reach the door before the sync breaks.",
-      "data": "Fans trust his fourteen months of first-hand observation and favor the safer, slower route, judging that avoiding the pack outweighs the risk of losing time.",
-      "odo": "Fans note the guns have proven weak against the pack and see a shapeshifted decoy as the best way to pull the danger off the team and still reach the door."
+      "aeryn": "The sync drift is accelerating, so most backers want speed and no further splitting of the team, trusting Aeryn's gun to clear the way.",
+      "data": "His fourteen months of observation make him the trusted local expert, and fans see the river route as the safer bet despite costing time.",
+      "odo": "Supporters bank on his shapeshifting to lure the creatures off without anyone needing to fight, even though it means he goes in alone."
     },
-    "wildcards": "A fair number propose hybrid plans, running and shooting while Odo draws off stragglers, and there's recurring speculation that the creatures' fear of water points to something even bigger lurking in the river.",
-    "counted": 219,
+    "wildcards": "Several fans fixate on what the creatures are avoiding in the river, guessing something bigger lurks there, while others pitch hybrid plans combining Odo's distraction with Aeryn's guns.",
+    "counted": 245,
     "final": false,
     "leader": "aeryn",
     "method": "jev",
