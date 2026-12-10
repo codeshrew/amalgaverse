@@ -5127,32 +5127,53 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "title": "Daniel, Odo, and McCoy cross through a chronal fractal to rescue Aeryn Sun and Data, stranded in another time. But as they all fall back, a pack of raptor-like predators cuts off their escape.",
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "title": "Caught in the Loop",
       "question": "How do you proceed?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Break orbit",
-          "summary": "Break orbit.  The Enterprise should escape the loop, but from that distance the sync may not reach Carter through the storm, and with it goes any chance of getting Sheppard and Teal’c back.",
+          "label": "Break orbit \u2014 escape the loop",
+          "summary": "The Enterprise breaks free of the temporal recursion, but at that range the sync may not reach Carter through the storm, forfeiting any chance of recovering Sheppard and Teal'c.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "break orbit",
+            "escape the loop",
+            "leave the loop",
+            "retreat",
+            "pull away",
+            "abandon the sync",
+            "flee",
+            "safety of the ship"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Hold position",
-          "summary": "Hold position.  Scotty flushes the ship every time the clocks drift, and the Enterprise maintains sporadic contact with the away team.  But the deflector can only take so much, and if the surges get any stronger, there’s no guarantee the ship will hold.",
+          "label": "Hold position \u2014 ride it out",
+          "summary": "Scotty keeps flushing the hull to counter the drift and hold the link to Carter and the away team, but the deflector may not survive if the surges keep growing.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "hold position",
+            "stay",
+            "hold the line",
+            "keep flushing",
+            "trust scotty",
+            "no one left behind",
+            "maintain contact",
+            "ride it out"
+          ],
+          "letter": "B"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "awayTeam": [
+        "Carter",
+        "Daniel",
+        "Odo",
+        "McCoy",
+        "Aeryn",
+        "Data"
+      ]
     }
   },
   "seeds": [

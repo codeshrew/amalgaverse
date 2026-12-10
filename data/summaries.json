@@ -1060,16 +1060,29 @@
     "by": "claude-routine"
   },
   "2130709308622983396": {
-    "headline": "Aeryn's charge holds a solid lead, with Data's river route a clear second",
+    "headline": "Fleet charged through with Aeryn's plan; Data's river route placed a clear second.",
     "reasons": {
-      "aeryn": "The sync drift is accelerating, so most backers want speed and no further splitting of the team, trusting Aeryn's gun to clear the way.",
-      "data": "His fourteen months of observation make him the trusted local expert, and fans see the river route as the safer bet despite costing time.",
-      "odo": "Supporters bank on his shapeshifting to lure the creatures off without anyone needing to fight, even though it means he goes in alone."
+      "aeryn": "Most backers wanted speed as the sync drift accelerated, trusting Aeryn's gun to clear a path without splitting the team again.",
+      "data": "Supporters trusted his fourteen months of observation and preferred the safer river route despite the lost time.",
+      "odo": "The smallest bloc banked on his shapeshifting to lure the creatures off without a fight, even though it left him alone and separated."
     },
-    "wildcards": "Several fans fixate on what the creatures are avoiding in the river, guessing something bigger lurks there, while others pitch hybrid plans combining Odo's distraction with Aeryn's guns.",
-    "counted": 245,
-    "final": false,
+    "wildcards": "Several fans fixated on why the creatures avoid the river, suspecting something larger lurking there, while others pitched hybrid plans mixing Odo's distraction with Aeryn's guns.",
+    "counted": 256,
+    "final": true,
     "leader": "aeryn",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2131071696732143677": {
+    "headline": "Fleet holds position, trusting Scotty to keep flushing the drift.",
+    "reasons": {
+      "B": "Most want to hold position and keep the sync alive to Carter, trusting Scotty's deflector flush and refusing to leave Sheppard and Teal'c behind.",
+      "A": "A small minority would rather break orbit now, judging the ship's safety more urgent than keeping the sync going."
+    },
+    "wildcards": "A few fans worry about more Enterprises stacking up or suggest leaving a shuttle as a relay, while others just want to see how much punishment Scotty's deflector can take.",
+    "counted": 149,
+    "final": false,
+    "leader": "B",
     "method": "jev",
     "by": "claude-routine"
   }
