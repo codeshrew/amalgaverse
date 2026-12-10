@@ -5134,7 +5134,7 @@
       "options": [
         {
           "key": "A",
-          "label": "Break orbit \u2014 escape the loop",
+          "label": "Break orbit — escape the loop",
           "summary": "The Enterprise breaks free of the temporal recursion, but at that range the sync may not reach Carter through the storm, forfeiting any chance of recovering Sheppard and Teal'c.",
           "keywords": [
             "break orbit",
@@ -5150,7 +5150,7 @@
         },
         {
           "key": "B",
-          "label": "Hold position \u2014 ride it out",
+          "label": "Hold position — ride it out",
           "summary": "Scotty keeps flushing the hull to counter the drift and hold the link to Carter and the away team, but the deflector may not survive if the surges keep growing.",
           "keywords": [
             "hold position",
