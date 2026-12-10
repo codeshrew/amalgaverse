@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2130709308622983396",
+  "head": "2131071696732143677",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5060,7 +5060,7 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "canon": null,
+      "canon": "aeryn",
       "heuristic": false,
       "catalogedBy": "claude-routine",
       "title": "Circling in the Ferns",
@@ -5120,6 +5120,39 @@
         "Aeryn",
         "Data"
       ]
+    },
+    "2131071696732143677": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Daniel, Odo, and McCoy cross through a chronal fractal to rescue Aeryn Sun and Data, stranded in another time. But as they all fall back, a pack of raptor-like predators cuts off their escape.",
+      "question": "How do you proceed?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "Break orbit",
+          "summary": "Break orbit.  The Enterprise should escape the loop, but from that distance the sync may not reach Carter through the storm, and with it goes any chance of getting Sheppard and Teal’c back.",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Hold position",
+          "summary": "Hold position.  Scotty flushes the ship every time the clocks drift, and the Enterprise maintains sporadic contact with the away team.  But the deflector can only take so much, and if the surges get any stronger, there’s no guarantee the ship will hold.",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
