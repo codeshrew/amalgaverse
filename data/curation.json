@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2131071696732143677",
+  "head": "2131434084241145926",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5165,7 +5165,7 @@
           "letter": "B"
         }
       ],
-      "canon": null,
+      "canon": "B",
       "awayTeam": [
         "Carter",
         "Daniel",
@@ -5174,6 +5174,49 @@
         "Aeryn",
         "Data"
       ]
+    },
+    "2131434084241145926": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Daniel, Odo, and McCoy rescue Aeryn Sun and Data who were stranded in another time while the Enterprise experiences its own temporal anomalies.",
+      "question": "Who joins him?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "Carter and McCoy",
+          "summary": "Carter and McCoy",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Daniel and Aeryn Sun",
+          "summary": "Daniel and Aeryn Sun",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        },
+        {
+          "key": "C",
+          "letter": "C",
+          "label": "Everyone but Data",
+          "summary": "Everyone but Data",
+          "keywords": [
+            "option c",
+            "c."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
