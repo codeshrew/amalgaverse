@@ -1074,13 +1074,13 @@
     "by": "claude-routine"
   },
   "2131071696732143677": {
-    "headline": "The fleet holds fast: B leads 202 to 11, no one left behind.",
+    "headline": "Fleet decisively favors holding position, B far ahead of A.",
     "reasons": {
-      "A": "A minority argue the ship's safety comes first and that the crew on the ground can manage without a sync that may fail anyway.",
-      "B": "Most crew refuse to abandon Sheppard and Teal'c and trust Scotty's chroniton flush to buy them the time to get home."
+      "A": "A voters weigh the ship's survival over the signal, arguing a captain's duty to the Enterprise and crew outweighs a rescue that may fail anyway.",
+      "B": "B voters invoke a no-one-left-behind creed, trusting Scotty to keep nursing the deflector and buy Sheppard and Teal'c more time."
     },
-    "wildcards": "Recurring ideas include leaving a shuttle behind as a relay and hailing the second Enterprise for help, plus a running joke that holding position is what conjured that second ship in the first place.",
-    "counted": 213,
+    "wildcards": "A handful float hailing the mystery second Enterprise for help or leaving a relay shuttle behind, with several comparing the loop to classic time-travel episodes from other shows.",
+    "counted": 250,
     "final": false,
     "leader": "B",
     "method": "jev",
