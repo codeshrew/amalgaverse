@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2131434084241145926",
+  "head": "2131796472123322383",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5233,7 +5233,7 @@
           "letter": "C"
         }
       ],
-      "canon": null,
+      "canon": "C",
       "heuristic": false,
       "catalogedBy": "claude-routine",
       "awayTeam": [
@@ -5244,6 +5244,49 @@
         "Aeryn",
         "Data"
       ]
+    },
+    "2131796472123322383": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Carter, Daniel, Dr. McCoy, Odo, and Aeryn Sun proceed through a time fractal into the distant future in search of Sheppard and Teal'c...",
+      "question": "What do you do?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "Send Sheppard after her",
+          "summary": "Send Sheppard after her.  He assures you he has an infallible sense of direction.",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Call out and try to reason with her",
+          "summary": "Call out and try to reason with her.  Maybe she’ll listen.",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        },
+        {
+          "key": "C",
+          "letter": "C",
+          "label": "Leave",
+          "summary": "Leave.  Cut your losses and go.",
+          "keywords": [
+            "option c",
+            "c."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
