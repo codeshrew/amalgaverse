@@ -1087,14 +1087,14 @@
     "by": "claude-routine"
   },
   "2131434084241145926": {
-    "headline": "Everyone but Data holds a solid lead ahead of Daniel-and-Aeryn, with Carter-and-McCoy trailing.",
+    "headline": "C, send everyone but Data, holds a solid lead over B and A.",
     "reasons": {
-      "A": "Fans want Carter's science instincts and McCoy's medicine on hand in case the missing pair need treatment, trusting Daniel and Aeryn to watch Data's back.",
-      "B": "Fans like sending Daniel and Aeryn as a fast, capable pair while Carter stays to help troubleshoot the sync and keep watch over Data.",
-      "C": "Most fans want every available hand searching while time runs out, judging Data the safest one to leave anchored on this side."
+      "A": "Crews backing Carter and McCoy want science and medical cover for the stranded pair and worry the team has split too often already.",
+      "B": "Supporters favor sending a fast, capable pair while keeping Carter clear of further temporal risk and holding reserves near the anchor.",
+      "C": "The majority trusts Data to hold as a stable, safe anchor alone and wants maximum hands and skills on the search while time runs short."
     },
-    "wildcards": "A running joke has fans slipping and calling Aeryn \"Vala,\" and one write-in floats leaving Data behind as a beacon rather than an anchor.",
-    "counted": 224,
+    "wildcards": "A few crews floated splitting the difference, pairing Carter with the search team while someone else minds Data, and more than one reply tripped over Aeryn's resemblance to Vala.",
+    "counted": 244,
     "final": false,
     "leader": "C",
     "method": "jev",
