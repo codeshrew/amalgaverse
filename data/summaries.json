@@ -1074,15 +1074,29 @@
     "by": "claude-routine"
   },
   "2131071696732143677": {
-    "headline": "Fleet decisively favors holding position, B far ahead of A.",
+    "headline": "The fleet overwhelmingly chose to hold position, trusting Scotty to keep the link alive.",
     "reasons": {
-      "A": "A voters weigh the ship's survival over the signal, arguing a captain's duty to the Enterprise and crew outweighs a rescue that may fail anyway.",
-      "B": "B voters invoke a no-one-left-behind creed, trusting Scotty to keep nursing the deflector and buy Sheppard and Teal'c more time."
+      "A": "A handful argued the ship's safety should come first and doubted the sync would reach Carter from a distance anyway.",
+      "B": "The overwhelming majority refused to abandon Sheppard and Teal'c, trusting Scotty to keep flushing the deflector long enough to bring them home."
     },
-    "wildcards": "A handful float hailing the mystery second Enterprise for help or leaving a relay shuttle behind, with several comparing the loop to classic time-travel episodes from other shows.",
-    "counted": 250,
-    "final": false,
+    "wildcards": "Several fans proposed leaving a shuttle behind as a signal relay, and more than one compared the loop to classic Voyager time-travel episodes.",
+    "counted": 252,
+    "final": true,
     "leader": "B",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2131434084241145926": {
+    "headline": "Everyone but Data holds a solid lead ahead of Daniel-and-Aeryn, with Carter-and-McCoy trailing.",
+    "reasons": {
+      "A": "Fans want Carter's science instincts and McCoy's medicine on hand in case the missing pair need treatment, trusting Daniel and Aeryn to watch Data's back.",
+      "B": "Fans like sending Daniel and Aeryn as a fast, capable pair while Carter stays to help troubleshoot the sync and keep watch over Data.",
+      "C": "Most fans want every available hand searching while time runs out, judging Data the safest one to leave anchored on this side."
+    },
+    "wildcards": "A running joke has fans slipping and calling Aeryn \"Vala,\" and one write-in floats leaving Data behind as a beacon rather than an anchor.",
+    "counted": 224,
+    "final": false,
+    "leader": "C",
     "method": "jev",
     "by": "claude-routine"
   }

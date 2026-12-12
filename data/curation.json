@@ -5181,42 +5181,69 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "title": "Daniel, Odo, and McCoy rescue Aeryn Sun and Data who were stranded in another time while the Enterprise experiences its own temporal anomalies.",
+      "title": "Echoes in Hydroponics",
       "question": "Who joins him?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Carter and McCoy",
-          "summary": "Carter and McCoy",
+          "label": "Carter and McCoy — step through next",
+          "summary": "Sends the science officer and the ship's doctor through to back up Odo, pairing expertise for the unknown but leaving Daniel and Aeryn to guard Data.",
           "keywords": [
+            "carter and mccoy",
+            "carter",
+            "mccoy",
+            "bones",
+            "science officer",
+            "doctor",
             "option a",
-            "a."
-          ]
+            "a)"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Daniel and Aeryn Sun",
-          "summary": "Daniel and Aeryn Sun",
+          "label": "Daniel and Aeryn Sun — go together",
+          "summary": "Sends the linguist and the fighter through to find Sheppard and Teal'c fast, keeping Carter and McCoy back near Data in case of trouble on this side.",
           "keywords": [
+            "daniel and aeryn",
+            "daniel",
+            "aeryn",
+            "aeryn sun",
+            "jackson",
+            "linguist",
             "option b",
-            "b."
-          ]
+            "b)"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
-          "label": "Everyone but Data",
-          "summary": "Everyone but Data",
+          "label": "Everyone but Data — all go",
+          "summary": "Sends the whole team through except Data, who stays to anchor the sync, trading safety in numbers for leaving no one on this side if something goes wrong.",
           "keywords": [
+            "everyone but data",
+            "everyone",
+            "all but data",
+            "full team",
+            "all of them",
+            "send everyone",
             "option c",
-            "c."
-          ]
+            "c)"
+          ],
+          "letter": "C"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "awayTeam": [
+        "Carter",
+        "Daniel",
+        "Odo",
+        "McCoy",
+        "Aeryn",
+        "Data"
+      ]
     }
   },
   "seeds": [
