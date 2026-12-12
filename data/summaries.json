@@ -1087,16 +1087,30 @@
     "by": "claude-routine"
   },
   "2131434084241145926": {
-    "headline": "C, send everyone but Data, holds a solid lead over B and A.",
+    "headline": "Fans sent the whole team through except Data, trusting safety in numbers.",
     "reasons": {
-      "A": "Crews backing Carter and McCoy want science and medical cover for the stranded pair and worry the team has split too often already.",
-      "B": "Supporters favor sending a fast, capable pair while keeping Carter clear of further temporal risk and holding reserves near the anchor.",
-      "C": "The majority trusts Data to hold as a stable, safe anchor alone and wants maximum hands and skills on the search while time runs short."
+      "A": "They wanted Carter's science and McCoy's medical skills kept close to guard Data in case trouble came through on this side.",
+      "B": "They preferred a fast, focused pair of Daniel and Aeryn, with Carter and McCoy held in reserve for whatever came back.",
+      "C": "Most argued that safety in numbers mattered more than caution, and sent the full team to search for Sheppard and Teal'c together."
     },
-    "wildcards": "A few crews floated splitting the difference, pairing Carter with the search team while someone else minds Data, and more than one reply tripped over Aeryn's resemblance to Vala.",
+    "wildcards": "Several joked about Daniel slipping and calling Aeryn 'Vala', one suggested leaving Data himself as a homing beacon, and another wished Crichton were around to handle the wormhole physics.",
     "counted": 244,
-    "final": false,
+    "final": true,
     "leader": "C",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2131796472123322383": {
+    "headline": "Fans overwhelmingly favor calling out, not chasing her or leaving.",
+    "reasons": {
+      "A": "A minority worry a silent stranger means a lost lead, and point out Sheppard already freed himself from a scrape once already.",
+      "B": "Most fear repeating the vent and fractal mishaps from splitting up, and want the team to try reasoning with her while staying together.",
+      "C": "A smaller group argues the away team is racing the clock and shouldn't risk anyone chasing a stranger who may not even respond."
+    },
+    "wildcards": "A few floated sending Odo as a tracker instead of Sheppard, or simply opening fire; others joked about a Scooby-Doo rescue plan, and one commenter cited an AI chatbot's theory of the fractals as established fact.",
+    "counted": 166,
+    "final": false,
+    "leader": "B",
     "method": "jev",
     "by": "claude-routine"
   }

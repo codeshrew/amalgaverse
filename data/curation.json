@@ -5251,42 +5251,68 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "title": "Carter, Daniel, Dr. McCoy, Odo, and Aeryn Sun proceed through a time fractal into the distant future in search of Sheppard and Teal'c...",
+      "title": "The Woman in the Walls",
       "question": "What do you do?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
           "label": "Send Sheppard after her",
-          "summary": "Send Sheppard after her.  He assures you he has an infallible sense of direction.",
+          "summary": "He trusts his infallible sense of direction, but chasing figures through unstable fractals is exactly what got the team scattered before.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "send sheppard",
+            "chase her",
+            "after her",
+            "go after her",
+            "pursue",
+            "follow her",
+            "track her down"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Call out and try to reason with her",
-          "summary": "Call out and try to reason with her.  Maybe she’ll listen.",
+          "label": "Call out and reason with her",
+          "summary": "Try to talk her down without chasing, risking losing her and any answers she has in exchange for keeping the team together.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "call out",
+            "talk to her",
+            "reason with her",
+            "don't chase",
+            "stay together",
+            "negotiate",
+            "shout to her",
+            "talk her down"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
           "label": "Leave",
-          "summary": "Leave.  Cut your losses and go.",
+          "summary": "Cut losses and retreat now, abandoning the frightened woman and whatever she knows to save time against the drifting fractals.",
           "keywords": [
-            "option c",
-            "c."
-          ]
+            "leave",
+            "cut losses",
+            "retreat",
+            "get out",
+            "abandon her",
+            "bail",
+            "go now"
+          ],
+          "letter": "C"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "awayTeam": [
+        "Carter",
+        "Daniel",
+        "Dr. McCoy",
+        "Odo",
+        "Aeryn Sun",
+        "Sheppard",
+        "Teal'c"
+      ]
     }
   },
   "seeds": [
