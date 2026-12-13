@@ -1101,14 +1101,14 @@
     "by": "claude-routine"
   },
   "2131796472123322383": {
-    "headline": "Calling out leads decisively; chasing and leaving trail far behind.",
+    "headline": "Fleet leans hard toward calling out to her, not chasing or leaving.",
     "reasons": {
-      "A": "Some want answers badly enough to risk Sheppard again, trusting his nose for direction despite the vent incident.",
-      "B": "Most want the team to stay together and let a diplomat talk her down, calling the chase that split the team last time a mistake not worth repeating.",
-      "C": "A minority want to cut losses now, citing the ticking clock and the Enterprise's own troubles in orbit over the risk of another detour."
+      "A": "A minority trust Sheppard's charm or his \"infallible\" sense of direction to find answers, though plenty counter that his last chase ended him stuck in a vent.",
+      "B": "Most want the reunited team to stay together and try words first, usually putting Daniel on diplomacy duty before anyone accepts a loss.",
+      "C": "Backers want to cut losses immediately, citing the ticking clock, the team's bad track record with chasing, and the need to get back to the Enterprise."
     },
-    "wildcards": "Several crews treat B and C as a combo, calling out first and bailing if she stays silent, while others pitch using Odo as a safer tracker or joke about a surprise guest star making the approach.",
-    "counted": 229,
+    "wildcards": "Recurring jokes razz Sheppard's \"infallible sense of direction\" and pitch sending Odo instead, either to track her or as a tether for whoever goes.",
+    "counted": 256,
     "final": false,
     "leader": "B",
     "method": "jev",
