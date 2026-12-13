@@ -1101,14 +1101,14 @@
     "by": "claude-routine"
   },
   "2131796472123322383": {
-    "headline": "Fans overwhelmingly favor calling out, not chasing her or leaving.",
+    "headline": "Fleet overwhelmingly favors calling out to her over chasing or leaving",
     "reasons": {
-      "A": "A minority worry a silent stranger means a lost lead, and point out Sheppard already freed himself from a scrape once already.",
-      "B": "Most fear repeating the vent and fractal mishaps from splitting up, and want the team to try reasoning with her while staying together.",
-      "C": "A smaller group argues the away team is racing the clock and shouldn't risk anyone chasing a stranger who may not even respond."
+      "A": "A minority trusts Sheppard's claimed sense of direction and wants whatever intel she might have, though several admit it's a long shot.",
+      "B": "Most want the reunited team to stay together and talk her down, fearing a chase through the unstable fractals will scatter them again like before.",
+      "C": "A smaller group wants to cut their losses and get back to the Enterprise before the drifting fractals trap the whole team."
     },
-    "wildcards": "A few floated sending Odo as a tracker instead of Sheppard, or simply opening fire; others joked about a Scooby-Doo rescue plan, and one commenter cited an AI chatbot's theory of the fractals as established fact.",
-    "counted": 166,
+    "wildcards": "Recurring riffs on Sheppard's dubious 'infallible sense of direction,' half-joking pitches to send Odo instead, and side chatter over whether the recovered crew are even the same versions from this timeline.",
+    "counted": 210,
     "final": false,
     "leader": "B",
     "method": "jev",
