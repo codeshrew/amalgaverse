@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2131796472123322383",
+  "head": "2132158860135645280",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5301,7 +5301,7 @@
           "letter": "C"
         }
       ],
-      "canon": null,
+      "canon": "B",
       "heuristic": false,
       "catalogedBy": "claude-routine",
       "awayTeam": [
@@ -5313,6 +5313,39 @@
         "Sheppard",
         "Teal'c"
       ]
+    },
+    "2132158860135645280": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Carter, Daniel, Dr. McCoy, Odo, and Aeryn Sun journey through a time fractal into the distant future in order to rescue Sheppard and Teal'c...",
+      "question": "What do you do?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "Leave it for Starfleet",
+          "summary": "Leave it for Starfleet.  “We’d be destroying a Starfleet facility and closing the door on ever getting those people back,”argues Odo.  “With all due respect, Colonel Carter, this isn’t our call to make.”",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Shut it down",
+          "summary": "Shut it down.  “Those people are already lost,”counters McCoy.  “Nobody ever came for her.  If Starfleet hasn’t figured it out in a thousand years, they never will.  How many more will be lost if we don’t shut that thing down?”",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
