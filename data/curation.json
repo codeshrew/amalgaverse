@@ -5320,32 +5320,55 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "title": "Carter, Daniel, Dr. McCoy, Odo, and Aeryn Sun journey through a time fractal into the distant future in order to rescue Sheppard and Teal'c...",
+      "title": "The Reactor Awaits",
       "question": "What do you do?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Leave it for Starfleet",
-          "summary": "Leave it for Starfleet.  “We’d be destroying a Starfleet facility and closing the door on ever getting those people back,”argues Odo.  “With all due respect, Colonel Carter, this isn’t our call to make.”",
+          "label": "Odo — leave it for Starfleet",
+          "summary": "Defer the call to Starfleet and leave the facility active, keeping a future chance to free anyone still trapped but letting the unstable fracture keep spreading.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "leave it for starfleet",
+            "starfleet",
+            "kirk",
+            "defer",
+            "wait",
+            "not our call",
+            "preserve rescue",
+            "chain of command",
+            "consult kirk"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Shut it down",
-          "summary": "Shut it down.  “Those people are already lost,”counters McCoy.  “Nobody ever came for her.  If Starfleet hasn’t figured it out in a thousand years, they never will.  How many more will be lost if we don’t shut that thing down?”",
+          "label": "McCoy — shut the fracture down",
+          "summary": "Honor Dr. Linden's plan and collapse the fracture for good, sealing off any hope of rescuing those still trapped but ending the growing danger.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "shut it down",
+            "mccoy",
+            "seal it",
+            "close the rift",
+            "collapse the fracture",
+            "end it",
+            "honor linden",
+            "bones is right"
+          ],
+          "letter": "B"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "awayTeam": [
+        "Carter",
+        "Daniel",
+        "Dr. McCoy",
+        "Odo",
+        "Aeryn Sun",
+        "Sheppard",
+        "Teal'c"
+      ]
     }
   },
   "seeds": [

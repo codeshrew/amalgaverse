@@ -1101,14 +1101,27 @@
     "by": "claude-routine"
   },
   "2131796472123322383": {
-    "headline": "Fleet leans hard toward calling out to her, not chasing or leaving.",
+    "headline": "Calling out to reason with her won easily over chasing or leaving.",
     "reasons": {
-      "A": "A minority trust Sheppard's charm or his \"infallible\" sense of direction to find answers, though plenty counter that his last chase ended him stuck in a vent.",
-      "B": "Most want the reunited team to stay together and try words first, usually putting Daniel on diplomacy duty before anyone accepts a loss.",
-      "C": "Backers want to cut losses immediately, citing the ticking clock, the team's bad track record with chasing, and the need to get back to the Enterprise."
+      "A": "Voters worried that chasing her into the vents would repeat the mistake that got Sheppard lost before.",
+      "B": "Most argued the team had just reunited and calling out kept everyone together while still giving her a chance to be reasoned with.",
+      "C": "A smaller group wanted to cut losses and get the team out before the drifting fractals trapped anyone else."
     },
-    "wildcards": "Recurring jokes razz Sheppard's \"infallible sense of direction\" and pitch sending Odo instead, either to track her or as a tether for whoever goes.",
+    "wildcards": "A few voters floated using Odo as a shapeshifting tracker or tether, and some wondered whether the woman was some counterpart of someone already on the team.",
     "counted": 256,
+    "final": true,
+    "leader": "B",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2132158860135645280": {
+    "headline": "Shut it down is pulling away, well ahead of leaving it for Starfleet.",
+    "reasons": {
+      "B": "Most say the fracture is already breaching containment and growing more unstable, so sealing it now on Linden's design outweighs the slim chance Starfleet could still mount a rescue.",
+      "A": "Those choosing it argue this isn't Carter's call to make alone and want Kirk or Starfleet consulted before destroying a Starfleet facility and any hope of future rescue."
+    },
+    "wildcards": "A recurring aside calls for checking with Kirk before acting either way, and a few voters wonder whether sealing the fracture might undo everything and bring the lost back regardless.",
+    "counted": 183,
     "final": false,
     "leader": "B",
     "method": "jev",
