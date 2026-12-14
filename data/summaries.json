@@ -1115,13 +1115,13 @@
     "by": "claude-routine"
   },
   "2132158860135645280": {
-    "headline": "Shut it down is pulling away, well ahead of leaving it for Starfleet.",
+    "headline": "B leads decisively, 191 to 31 — the fleet votes to shut the fracture down.",
     "reasons": {
-      "B": "Most say the fracture is already breaching containment and growing more unstable, so sealing it now on Linden's design outweighs the slim chance Starfleet could still mount a rescue.",
-      "A": "Those choosing it argue this isn't Carter's call to make alone and want Kirk or Starfleet consulted before destroying a Starfleet facility and any hope of future rescue."
+      "A": "Backers hold this isn't Carter's call alone and want Kirk or Starfleet consulted before anyone seals the facility for good.",
+      "B": "Backers point to the fracture already destabilizing and reaching the Enterprise, see no guarantee rescue stays possible regardless, and want Dr. Linden's sacrifice honored by finally closing it."
     },
-    "wildcards": "A recurring aside calls for checking with Kirk before acting either way, and a few voters wonder whether sealing the fracture might undo everything and bring the lost back regardless.",
-    "counted": 183,
+    "wildcards": "Some crews floated theories that collapsing the fracture might reset events rather than truly losing anyone, while others got tangled debating the chain of command or just cracked jokes about the situation.",
+    "counted": 222,
     "final": false,
     "leader": "B",
     "method": "jev",
