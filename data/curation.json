@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2132158860135645280",
+  "head": "2132521247556989286",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5357,7 +5357,7 @@
           "letter": "B"
         }
       ],
-      "canon": null,
+      "canon": "B",
       "heuristic": false,
       "catalogedBy": "claude-routine",
       "awayTeam": [
@@ -5369,6 +5369,39 @@
         "Sheppard",
         "Teal'c"
       ]
+    },
+    "2132521247556989286": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": "5.4",
+      "title": "Last One Out",
+      "question": "What do you do?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "Go back",
+          "summary": "Go back.  Somebody’s alive down there and you can’t leave them behind.",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Get clear",
+          "summary": "Get clear.  There’s no way of knowing who that is or what came through before the fracture closed.  And if the core breaches while you’re on the ground, nobody gets out.",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
