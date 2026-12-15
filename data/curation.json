@@ -5376,32 +5376,54 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": "5.4",
-      "title": "Last One Out",
-      "question": "What do you do?",
+      "title": "The Last Signal",
+      "question": "With the reactor building toward a breach, do they go back for the survivor or get the jumper clear?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Go back",
-          "summary": "Go back.  Somebody’s alive down there and you can’t leave them behind.",
+          "label": "Sheppard — turn back for the survivor",
+          "summary": "Set the jumper down beside the failing reactor to retrieve whoever's life sign just appeared on the surface, risking everyone if the core breaches before they lift off.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "go back",
+            "rescue",
+            "survivor",
+            "life sign",
+            "no one left behind",
+            "return",
+            "save them",
+            "risk it",
+            "land again"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Get clear",
-          "summary": "Get clear.  There’s no way of knowing who that is or what came through before the fracture closed.  And if the core breaches while you’re on the ground, nobody gets out.",
+          "label": "Carter — order the jumper clear",
+          "summary": "Climb away from the dying station without confirming who or what is down there, trading the unknown survivor's fate for the team's safety.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "get clear",
+            "leave",
+            "abandon",
+            "safety first",
+            "reactor breach",
+            "fly away",
+            "play it safe",
+            "too risky"
+          ],
+          "letter": "B"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "awayTeam": [
+        "Carter",
+        "Sheppard",
+        "Data",
+        "Teal'c",
+        "McCoy",
+        "Aeryn"
+      ]
     }
   },
   "seeds": [

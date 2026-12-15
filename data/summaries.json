@@ -1115,15 +1115,28 @@
     "by": "claude-routine"
   },
   "2132158860135645280": {
-    "headline": "Crew overwhelmingly favors shutting down the fracture over waiting on Starfleet.",
+    "headline": "The fleet shut the fracture down, leaving Starfleet's option far behind.",
     "reasons": {
-      "A": "A minority insist this isn't Carter's call to make alone and want Kirk or Starfleet consulted before anyone forecloses a possible rescue.",
-      "B": "Most argue the fracture is already destabilizing and bleeding into the Enterprise, those still trapped are beyond saving, and shutting it down honors Dr. Linden's forty years of sacrifice."
+      "A": "A minority argued this wasn't Carter's call to make alone — hand it to Kirk and Starfleet, who might still find a way to save those trapped.",
+      "B": "The fleet sided with honoring Dr. Linden's forty years of sacrifice, pointing to the fracture's effects already reaching the Enterprise and the trapped crew as already lost."
     },
-    "wildcards": "A few crew members want a compromise — radio Kirk for sign-off before pulling the trigger on B — while others lighten the mood with jokes about nuking the site from orbit and time-surfing their way through rescues.",
-    "counted": 241,
-    "final": false,
+    "wildcards": "Plenty who voted to shut it down still wanted Carter to loop in Kirk first out of respect for the chain of command, and a few floated the hope that collapsing the fracture might somehow undo or reset everything that happened inside it.",
+    "counted": 259,
+    "final": true,
     "leader": "B",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2132521247556989286": {
+    "headline": "The fleet is overwhelmingly turning back for the survivor over getting clear.",
+    "reasons": {
+      "A": "No one left behind — if there's a survivor down there, the crew's character and history say they go get them, risk be damned.",
+      "B": "A handful are holding the line that an unidentified signal and a core about to breach isn't worth gambling the whole team for."
+    },
+    "wildcards": "Several want to split the difference by hailing the Enterprise once clear of the storm, hoping its transporters can just beam the survivor up instead of landing again — and more than one fan is quietly rooting for the life sign to turn out to be a pet dinosaur.",
+    "counted": 259,
+    "final": false,
+    "leader": "A",
     "method": "jev",
     "by": "claude-routine"
   }
