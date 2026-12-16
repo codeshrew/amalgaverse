@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2132521247556989286",
+  "head": "2132883635921633332",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5413,7 +5413,7 @@
           "letter": "B"
         }
       ],
-      "canon": null,
+      "canon": "A",
       "heuristic": false,
       "catalogedBy": "claude-routine",
       "awayTeam": [
@@ -5424,6 +5424,39 @@
         "McCoy",
         "Aeryn"
       ]
+    },
+    "2132883635921633332": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": null,
+      "title": "Two away teams encounter a space-time breach while investigating a seemingly abandoned research station...",
+      "question": "What do you do?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "Let Data go back for the data core",
+          "summary": "Let Data go back for the data core. “It may provide the information we need to find our way back home,”says Data. “I can retrieve it.”",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Leave now",
+          "summary": "Leave now.  “That reactor could go any second,”McCoy warns.  “This place has taken enough lives.  I’m not losing anybody else to it, and that includes you, Data.”",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
