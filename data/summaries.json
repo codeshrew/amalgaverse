@@ -1128,13 +1128,26 @@
     "by": "claude-routine"
   },
   "2132521247556989286": {
-    "headline": "The fleet is overwhelmingly turning back for the survivor over getting clear.",
+    "headline": "Fleet overwhelmingly chose to turn back for the survivor, 231 to 29.",
     "reasons": {
-      "A": "No one left behind — if there's a survivor down there, the crew's character and history say they go get them, risk be damned.",
-      "B": "A handful are holding the line that an unidentified signal and a core about to breach isn't worth gambling the whole team for."
+      "A": "Fans invoked the crew's no-one-left-behind ethos and trusted Sheppard's flying to make the rescue and still clear the blast.",
+      "B": "Fans felt the team had already pushed its luck and preferred to get clear before risking more lives on an unknown signal."
     },
-    "wildcards": "Several want to split the difference by hailing the Enterprise once clear of the storm, hoping its transporters can just beam the survivor up instead of landing again — and more than one fan is quietly rooting for the life sign to turn out to be a pet dinosaur.",
-    "counted": 259,
+    "wildcards": "Several fans guessed the survivor was Dr. Linden, a few hoped for a rescued space-raptor instead, and more than one suggested hailing the Enterprise for a beam-out rather than landing again.",
+    "counted": 260,
+    "final": true,
+    "leader": "A",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2132883635921633332": {
+    "headline": "Fleet favors sending Data back for the data core, 153 to 91.",
+    "reasons": {
+      "A": "Fans trust Data's own risk assessment and want the extra reading as a lead toward getting the crew home.",
+      "B": "Fans think the data isn't worth the gamble and would rather cut their losses before the reactor goes."
+    },
+    "wildcards": "A running thread wonders whether the Enterprise could pull the data core's readings remotely instead of sending Data in person, and more than one fan compared de-aged Eva to Newt from Aliens.",
+    "counted": 244,
     "final": false,
     "leader": "A",
     "method": "jev",

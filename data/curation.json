@@ -5431,32 +5431,56 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "title": "Two away teams encounter a space-time breach while investigating a seemingly abandoned research station...",
-      "question": "What do you do?",
+      "title": "Borrowed Time",
+      "question": "With the reactor climbing toward breach, do they send Data back for the shielded data core or pull out now?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Let Data go back for the data core",
-          "summary": "Let Data go back for the data core. “It may provide the information we need to find our way back home,”says Data. “I can retrieve it.”",
+          "label": "Data — retrieve the shielded data core",
+          "summary": "Data goes back into the dying station alone to pull the shielded data core, betting his speed against the reactor's countdown for a reading that might explain how the team got pulled into this reality.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "data",
+            "data core",
+            "retrieve",
+            "go back",
+            "send data",
+            "get the core",
+            "risk it",
+            "core",
+            "option a"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Leave now",
-          "summary": "Leave now.  “That reactor could go any second,”McCoy warns.  “This place has taken enough lives.  I’m not losing anybody else to it, and that includes you, Data.”",
+          "label": "McCoy — call the team out now",
+          "summary": "McCoy insists they clear the station before the reactor breaches, trading the data core's clues for the team's safety and Data's survival.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "leave",
+            "get clear",
+            "mccoy",
+            "abandon the core",
+            "go now",
+            "evacuate",
+            "cut losses",
+            "option b"
+          ],
+          "letter": "B"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "awayTeam": [
+        "Sheppard",
+        "Carter",
+        "McCoy",
+        "Teal'c",
+        "Data",
+        "Odo",
+        "Daniel",
+        "Aeryn"
+      ]
     }
   },
   "seeds": [
