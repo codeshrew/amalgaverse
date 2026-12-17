@@ -1141,15 +1141,29 @@
     "by": "claude-routine"
   },
   "2132883635921633332": {
-    "headline": "Fleet favors sending Data back for the data core, 153 to 91.",
+    "headline": "The away team sent Data back for the core, trusting his odds.",
     "reasons": {
-      "A": "Fans trust Data's own risk assessment and want the extra reading as a lead toward getting the crew home.",
-      "B": "Fans think the data isn't worth the gamble and would rather cut their losses before the reactor goes."
+      "A": "Most crew trusted Data's own risk assessment and wanted the information badly enough to bet his speed against the reactor's countdown.",
+      "B": "The minority argued the data wasn't worth risking Data's life and pushed to leave while the mission already counted as a win."
     },
-    "wildcards": "A running thread wonders whether the Enterprise could pull the data core's readings remotely instead of sending Data in person, and more than one fan compared de-aged Eva to Newt from Aliens.",
-    "counted": 244,
-    "final": false,
+    "wildcards": "Several nods to Data's history of implausible survival stunts, plus running jokes about chronitons taking years off and the data core's real purpose being the way home.",
+    "counted": 247,
+    "final": true,
     "leader": "A",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2133246023514607835": {
+    "headline": "Investigating the signal commands the fleet, holding position a distant second.",
+    "reasons": {
+      "A": "Crew favor getting the ship clear and treating the pulse as too uncertain to trust, even at the cost of losing contact with the away team.",
+      "B": "Supporters want the jumper and away team safely aboard before anyone gambles on a signal that might be part of the loop.",
+      "C": "Most crew suspect the steady pulse is Data or the returning away team and judge the chance at real answers worth the risk."
+    },
+    "wildcards": "A running joke about déjà vu and the episode's own title, plus one write-in vote to skip the dilemma and romance Carter instead.",
+    "counted": 197,
+    "final": false,
+    "leader": "C",
     "method": "jev",
     "by": "claude-routine"
   }

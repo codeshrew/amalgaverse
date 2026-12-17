@@ -5493,37 +5493,66 @@
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Break orbit",
-          "summary": "Break orbit.  The Enterprise should escape the loop, but from that distance the sync may not reach Carter through the storm, and with it goes any chance of getting Sheppard and Teal’c back.",
+          "label": "Kirk — break orbit, escape the loop",
+          "summary": "Break orbit to escape the recursion, but the sync may not reach Carter through the storm, costing any chance of recovering Sheppard and Teal'c.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "break orbit",
+            "escape the loop",
+            "get out",
+            "leave now",
+            "pull back",
+            "safe distance",
+            "abandon the attempt",
+            "gtfo"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Hold position",
-          "summary": "Hold position.  Scotty flushes the ship every time the clocks drift, and the Enterprise maintains sporadic contact with the away team.  But the deflector can only take so much, and if the surges get any stronger, there’s no guarantee the ship will hold.",
+          "label": "Scotty — hold position, keep flushing the hull",
+          "summary": "Hold position so Scotty can keep flushing the chroniton buildup and the Enterprise stays in sporadic contact with the away team, but the deflector may not survive another surge.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "hold position",
+            "hold",
+            "stay put",
+            "wait",
+            "keep scotty flushing",
+            "stand by",
+            "don't move",
+            "maintain contact"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
-          "label": "Investigate the signal",
-          "summary": "Investigate the signal.  Something there is keeping perfect time in the middle of a temporal distortion, and that alone makes it worthy of investigation.  But Thor cautions it could just as easily be a product of the loop itself, their own transmission returning from a pass they’ve yet to make.",
+          "label": "Rommie — investigate the timing pulse",
+          "summary": "Chase the one signal that isn't drifting, hoping it points to Data or the away team, though Thor warns it could just be their own transmission looping back.",
           "keywords": [
-            "option c",
-            "c."
-          ]
+            "investigate the signal",
+            "investigate",
+            "chase the signal",
+            "check it out",
+            "trace the pulse",
+            "curiosity",
+            "look into it",
+            "could be data"
+          ],
+          "letter": "C"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "awayTeam": [
+        "Sheppard",
+        "Carter",
+        "McCoy",
+        "Teal'c",
+        "Data",
+        "Odo",
+        "Daniel",
+        "Aeryn"
+      ]
     }
   },
   "seeds": [
