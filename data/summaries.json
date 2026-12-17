@@ -1154,14 +1154,14 @@
     "by": "claude-routine"
   },
   "2133246023514607835": {
-    "headline": "Investigating the signal commands the fleet, holding position a distant second.",
+    "headline": "C runs away with it, 191 to B's 27 and A's 5.",
     "reasons": {
-      "A": "Crew favor getting the ship clear and treating the pulse as too uncertain to trust, even at the cost of losing contact with the away team.",
-      "B": "Supporters want the jumper and away team safely aboard before anyone gambles on a signal that might be part of the loop.",
-      "C": "Most crew suspect the steady pulse is Data or the returning away team and judge the chance at real answers worth the risk."
+      "A": "A small contingent wants the ship clear of the storm, arguing the Enterprise should verify the signal from a safe distance rather than risk curiosity killing the cat.",
+      "B": "Supporters want the away team aboard first, trusting Scotty to keep the hull clear rather than gamble the deflector on a signal that might be nothing.",
+      "C": "Most crew are convinced the steady pulse has to be Data (or the returning jumper) keeping perfect time through the distortion, and see tracing it as the best shot at breaking the loop and getting real answers."
     },
-    "wildcards": "A running joke about déjà vu and the episode's own title, plus one write-in vote to skip the dilemma and romance Carter instead.",
-    "counted": 197,
+    "wildcards": "Heavy déjà vu chatter, with many certain they've voted on this exact beat before; a few propose running B and C together, and one crew member jokingly nominates a nonexistent option D to make out with Carter before falling in line with C.",
+    "counted": 223,
     "final": false,
     "leader": "C",
     "method": "jev",
