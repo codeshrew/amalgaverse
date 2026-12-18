@@ -1154,16 +1154,29 @@
     "by": "claude-routine"
   },
   "2133246023514607835": {
-    "headline": "C runs away with it, 191 to B's 27 and A's 5.",
+    "headline": "Investigating the signal won decisively, holding position placed second, breaking orbit barely registered.",
     "reasons": {
-      "A": "A small contingent wants the ship clear of the storm, arguing the Enterprise should verify the signal from a safe distance rather than risk curiosity killing the cat.",
-      "B": "Supporters want the away team aboard first, trusting Scotty to keep the hull clear rather than gamble the deflector on a signal that might be nothing.",
-      "C": "Most crew are convinced the steady pulse has to be Data (or the returning jumper) keeping perfect time through the distortion, and see tracing it as the best shot at breaking the loop and getting real answers."
+      "A": "A handful favored breaking orbit outright, wary that the recursion itself was the trap and that clearing the area was the only sure way to end it.",
+      "B": "Holders wanted to keep the ship steady and in contact until the away team and jumper made it back before risking anything new.",
+      "C": "The overwhelming majority pushed to chase the signal, convinced the one steady pulse in the chaos had to be Data and worth the risk to learn more."
     },
-    "wildcards": "Heavy déjà vu chatter, with many certain they've voted on this exact beat before; a few propose running B and C together, and one crew member jokingly nominates a nonexistent option D to make out with Carter before falling in line with C.",
-    "counted": 223,
-    "final": false,
+    "wildcards": "Plenty of fans joked about déjà vu, swearing they'd lived this exact choice before, and one dreamed up an unofficial option involving Carter.",
+    "counted": 235,
+    "final": true,
     "leader": "C",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2133608411199635937": {
+    "headline": "Sentiment runs decisively toward keeping Eva aboard, outvoting handover roughly eight to one.",
+    "reasons": {
+      "A": "Most want Fraiser and Carter to take her in, arguing the Enterprise-D was built for families and this crew already knows how to raise someone like her, so uprooting her again would serve no one.",
+      "B": "The minority worries a ship built for dangerous missions is no place for a child and would rather Starfleet's system handle her future properly."
+    },
+    "wildcards": "A running joke casts the ship as a serial orphan-collector forming its own 'Cassandra 2.0' club, with a few fans arguing Eva should simply be asked what she wants.",
+    "counted": 244,
+    "final": false,
+    "leader": "A",
     "method": "jev",
     "by": "claude-routine"
   }

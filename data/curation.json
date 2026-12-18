@@ -5560,32 +5560,44 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": "5.7",
-      "title": "Second Chances",
-      "question": "What do you do?",
+      "canon": null,
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "title": "No Next of Kin",
+      "question": "With no family to send her back to, does the crew keep Eva aboard or hand her over to Starfleet at the nearest starbase?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Keep Eva aboard",
-          "summary": "Keep Eva aboard.  “She’s already lost one life,”argues Fraiser.  “Now she’s found people she trusts.  Don’t make her start over twice.”",
+          "label": "Fraiser — keep Eva aboard",
+          "summary": "Let Eva stay with Fraiser and Carter as found family, trusting people she already knows over Starfleet's system, even though a ship built for dangerous missions may not be the safest place for a child.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "keep eva",
+            "keep her aboard",
+            "adopt eva",
+            "let her stay",
+            "fraiser adopts her",
+            "found family",
+            "cassandra 2.0",
+            "she stays"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Hand her over at the nearest starbase",
-          "summary": "Hand her over at the nearest starbase.  “It’s not about whether we care,”counters Maybourne.  “It’s about whether a spaceship is any place to raise a kid.”",
+          "label": "Maybourne — hand her over",
+          "summary": "Turn Eva over to Starfleet's system for orphaned kids at the nearest starbase, trading the bond she's formed with Fraiser and Carter for a safer, more stable life off the ship.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "hand her over",
+            "send her to starfleet",
+            "drop her at a starbase",
+            "let the system handle it",
+            "give her up",
+            "not our place",
+            "too dangerous for a kid"
+          ],
+          "letter": "B"
         }
-      ],
-      "canon": null,
-      "heuristic": true
+      ]
     }
   },
   "seeds": [
