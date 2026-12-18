@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2133246023514607835",
+  "head": "2133608411199635937",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5553,6 +5553,39 @@
         "Daniel",
         "Aeryn"
       ]
+    },
+    "2133608411199635937": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "The Fracture",
+      "missionNumber": 3,
+      "part": "5.7",
+      "title": "Second Chances",
+      "question": "What do you do?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "Keep Eva aboard",
+          "summary": "Keep Eva aboard.  “She’s already lost one life,”argues Fraiser.  “Now she’s found people she trusts.  Don’t make her start over twice.”",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Hand her over at the nearest starbase",
+          "summary": "Hand her over at the nearest starbase.  “It’s not about whether we care,”counters Maybourne.  “It’s about whether a spaceship is any place to raise a kid.”",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
