@@ -1181,15 +1181,15 @@
     "by": "claude-routine"
   },
   "2133970799178797121": {
-    "headline": "Old West holodeck leads the unwind vote, with the poker table close behind.",
+    "headline": "Old West holodeck narrowly leads the poker table, with drinks and tea trailing.",
     "reasons": {
-      "A": "Fans want a change of scenery and some physical action after the mission, with several saying they can't resist a horse or a Western saloon brawl.",
-      "B": "Voters are after a low-key drink and the view, drawn mostly by the chance to hear G'Kar and the old guard swap stories.",
-      "C": "Supporters want a calm night that centers on making Eva feel welcome rather than on the crew's own fun.",
-      "D": "The poker crowd is mainly curious how Dunsel deals and eager to watch Garak and Maybourne needle each other across the table."
+      "A": "Fans want to burn off the mission's tension with pure action and comedy, watching the away team fumble through a holodeck Old West.",
+      "B": "Voters are after low-key camaraderie, craving the war stories and banter they expect from Kirk, O'Neill, and G'Kar over drinks.",
+      "C": "This bloc wants to slow down and welcome Eva properly, treating tea in the arboretum as a chance to make the newest crew member feel at home.",
+      "D": "The draw here is watching master bluffers Garak and Maybourne clash at the table against unreadable players like Data and Thor, with Dunsel dealing for extra chaos."
     },
-    "wildcards": "A few crew members care less about the activity than about who's dealing the cards, whether the lost researchers could have been saved, and which Enterprise they're even flying.",
-    "counted": 81,
+    "wildcards": "A running joke has fans begging for a Spock cameo in Ten Forward or dreading Dunsel's dealing, alongside a scattering of questions about Eva's backstory and whether this crew is still on the same Enterprise.",
+    "counted": 174,
     "final": false,
     "leader": "A",
     "method": "jev",
