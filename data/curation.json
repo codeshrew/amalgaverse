@@ -5605,52 +5605,85 @@
       "mission": "The Fracture",
       "missionNumber": 3,
       "part": null,
-      "title": "The away teams have concluded their mission to Kirin Outpost Gamma-3, rescuing a young girl while the rest of the facility's research team has been lost in time.",
-      "question": "Your third mission has come to an end.  How do you unwind?",
+      "canon": null,
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "title": "The Wind-Down",
+      "question": "Your third mission has come to an end. How do you unwind?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Saddle up in an Old West town on the holodeck with Sheppa…",
-          "summary": "Saddle up in an Old West town on the holodeck with Sheppard, Odo, Teal’c, Aeryn, and Rommie.",
+          "label": "Sheppard — Old West holodeck",
+          "summary": "The away team saddles up in an Old West holodeck program with Sheppard, Odo, Teal'c, Aeryn, and Rommie for action and laughs, with no real stakes beyond a holodeck mishap.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "holodeck",
+            "old west",
+            "western",
+            "saddle up",
+            "sheppard",
+            "odo",
+            "teal'c",
+            "aeryn",
+            "rommie",
+            "horses",
+            "wild west"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Have a few drinks and take in the view at Ten Forward wit…",
-          "summary": "Have a few drinks and take in the view at Ten Forward with Kirk, McCoy, Scotty, O’Neill, and G’Kar.",
+          "label": "Kirk — drinks in Ten Forward",
+          "summary": "Kirk, McCoy, Scotty, O'Neill, and G'Kar unwind over drinks and the view in Ten Forward — low-key, just conversation and camaraderie.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "ten forward",
+            "drinks",
+            "bar",
+            "kirk",
+            "mccoy",
+            "scotty",
+            "o'neill",
+            "g'kar",
+            "view",
+            "stars"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
-          "label": "Relax in the arboretum with a pot of tea, Dr",
-          "summary": "Relax in the arboretum with a pot of tea, Dr. Fraiser, Daniel, Maia, and your newest crew member, Eva.",
+          "label": "Fraiser — tea with Eva",
+          "summary": "Fraiser, Daniel, and Maia settle into the arboretum with tea and newest crew member Eva, trading a lively night for helping her feel at home.",
           "keywords": [
-            "option c",
-            "c."
-          ]
+            "arboretum",
+            "tea",
+            "fraiser",
+            "daniel",
+            "maia",
+            "eva",
+            "relax",
+            "garden"
+          ],
+          "letter": "C"
         },
         {
           "key": "D",
-          "letter": "D",
-          "label": "Play poker with Data, Carter, McKay, Garak, Maybourne, an…",
-          "summary": "Play poker with Data, Carter, McKay, Garak, Maybourne, and Thor.  Dunsel is dealing.",
+          "label": "Data — poker, Dunsel dealing",
+          "summary": "Data, Carter, McKay, Garak, Maybourne, and Thor sit down for poker with Dunsel dealing — mostly banter and bluffing, spiced by Garak and Maybourne's rivalry.",
           "keywords": [
-            "option d",
-            "d."
-          ]
+            "poker",
+            "cards",
+            "data",
+            "carter",
+            "mckay",
+            "garak",
+            "maybourne",
+            "thor",
+            "dunsel",
+            "dealing",
+            "bluff"
+          ],
+          "letter": "D"
         }
-      ],
-      "canon": null,
-      "heuristic": true
+      ]
     }
   },
   "seeds": [

@@ -1168,13 +1168,28 @@
     "by": "claude-routine"
   },
   "2133608411199635937": {
-    "headline": "Sentiment runs decisively toward keeping Eva aboard, outvoting handover roughly eight to one.",
+    "headline": "Keep Eva aboard won in a landslide over handing her to Starfleet.",
     "reasons": {
-      "A": "Most want Fraiser and Carter to take her in, arguing the Enterprise-D was built for families and this crew already knows how to raise someone like her, so uprooting her again would serve no one.",
-      "B": "The minority worries a ship built for dangerous missions is no place for a child and would rather Starfleet's system handle her future properly."
+      "A": "Supporters argued Eva has already lost everything once and shouldn't be made to start over with strangers, pointing to the crew's track record of taking in kids like Cassandra and Wesley and to Fraiser and Carter's experience fostering them.",
+      "B": "Dissenters worried a ship built for dangerous missions is no place for a child and that Starfleet's system could offer her a safer, more stable life."
     },
-    "wildcards": "A running joke casts the ship as a serial orphan-collector forming its own 'Cassandra 2.0' club, with a few fans arguing Eva should simply be asked what she wants.",
-    "counted": 244,
+    "wildcards": "A running joke was the crew's habit of collecting orphaned strays, with repeated comparisons of Eva to Cassandra and Wesley Crusher, and a few voices argued Eva should be the one to decide.",
+    "counted": 255,
+    "final": true,
+    "leader": "A",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2133970799178797121": {
+    "headline": "Old West holodeck leads the unwind vote, with the poker table close behind.",
+    "reasons": {
+      "A": "Fans want a change of scenery and some physical action after the mission, with several saying they can't resist a horse or a Western saloon brawl.",
+      "B": "Voters are after a low-key drink and the view, drawn mostly by the chance to hear G'Kar and the old guard swap stories.",
+      "C": "Supporters want a calm night that centers on making Eva feel welcome rather than on the crew's own fun.",
+      "D": "The poker crowd is mainly curious how Dunsel deals and eager to watch Garak and Maybourne needle each other across the table."
+    },
+    "wildcards": "A few crew members care less about the activity than about who's dealing the cards, whether the lost researchers could have been saved, and which Enterprise they're even flying.",
+    "counted": 81,
     "final": false,
     "leader": "A",
     "method": "jev",
