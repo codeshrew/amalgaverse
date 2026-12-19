@@ -1181,17 +1181,17 @@
     "by": "claude-routine"
   },
   "2133970799178797121": {
-    "headline": "Old West and poker tie for the lead, with drinks and tea trailing.",
+    "headline": "Poker narrowly leads the Old West, with drinks and tea trailing behind.",
     "reasons": {
-      "A": "Fans want a cathartic, no-stakes romp — action, humor, and horses with Sheppard's crew after a rough mission.",
-      "B": "Fans want low-key camaraderie in Ten Forward, swapping war stories and toasting who was lost.",
-      "C": "Fans want quiet decompression in the arboretum and a chance to help Eva feel welcome.",
-      "D": "Fans can't resist watching Garak and Maybourne spar over cards while Thor and Data stay unreadable."
+      "A": "Fans want pure fun and a clean break from the mission's losses, drawn to horses, gunfight jokes, and the comedy of this crew loose in a Western town.",
+      "B": "Fans crave low-key camaraderie, war stories, and a toast to crewmates lost in the timeline, with the Kirk-O'Neill-G'Kar banter cited as the draw.",
+      "C": "Fans want to slow down and welcome Eva properly, treating the arboretum as the gentler, more caring choice after a rough mission.",
+      "D": "Fans can't resist the table: Garak and Maybourne's rivalry, Data and Thor's unreadable faces, and Dunsel dealing are the runaway favorite hooks."
     },
-    "wildcards": "A running joke is whether Dunsel can be trusted to deal fairly, and a few fans openly can't choose between the Old West and the poker table.",
-    "counted": 226,
+    "wildcards": "Several fans plot to hit more than one option tonight, usually poker first then drinks or tea, and more than one jokes about not trusting Dunsel's shuffle.",
+    "counted": 249,
     "final": false,
-    "leader": "A",
+    "leader": "D",
     "method": "jev",
     "by": "claude-routine"
   }
