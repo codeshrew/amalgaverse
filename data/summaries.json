@@ -1181,15 +1181,15 @@
     "by": "claude-routine"
   },
   "2133970799178797121": {
-    "headline": "Old West holodeck narrowly leads the poker table, with drinks and tea trailing.",
+    "headline": "Old West and poker tie for the lead, with drinks and tea trailing.",
     "reasons": {
-      "A": "Fans want to burn off the mission's tension with pure action and comedy, watching the away team fumble through a holodeck Old West.",
-      "B": "Voters are after low-key camaraderie, craving the war stories and banter they expect from Kirk, O'Neill, and G'Kar over drinks.",
-      "C": "This bloc wants to slow down and welcome Eva properly, treating tea in the arboretum as a chance to make the newest crew member feel at home.",
-      "D": "The draw here is watching master bluffers Garak and Maybourne clash at the table against unreadable players like Data and Thor, with Dunsel dealing for extra chaos."
+      "A": "Fans want a cathartic, no-stakes romp — action, humor, and horses with Sheppard's crew after a rough mission.",
+      "B": "Fans want low-key camaraderie in Ten Forward, swapping war stories and toasting who was lost.",
+      "C": "Fans want quiet decompression in the arboretum and a chance to help Eva feel welcome.",
+      "D": "Fans can't resist watching Garak and Maybourne spar over cards while Thor and Data stay unreadable."
     },
-    "wildcards": "A running joke has fans begging for a Spock cameo in Ten Forward or dreading Dunsel's dealing, alongside a scattering of questions about Eva's backstory and whether this crew is still on the same Enterprise.",
-    "counted": 174,
+    "wildcards": "A running joke is whether Dunsel can be trusted to deal fairly, and a few fans openly can't choose between the Old West and the poker table.",
+    "counted": 226,
     "final": false,
     "leader": "A",
     "method": "jev",
