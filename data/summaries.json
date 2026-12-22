@@ -1196,16 +1196,16 @@
     "by": "claude-routine"
   },
   "2135420350670234079": {
-    "headline": "The grand bazaar narrowly leads dockside drinks, with the eatery trailing well behind.",
+    "headline": "The fleet is settling into the dockside bar, with the bazaar close behind.",
     "reasons": {
-      "A": "Fans expect the bazaar to be the biggest source of chaos and fun, drawn to Garak and Maybourne's scheming, haggling, and Daniel's inevitable fascination with the stalls.",
-      "B": "Fans picking lunch are mostly just hungry, with a side interest in watching McCoy and G'Kar spar over the alien menu.",
-      "C": "Fans want a relaxed drink with a view of the ships, with several betting on Aeryn or the Council of Colonels to start a dockside brawl before the day's out."
+      "A": "Crew expect Maybourne and Garak to stir up trouble and good deals, with Daniel's expertise and McKay's reactions along for the ride.",
+      "B": "Diners are drawn by hearty food and the promise of sharp banter and old war stories between McCoy and G'Kar.",
+      "C": "Off-duty crew want cheap drinks and ship-watching, with Aeryn's temper and the O'Neill-Sheppard rivalry raising decent odds of a brawl."
     },
-    "wildcards": "A few voters are already uneasy about skipping the priority diplomatic hail, and some say they'd split the difference between the bazaar and the bar if they could.",
-    "counted": 110,
+    "wildcards": "A recurring refrain asks where Carter fits into any of this, and at least one voter would rather be working the Heist than relaxing at all.",
+    "counted": 217,
     "final": false,
-    "leader": "A",
+    "leader": "C",
     "method": "jev",
     "by": "claude-routine"
   },
