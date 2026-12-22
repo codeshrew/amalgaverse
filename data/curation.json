@@ -5691,42 +5691,61 @@
       "mission": "Interlude",
       "missionNumber": null,
       "part": null,
-      "title": "Choose the third mission",
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "title": "Three Signals",
       "question": "Where do we set course next?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "A scrambled Tight-beam transmission intercepted by the co…",
-          "summary": "A scrambled Tight-beam transmission intercepted by the communications array on an encrypted Ferengi commercial channel.  Ops partially decoded the manifest: a shadow auction for Artifact Omicron-7, provenance heavily redacted.  Its appended energy signature matches no commercial technology on record.  It reads, partially and imperfectly, like an illicit subspace weapon outlawed under the Khitomer Accords. (THE HEIST)",
+          "label": "THE HEIST — chase the stolen weapon",
+          "summary": "Investigate a shadowy Ferengi auction for Artifact Omicron-7, an apparent illegal subspace weapon, risking a dangerous deal to keep dangerous tech off the market.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "heist",
+            "ferengi",
+            "artifact",
+            "omicron-7",
+            "weapon",
+            "auction",
+            "smuggling",
+            "khitomer"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "A priority hail on the Federation diplomatic channel",
-          "summary": "A priority hail on the Federation diplomatic channel.  Starfleet has spent the past year trying to end the war between the League of Olliscai and the Zann Hegemony, a conflict that has run six generations.  The two sides have now agreed to meet aboard the neutral way station at Asar Reach and let this crew arbitrate, on the grounds that a crew from another reality has no skin in the game.  The mission: keep both delegations alive, keep both delegations talking, and take no side. (THE CEASEFIRE)",
+          "label": "THE CEASEFIRE — arbitrate a six-generation war",
+          "summary": "Mediate a truce between the League of Olliscai and the Zann Hegemony at neutral Asar Reach, risking the peace and the crew if either side breaks faith.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "ceasefire",
+            "diplomacy",
+            "asar reach",
+            "olliscai",
+            "zann hegemony",
+            "peace talks",
+            "arbitrate",
+            "war"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
-          "label": "An open invitation on a civilian band from Velloran Prime…",
-          "summary": "An open invitation on a civilian band from Velloran Prime, a garden world on the far side of the sector that has stayed neutral through every war in living memory.  Its stewards offer safe harbor, fresh supplies, and seventy-two hours of shore leave to any ship that comes in peace, with no questions asked.  Ships that put in there tend to stay longer than planned.  Dr. McCoy has already filed a formal recommendation that we accept, noting that this crew has now gone three missions without a day off. (THE GETAWAY)",
+          "label": "THE GETAWAY — shore leave on a paradise world",
+          "summary": "Take McCoy's recommended shore leave on neutral Velloran Prime after three missions straight, risking that a world too good to be true won't let the crew leave on schedule.",
           "keywords": [
-            "option c",
-            "c."
-          ]
+            "getaway",
+            "shore leave",
+            "velloran prime",
+            "vacation",
+            "rest",
+            "r&r",
+            "break",
+            "mccoy"
+          ],
+          "letter": "C"
         }
       ],
-      "canon": "C",
-      "heuristic": true
+      "canon": "C"
     },
     "2135420350670234079": {
       "auto": true,
@@ -5734,42 +5753,61 @@
       "mission": "Unknown",
       "missionNumber": null,
       "part": null,
-      "title": "The Enterprise is headed to pleasure planet Vellorian Prime for three days of R&R.",
-      "question": "Valstill spreads out below all arms light and open air, and the crew scatters to enjoy it.  You can only be in one place.  Who are  you spending the day with?",
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "title": "Liberty Call",
+      "question": "Who are you spending the day with?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Hit the grand bazaar with Mabourne, Garak, Daniel and McK…",
-          "summary": "Hit the grand bazaar with Mabourne, Garak, Daniel and McKay, a maze of stall selling everything the sector ever made or faked.",
+          "label": "Maybourne — grand bazaar shopping",
+          "summary": "Maybourne, Garak, Daniel and McKay comb the grand bazaar's stalls for bargains and trouble, risking pickpockets, scams, or Maybourne getting himself arrested.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "bazaar",
+            "shopping",
+            "market",
+            "stalls",
+            "maybourne",
+            "garak",
+            "haggle",
+            "bargains"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Take in the afternoon at a famous location eater with McC…",
-          "summary": "Take in the afternoon at a famous location eater with McCoy, G’Kar, Teal’c and Fraiser a long table and a dozen dishes no one can pronounce.",
+          "label": "McCoy — the local eatery feast",
+          "summary": "McCoy, G'Kar, Teal'c and Fraiser share a long table of unpronounceable dishes, trading food opinions and old war stories over lunch.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "eatery",
+            "food",
+            "lunch",
+            "restaurant",
+            "dishes",
+            "mccoy",
+            "gkar",
+            "fraiser"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
-          "label": "Settle into a dockside bar with O’Neill, Aeryn, Sheppard …",
-          "summary": "Settle into a dockside bar with O’Neill, Aeryn, Sheppard and Scotty, cheap drinks and a view of the ships coming in.",
+          "label": "O'Neill — dockside bar and drinks",
+          "summary": "O'Neill, Aeryn, Sheppard and Scotty settle in for cheap drinks and a view of the ships, with decent odds it ends in a brawl.",
           "keywords": [
-            "option c",
-            "c."
-          ]
+            "bar",
+            "drinks",
+            "dockside",
+            "oneill",
+            "scotty",
+            "sheppard",
+            "ships",
+            "brawl"
+          ],
+          "letter": "C"
         }
       ],
-      "canon": null,
-      "heuristic": true
+      "canon": null
     }
   },
   "seeds": [

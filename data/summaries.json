@@ -1181,17 +1181,45 @@
     "by": "claude-routine"
   },
   "2133970799178797121": {
-    "headline": "Poker narrowly leads the Old West, with drinks and tea trailing behind.",
+    "headline": "Poker narrowly beat the Old West, with drinks and tea trailing behind.",
     "reasons": {
-      "A": "Fans want pure fun and a clean break from the mission's losses, drawn to horses, gunfight jokes, and the comedy of this crew loose in a Western town.",
-      "B": "Fans crave low-key camaraderie, war stories, and a toast to crewmates lost in the timeline, with the Kirk-O'Neill-G'Kar banter cited as the draw.",
-      "C": "Fans want to slow down and welcome Eva properly, treating the arboretum as the gentler, more caring choice after a rough mission.",
-      "D": "Fans can't resist the table: Garak and Maybourne's rivalry, Data and Thor's unreadable faces, and Dunsel dealing are the runaway favorite hooks."
+      "A": "Fans wanted pure fun and a clean break from the mission's losses, drawn to horses, gunfight jokes, and this crew let loose in a Western town.",
+      "B": "Fans craved low-key camaraderie, war stories, and a toast to crewmates lost in the timeline, with the Kirk-O'Neill-G'Kar banter cited as the draw.",
+      "C": "Fans wanted to slow down and welcome Eva properly, treating the arboretum as the gentler, more caring choice after a rough mission.",
+      "D": "Fans couldn't resist the table: Garak and Maybourne's rivalry, Data and Thor's unreadable faces, and Dunsel dealing were the runaway favorite hooks."
     },
-    "wildcards": "Several fans plot to hit more than one option tonight, usually poker first then drinks or tea, and more than one jokes about not trusting Dunsel's shuffle.",
-    "counted": 249,
-    "final": false,
+    "wildcards": "Several fans planned to hit more than one option that night, usually poker first then drinks or tea, and more than one joked about not trusting Dunsel's shuffle.",
+    "counted": 264,
+    "final": true,
     "leader": "D",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2135420350670234079": {
+    "headline": "The grand bazaar narrowly leads dockside drinks, with the eatery trailing well behind.",
+    "reasons": {
+      "A": "Fans expect the bazaar to be the biggest source of chaos and fun, drawn to Garak and Maybourne's scheming, haggling, and Daniel's inevitable fascination with the stalls.",
+      "B": "Fans picking lunch are mostly just hungry, with a side interest in watching McCoy and G'Kar spar over the alien menu.",
+      "C": "Fans want a relaxed drink with a view of the ships, with several betting on Aeryn or the Council of Colonels to start a dockside brawl before the day's out."
+    },
+    "wildcards": "A few voters are already uneasy about skipping the priority diplomatic hail, and some say they'd split the difference between the bazaar and the bar if they could.",
+    "counted": 110,
+    "final": false,
+    "leader": "A",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2135057963056611821": {
+    "headline": "The Getaway won decisively over the Heist, with the Ceasefire a distant third.",
+    "reasons": {
+      "A": "Heist voters wanted a shot at the mysterious weapon and a change of pace from vacation plots, with some suspecting the real danger lies with the Ferengi.",
+      "B": "Ceasefire voters leaned on duty, arguing a crew this capable owes Starfleet the diplomatic win even at some personal risk.",
+      "C": "Getaway voters trusted McCoy's medical recommendation after three missions straight, with most openly expecting the too-good-to-be-true paradise to hide a twist."
+    },
+    "wildcards": "Several fans flagged a continuity question about the artifact's number changing from a past mission, and plenty joked the 'relaxing' getaway is obviously a trap.",
+    "counted": 288,
+    "final": true,
+    "leader": "C",
     "method": "jev",
     "by": "claude-routine"
   }
