@@ -1224,16 +1224,16 @@
     "by": "claude-routine"
   },
   "2135782738494189969": {
-    "headline": "Volunteering yourself narrowly leads Aeryn's pride, with Sheppard, Scotty and O'Neill trailing.",
+    "headline": "You lead the taste-test vote; Aeryn, Sheppard and Scotty trail, O'Neill last.",
     "reasons": {
-      "A": "A handful trust O'Neill's track record surviving worse rations and expect him to grab it first just for the laugh.",
-      "B": "Backers point to Sheppard's inability to turn down a dare and his reckless curiosity about alien food.",
-      "C": "The most common argument is Aeryn's Sebacean pride — she won't let humans claim to be the tougher species.",
-      "D": "Voters bet Scotty's engineer resourcefulness and his strong drink will neutralize anything still moving.",
-      "E": "The largest bloc picks the narrator, leaning into the expendable 'red-shirt' joke and in-for-a-penny bravado."
+      "E": "Fans cast themselves as the one who dives in, treating it as a chance to finally get written into the story and embrace the alien custom.",
+      "C": "Aeryn's Sebacean pride is seen as unable to let a human claim more nerve than her.",
+      "B": "Sheppard is picked as the one who can't turn down a dare, consequences be damned.",
+      "D": "Scotty's already-flowing boot whisky is trusted to neutralize whatever is still twitching.",
+      "A": "O'Neill's years of surviving bad MREs and worse off-world meals make him the safe bet."
     },
-    "wildcards": "A running gag casts the narrator as the ship's expendable red-shirt, one fan invoked the Farscape episode about alien shellfish gone wrong, and another cheekily voted for all five options at once.",
-    "counted": 80,
+    "wildcards": "A running joke about red-shirt mortality keeps fans from volunteering themselves, and a few send their crew elsewhere entirely, with the boot-brewed whisky doubling as everyone's imagined antidote.",
+    "counted": 185,
     "final": false,
     "leader": "E",
     "method": "jev",
