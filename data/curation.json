@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2135420350670234079",
+  "head": "2135782738494189969",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5807,7 +5807,70 @@
           "letter": "C"
         }
       ],
-      "canon": null
+      "canon": "C"
+    },
+    "2135782738494189969": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "Unknown",
+      "missionNumber": null,
+      "part": null,
+      "title": "During a stopover on Vellorian Prime, you join O’Neill, Sheppard, Scotty, and Aeryn Sun for dockside drinks in the resort town of Valstill.",
+      "question": "Who’s brave enough to try one?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "O’Neill, who claims he’s eaten worse out of an MRE",
+          "summary": "O’Neill, who claims he’s eaten worse out of an MRE.",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Sheppard, who can’t resist a dare",
+          "summary": "Sheppard, who can’t resist a dare.",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        },
+        {
+          "key": "C",
+          "letter": "C",
+          "label": "Aeryn, who refuses to let a Sebacean be outdone by humans",
+          "summary": "Aeryn, who refuses to let a Sebacean be outdone by humans.",
+          "keywords": [
+            "option c",
+            "c."
+          ]
+        },
+        {
+          "key": "D",
+          "letter": "D",
+          "label": "Scotty, who insists a good dram will kill anything still …",
+          "summary": "Scotty, who insists a good dram will kill anything still moving.",
+          "keywords": [
+            "option d",
+            "d."
+          ]
+        },
+        {
+          "key": "E",
+          "letter": "E",
+          "label": "You",
+          "summary": "You.  When in Rome.",
+          "keywords": [
+            "option e",
+            "e."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
