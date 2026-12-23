@@ -1196,14 +1196,14 @@
     "by": "claude-routine"
   },
   "2135420350670234079": {
-    "headline": "Dockside bar leads with 124, bazaar close behind at 92, eatery trails at 49.",
+    "headline": "Dockside drinks lead the bazaar, with the eatery trailing behind.",
     "reasons": {
-      "A": "Crews expect Maybourne and Garak to stir up mischief and bargains at the bazaar, with Daniel and McKay along to keep things from sliding too far sideways.",
-      "B": "Crews want a relaxed meal and the promise of McCoy and G'Kar trading barbs over an alien feast.",
-      "C": "Crews are after cheap drinks, ship-watching, and decent odds of a brawl with this rowdy away team."
+      "A": "Fans want front-row seats to Maybourne and Garak's haggling and shenanigans, betting the bazaar delivers artifacts, scams, or an arrest.",
+      "B": "Fans are drawn to the promised McCoy-versus-G'Kar food debate and a relaxed, well-fed afternoon away from danger.",
+      "C": "Fans expect cheap drinks, ship-watching, and a decent chance someone (Aeryn, usually) starts a brawl before the tab arrives."
     },
-    "wildcards": "A few voters are holding out for Carter, Kirk or Eva to turn up instead, and more than one is just hoping nobody ends up arrested.",
-    "counted": 265,
+    "wildcards": "A running joke pegs Aeryn as the one who throws the first punch, and several crew ask why Carter isn't on the list of options.",
+    "counted": 299,
     "final": false,
     "leader": "C",
     "method": "jev",
