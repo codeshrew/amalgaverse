@@ -1196,15 +1196,15 @@
     "by": "claude-routine"
   },
   "2135420350670234079": {
-    "headline": "Dockside drinks lead the bazaar, with the eatery trailing behind.",
+    "headline": "The dockside bar handily won the fleet's vote, with the bazaar and the eatery trailing.",
     "reasons": {
-      "A": "Fans want front-row seats to Maybourne and Garak's haggling and shenanigans, betting the bazaar delivers artifacts, scams, or an arrest.",
-      "B": "Fans are drawn to the promised McCoy-versus-G'Kar food debate and a relaxed, well-fed afternoon away from danger.",
-      "C": "Fans expect cheap drinks, ship-watching, and a decent chance someone (Aeryn, usually) starts a brawl before the tab arrives."
+      "A": "Most backers wanted to watch Garak and Maybourne cause trouble, with Daniel and McKay adding color and wit.",
+      "B": "Food-focused voters wanted the McCoy/G'Kar culinary clash and a chance to see alien cuisine described in detail.",
+      "C": "The largest bloc wanted cheap drinks, ship-watching, and the near-certain banter or brawl among O'Neill, Aeryn, Sheppard and Scotty."
     },
-    "wildcards": "A running joke pegs Aeryn as the one who throws the first punch, and several crew ask why Carter isn't on the list of options.",
-    "counted": 299,
-    "final": false,
+    "wildcards": "Several fans placed side bets on who starts the inevitable bar brawl (smart money was on Aeryn), and more than one wished for a fourth option to check in on Carter.",
+    "counted": 313,
+    "final": true,
     "leader": "C",
     "method": "jev",
     "by": "claude-routine"
@@ -1220,6 +1220,22 @@
     "counted": 288,
     "final": true,
     "leader": "C",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2135782738494189969": {
+    "headline": "Volunteering yourself narrowly leads Aeryn's pride, with Sheppard, Scotty and O'Neill trailing.",
+    "reasons": {
+      "A": "A handful trust O'Neill's track record surviving worse rations and expect him to grab it first just for the laugh.",
+      "B": "Backers point to Sheppard's inability to turn down a dare and his reckless curiosity about alien food.",
+      "C": "The most common argument is Aeryn's Sebacean pride — she won't let humans claim to be the tougher species.",
+      "D": "Voters bet Scotty's engineer resourcefulness and his strong drink will neutralize anything still moving.",
+      "E": "The largest bloc picks the narrator, leaning into the expendable 'red-shirt' joke and in-for-a-penny bravado."
+    },
+    "wildcards": "A running gag casts the narrator as the ship's expendable red-shirt, one fan invoked the Farscape episode about alien shellfish gone wrong, and another cheekily voted for all five options at once.",
+    "counted": 80,
+    "final": false,
+    "leader": "E",
     "method": "jev",
     "by": "claude-routine"
   }

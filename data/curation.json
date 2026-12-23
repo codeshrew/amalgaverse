@@ -5811,66 +5811,96 @@
     },
     "2135782738494189969": {
       "auto": true,
-      "kind": "decision",
-      "mission": "Unknown",
-      "missionNumber": null,
-      "part": null,
-      "title": "During a stopover on Vellorian Prime, you join O’Neill, Sheppard, Scotty, and Aeryn Sun for dockside drinks in the resort town of Valstill.",
-      "question": "Who’s brave enough to try one?",
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "title": "The Saltline Dare",
+      "question": "Who's brave enough to eat the twitching shellfish first?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "O’Neill, who claims he’s eaten worse out of an MRE",
-          "summary": "O’Neill, who claims he’s eaten worse out of an MRE.",
+          "label": "O'Neill — eaten worse in an MRE",
+          "summary": "O'Neill volunteers, betting his iron stomach from years of military rations can handle anything alien.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "oneill",
+            "o'neill",
+            "jack",
+            "mre",
+            "military rations",
+            "iron stomach",
+            "eaten worse",
+            "colonel"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Sheppard, who can’t resist a dare",
-          "summary": "Sheppard, who can’t resist a dare.",
+          "label": "Sheppard — can't resist a dare",
+          "summary": "Sheppard takes the bait purely because it's a dare, risking an unknown reaction to alien food.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "sheppard",
+            "john sheppard",
+            "dare",
+            "cant resist",
+            "atlantis",
+            "reckless",
+            "pilot"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
-          "label": "Aeryn, who refuses to let a Sebacean be outdone by humans",
-          "summary": "Aeryn, who refuses to let a Sebacean be outdone by humans.",
+          "label": "Aeryn — Sebacean pride on the line",
+          "summary": "Aeryn steps up so no human can claim to be braver than a Sebacean.",
           "keywords": [
-            "option c",
-            "c."
-          ]
+            "aeryn",
+            "aeryn sun",
+            "sebacean",
+            "pride",
+            "farscape",
+            "superiority complex",
+            "fearless"
+          ],
+          "letter": "C"
         },
         {
           "key": "D",
-          "letter": "D",
-          "label": "Scotty, who insists a good dram will kill anything still …",
-          "summary": "Scotty, who insists a good dram will kill anything still moving.",
+          "label": "Scotty — trusts his whisky to kill it",
+          "summary": "Scotty bets that enough boot-brewed whisky can neutralize whatever's still twitching in the shell.",
           "keywords": [
-            "option d",
-            "d."
-          ]
+            "scotty",
+            "scott",
+            "whisky",
+            "whiskey",
+            "dram",
+            "boot whisky",
+            "engineer",
+            "miracle worker"
+          ],
+          "letter": "D"
         },
         {
           "key": "E",
-          "letter": "E",
-          "label": "You",
-          "summary": "You.  When in Rome.",
+          "label": "You — when in Rome",
+          "summary": "You take the plate yourself, embracing the local custom instead of watching from the sidelines.",
           "keywords": [
-            "option e",
-            "e."
-          ]
+            "you",
+            "me",
+            "us",
+            "when in rome",
+            "red shirt",
+            "self",
+            "narrator",
+            "expendable"
+          ],
+          "letter": "E"
         }
       ],
-      "canon": null,
-      "heuristic": true
+      "awayTeam": [
+        "O'Neill",
+        "Sheppard",
+        "Scotty",
+        "Aeryn Sun"
+      ]
     }
   },
   "seeds": [
