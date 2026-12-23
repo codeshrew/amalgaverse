@@ -1196,14 +1196,14 @@
     "by": "claude-routine"
   },
   "2135420350670234079": {
-    "headline": "The fleet is settling into the dockside bar, with the bazaar close behind.",
+    "headline": "Dockside bar leads with 124, bazaar close behind at 92, eatery trails at 49.",
     "reasons": {
-      "A": "Crew expect Maybourne and Garak to stir up trouble and good deals, with Daniel's expertise and McKay's reactions along for the ride.",
-      "B": "Diners are drawn by hearty food and the promise of sharp banter and old war stories between McCoy and G'Kar.",
-      "C": "Off-duty crew want cheap drinks and ship-watching, with Aeryn's temper and the O'Neill-Sheppard rivalry raising decent odds of a brawl."
+      "A": "Crews expect Maybourne and Garak to stir up mischief and bargains at the bazaar, with Daniel and McKay along to keep things from sliding too far sideways.",
+      "B": "Crews want a relaxed meal and the promise of McCoy and G'Kar trading barbs over an alien feast.",
+      "C": "Crews are after cheap drinks, ship-watching, and decent odds of a brawl with this rowdy away team."
     },
-    "wildcards": "A recurring refrain asks where Carter fits into any of this, and at least one voter would rather be working the Heist than relaxing at all.",
-    "counted": 217,
+    "wildcards": "A few voters are holding out for Carter, Kirk or Eva to turn up instead, and more than one is just hoping nobody ends up arrested.",
+    "counted": 265,
     "final": false,
     "leader": "C",
     "method": "jev",
