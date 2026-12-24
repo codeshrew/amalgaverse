@@ -1224,18 +1224,33 @@
     "by": "claude-routine"
   },
   "2135782738494189969": {
-    "headline": "Fans are voting themselves into the shellfish challenge, well ahead of Aeryn's pride.",
+    "headline": "You led the vote, with Aeryn a strong second and Sheppard tied with Scotty.",
     "reasons": {
-      "E": "Fans want to put themselves in the story, often framing it as expendable red-shirt humor or simple \"when in Rome\" curiosity.",
-      "C": "Fans trust Aeryn's Sebacean pride and fearlessness, certain she won't let a human claim to be braver.",
-      "D": "Fans bet Scotty's boot-brewed whisky can neutralize anything toxic, or that he'll try the dish simply because he's already drinking.",
-      "B": "Fans see Sheppard as unable to turn down a dare and genuinely curious about alien food.",
-      "A": "Fans point to O'Neill's iron-stomached history with bad military rations and worse off-world meals."
+      "A": "O'Neill's backers figured his MRE-hardened stomach could handle anything alien.",
+      "B": "Sheppard's fans cited his inability to turn down a dare.",
+      "C": "Aeryn's supporters leaned on her Sebacean pride and refusal to be outdone by squeamish humans.",
+      "D": "Scotty backers trusted his boot-brewed whisky to neutralize whatever was still moving.",
+      "E": "Most picked themselves, eager for a rare turn in the action instead of watching from the sidelines."
     },
-    "wildcards": "Recurring bits include jokes about red shirts being doomed, Scotty's whisky being distilled in a literal boot, bets on who would beat whom to the plate, and a handful of fans refusing to eat anything still moving.",
-    "counted": 237,
-    "final": false,
+    "wildcards": "A handful tried to vote for the whole crew at once, a couple argued for sparing the shellfish entirely, and red-shirt mortality jokes were everywhere.",
+    "counted": 252,
+    "final": true,
     "leader": "E",
+    "method": "jev",
+    "by": "claude-routine"
+  },
+  "2136145127668076643": {
+    "headline": "Daniel's clay jar leads comfortably, with Garak's puzzle box a clear second.",
+    "reasons": {
+      "A": "Backers trust Maybourne to spot real value in the smuggler's chronometer, mystique and all.",
+      "B": "Fans just like the puzzle box's ominous, Lament-Configuration energy and expect Garak to find trouble in it regardless.",
+      "C": "The majority bet on Daniel's trademark inability to resist an undeciphered script, especially one sealed inside something foreboding.",
+      "D": "Others point to McKay's obsessive curiosity about unidentified tech and his famously poor impulse control."
+    },
+    "wildcards": "A few voters hedged between two options, and the bazaar's tribbles and self-sealing stem bolts earned their own round of jokes.",
+    "counted": 80,
+    "final": false,
+    "leader": "C",
     "method": "jev",
     "by": "claude-routine"
   }

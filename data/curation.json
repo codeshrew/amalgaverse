@@ -5908,52 +5908,75 @@
       "mission": "Unknown",
       "missionNumber": null,
       "part": null,
-      "title": "During a stopover on Vellorian Prime, the crew splits up. Some head dockside for drinks while others check out the local open air bazar.",
-      "question": "Who can’t walk away?",
+      "title": "Deal of a Lifetime",
+      "question": "Who can't walk away?",
       "options": [
         {
           "key": "A",
-          "letter": "A",
-          "label": "Maybourne: an ornate pocket chronometer that once belonge…",
-          "summary": "Maybourne: an ornate pocket chronometer that once belonged to the sector’s most notorious smuggler.",
+          "label": "Maybourne — eyes the smuggler's chronometer",
+          "summary": "Maybourne can't resist an ornate pocket chronometer tied to the sector's most notorious smuggler, dodgy provenance included.",
           "keywords": [
-            "option a",
-            "a."
-          ]
+            "maybourne",
+            "chronometer",
+            "pocket watch",
+            "smuggler",
+            "time piece"
+          ],
+          "letter": "A"
         },
         {
           "key": "B",
-          "letter": "B",
-          "label": "Garak: a carved puzzle box with no visible seams and some…",
-          "summary": "Garak: a carved puzzle box with no visible seams and something rattling inside.",
+          "label": "Garak — covets the sealed puzzle box",
+          "summary": "Garak is drawn to a seamless carved box with something rattling inside, risking whatever its maker built it to contain.",
           "keywords": [
-            "option b",
-            "b."
-          ]
+            "garak",
+            "puzzle box",
+            "box",
+            "rattling",
+            "lament configuration",
+            "hellraiser"
+          ],
+          "letter": "B"
         },
         {
           "key": "C",
-          "letter": "C",
-          "label": "Daniel: a sealed clay jar inscribed in a script he doesn’…",
-          "summary": "Daniel: a sealed clay jar inscribed in a script he doesn’t recognize.",
+          "label": "Daniel — can't resist the cryptic jar",
+          "summary": "Daniel can't walk past a sealed clay jar inscribed in a script he doesn't recognize, even though translating the unknown rarely ends well for him.",
           "keywords": [
-            "option c",
-            "c."
-          ]
+            "daniel",
+            "clay jar",
+            "jar",
+            "script",
+            "language",
+            "translate",
+            "archaeologist"
+          ],
+          "letter": "C"
         },
         {
           "key": "D",
-          "letter": "D",
-          "label": "McKay: a small containment vessel of unknown design",
-          "summary": "McKay: a small containment vessel of unknown design.",
+          "label": "McKay — fixates on the containment vessel",
+          "summary": "McKay zeroes in on a small vessel of unknown design, unable to leave an unidentified piece of tech unexamined.",
           "keywords": [
-            "option d",
-            "d."
-          ]
+            "mckay",
+            "rodney",
+            "containment vessel",
+            "vessel",
+            "tech",
+            "alien tech"
+          ],
+          "letter": "D"
         }
       ],
       "canon": null,
-      "heuristic": true
+      "heuristic": false,
+      "catalogedBy": "claude-routine",
+      "awayTeam": [
+        "Daniel",
+        "Maybourne",
+        "Garak",
+        "McKay"
+      ]
     }
   },
   "seeds": [
