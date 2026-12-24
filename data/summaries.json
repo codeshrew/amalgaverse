@@ -1224,16 +1224,16 @@
     "by": "claude-routine"
   },
   "2135782738494189969": {
-    "headline": "You lead the taste-test vote; Aeryn, Sheppard and Scotty trail, O'Neill last.",
+    "headline": "You volunteer to eat first, with Aeryn's pride a strong second.",
     "reasons": {
-      "E": "Fans cast themselves as the one who dives in, treating it as a chance to finally get written into the story and embrace the alien custom.",
-      "C": "Aeryn's Sebacean pride is seen as unable to let a human claim more nerve than her.",
-      "B": "Sheppard is picked as the one who can't turn down a dare, consequences be damned.",
-      "D": "Scotty's already-flowing boot whisky is trusted to neutralize whatever is still twitching.",
-      "A": "O'Neill's years of surviving bad MREs and worse off-world meals make him the safe bet."
+      "A": "Fans bet O'Neill's iron stomach, built on years of rough MREs, can handle anything alien.",
+      "B": "They expect Sheppard to take the bait purely because he can't turn down a dare.",
+      "C": "Most point to Aeryn's Sebacean pride, sure she won't let a human out-brave her.",
+      "D": "Many trust Scotty's boot-brewed whisky to neutralize whatever's still twitching in the shell.",
+      "E": "The largest group jumps at finally acting themselves, after making every other call for the crew."
     },
-    "wildcards": "A running joke about red-shirt mortality keeps fans from volunteering themselves, and a few send their crew elsewhere entirely, with the boot-brewed whisky doubling as everyone's imagined antidote.",
-    "counted": 185,
+    "wildcards": "A few crews would rather not eat anything that's still moving at all, and the authenticity of Scotty's boot whisky keeps coming up as a running joke.",
+    "counted": 219,
     "final": false,
     "leader": "E",
     "method": "jev",
