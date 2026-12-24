@@ -1240,15 +1240,15 @@
     "by": "claude-routine"
   },
   "2136145127668076643": {
-    "headline": "Daniel's clay jar leads comfortably, with Garak's puzzle box a clear second.",
+    "headline": "Daniel's cryptic jar commands the fleet, with Garak's puzzle box trailing well behind.",
     "reasons": {
-      "A": "Backers trust Maybourne to spot real value in the smuggler's chronometer, mystique and all.",
-      "B": "Fans just like the puzzle box's ominous, Lament-Configuration energy and expect Garak to find trouble in it regardless.",
-      "C": "The majority bet on Daniel's trademark inability to resist an undeciphered script, especially one sealed inside something foreboding.",
-      "D": "Others point to McKay's obsessive curiosity about unidentified tech and his famously poor impulse control."
+      "A": "A smaller contingent backs Maybourne, certain his taste for rare valuables like the chronometer makes him impossible to pull away.",
+      "B": "Crew favoring Garak point to his weakness for puzzles and a hunch that the sealed box spells real trouble.",
+      "C": "Most of the fleet is certain Daniel's compulsion to decode an unknown script will override any sense of self-preservation.",
+      "D": "Supporters of McKay argue his ego and technical curiosity leave him constitutionally unable to ignore unidentified tech."
     },
-    "wildcards": "A few voters hedged between two options, and the bazaar's tribbles and self-sealing stem bolts earned their own round of jokes.",
-    "counted": 80,
+    "wildcards": "Expect running gags about Hellraiser-style puzzle boxes and Moebius-era canopic jars, plus a write-in vote for Santa and several crew torn between Daniel and McKay to the end.",
+    "counted": 178,
     "final": false,
     "leader": "C",
     "method": "jev",
