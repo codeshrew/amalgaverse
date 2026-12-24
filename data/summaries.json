@@ -1224,16 +1224,16 @@
     "by": "claude-routine"
   },
   "2135782738494189969": {
-    "headline": "You volunteer to eat first, with Aeryn's pride a strong second.",
+    "headline": "Fans are voting themselves into the shellfish challenge, well ahead of Aeryn's pride.",
     "reasons": {
-      "A": "Fans bet O'Neill's iron stomach, built on years of rough MREs, can handle anything alien.",
-      "B": "They expect Sheppard to take the bait purely because he can't turn down a dare.",
-      "C": "Most point to Aeryn's Sebacean pride, sure she won't let a human out-brave her.",
-      "D": "Many trust Scotty's boot-brewed whisky to neutralize whatever's still twitching in the shell.",
-      "E": "The largest group jumps at finally acting themselves, after making every other call for the crew."
+      "E": "Fans want to put themselves in the story, often framing it as expendable red-shirt humor or simple \"when in Rome\" curiosity.",
+      "C": "Fans trust Aeryn's Sebacean pride and fearlessness, certain she won't let a human claim to be braver.",
+      "D": "Fans bet Scotty's boot-brewed whisky can neutralize anything toxic, or that he'll try the dish simply because he's already drinking.",
+      "B": "Fans see Sheppard as unable to turn down a dare and genuinely curious about alien food.",
+      "A": "Fans point to O'Neill's iron-stomached history with bad military rations and worse off-world meals."
     },
-    "wildcards": "A few crews would rather not eat anything that's still moving at all, and the authenticity of Scotty's boot whisky keeps coming up as a running joke.",
-    "counted": 219,
+    "wildcards": "Recurring bits include jokes about red shirts being doomed, Scotty's whisky being distilled in a literal boot, bets on who would beat whom to the plate, and a handful of fans refusing to eat anything still moving.",
+    "counted": 237,
     "final": false,
     "leader": "E",
     "method": "jev",
