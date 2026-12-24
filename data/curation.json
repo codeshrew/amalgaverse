@@ -1,6 +1,6 @@
 {
   "_readme": "Hand-curated story structure. The updater fills in anything missing (marked \"auto\": true) and never overwrites entries you edit here unless they are still auto. 'canon' = the option the story actually followed (from the next post).",
-  "head": "2135782738494189969",
+  "head": "2136145127668076643",
   "beats": {
     "2101703241687863782": {
       "kind": "briefing",
@@ -5901,6 +5901,59 @@
         "Scotty",
         "Aeryn Sun"
       ]
+    },
+    "2136145127668076643": {
+      "auto": true,
+      "kind": "decision",
+      "mission": "Unknown",
+      "missionNumber": null,
+      "part": null,
+      "title": "During a stopover on Vellorian Prime, the crew splits up. Some head dockside for drinks while others check out the local open air bazar.",
+      "question": "Who can’t walk away?",
+      "options": [
+        {
+          "key": "A",
+          "letter": "A",
+          "label": "Maybourne: an ornate pocket chronometer that once belonge…",
+          "summary": "Maybourne: an ornate pocket chronometer that once belonged to the sector’s most notorious smuggler.",
+          "keywords": [
+            "option a",
+            "a."
+          ]
+        },
+        {
+          "key": "B",
+          "letter": "B",
+          "label": "Garak: a carved puzzle box with no visible seams and some…",
+          "summary": "Garak: a carved puzzle box with no visible seams and something rattling inside.",
+          "keywords": [
+            "option b",
+            "b."
+          ]
+        },
+        {
+          "key": "C",
+          "letter": "C",
+          "label": "Daniel: a sealed clay jar inscribed in a script he doesn’…",
+          "summary": "Daniel: a sealed clay jar inscribed in a script he doesn’t recognize.",
+          "keywords": [
+            "option c",
+            "c."
+          ]
+        },
+        {
+          "key": "D",
+          "letter": "D",
+          "label": "McKay: a small containment vessel of unknown design",
+          "summary": "McKay: a small containment vessel of unknown design.",
+          "keywords": [
+            "option d",
+            "d."
+          ]
+        }
+      ],
+      "canon": null,
+      "heuristic": true
     }
   },
   "seeds": [
