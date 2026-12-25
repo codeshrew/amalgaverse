@@ -1240,15 +1240,15 @@
     "by": "claude-routine"
   },
   "2136145127668076643": {
-    "headline": "Daniel's cryptic jar commands the fleet, with Garak's puzzle box trailing well behind.",
+    "headline": "Daniel's cryptic jar runs away with it; Garak and McKay trail far back.",
     "reasons": {
-      "A": "A smaller contingent backs Maybourne, certain his taste for rare valuables like the chronometer makes him impossible to pull away.",
-      "B": "Crew favoring Garak point to his weakness for puzzles and a hunch that the sealed box spells real trouble.",
-      "C": "Most of the fleet is certain Daniel's compulsion to decode an unknown script will override any sense of self-preservation.",
-      "D": "Supporters of McKay argue his ego and technical curiosity leave him constitutionally unable to ignore unidentified tech."
+      "A": "Maybourne's chronometer appeals to fans who think it ties into the sector's time-travel intrigue and could prove genuinely useful, not just a trinket.",
+      "B": "Fans lean toward Garak and the puzzle box for its ominous, Hellraiser-like mystery, betting Garak can't resist a game even when it smells dangerous.",
+      "C": "Most fans agree Daniel's archaeologist instincts make an undeciphered inscription irresistible, on-brand curiosity that has gotten him into trouble before.",
+      "D": "Backers for McKay point to his compulsive need to examine unknown tech and his notoriously poor impulse control around anything unexplained."
     },
-    "wildcards": "Expect running gags about Hellraiser-style puzzle boxes and Moebius-era canopic jars, plus a write-in vote for Santa and several crew torn between Daniel and McKay to the end.",
-    "counted": 178,
+    "wildcards": "Several fans argue none of the four could really walk away and debate whether Maybourne or Garak's trained caution should disqualify them, while a couple of write-ins jokingly cast Santa as the one who can't resist.",
+    "counted": 215,
     "final": false,
     "leader": "C",
     "method": "jev",
